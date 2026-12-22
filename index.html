@@ -167,18 +167,18 @@
 <div class="screen" aria-hidden="true"><svg viewBox="0 0 240 110" preserveAspectRatio="xMidYMax slice"><use href="#isle-light" x="60" y="-6" width="120" height="100"/></svg><i class="wave w2"></i><span>Live</span></div>
 </article>
 <article class="t-emoji">
-<h3>Your own emoji, everywhere</h3><p>Communities add emoji, stickers and GIFs, animated ones included. Custom emoji work in every chat, for free.</p>
+<h3>Your own emoji, everywhere</h3><p>Communities add emoji, stickers and GIFs, animated ones included. Custom emoji work in every chat, for free. GIF search comes from KLIPY, and you can switch it off.</p>
 <div class="react" id="react"></div>
 </article>
 <article class="t-run">
-<h3>Run it your way</h3><p>Roles and permissions per channel, invites, timeouts, bans, slow mode and an audit log.</p>
+<h3>Run it your way</h3><p>Roles and permissions per channel, invites, timeouts, bans, word filters, a rules screen and an audit log.</p>
 <ul class="roles"><li style="--c:#f0b232">Captain</li><li style="--c:#43b581">Crew</li><li style="--c:#5ca8f0">Guest</li></ul>
 </article>
 <article class="t-files">
 <img loading="lazy" src="assets/files.webp" width="800" height="518" alt="The message box in Veyra with a picture, a PDF, an archive, a song and a video ready to send.">
 <div><h3>Keep files on your own PC</h3><p>Turn on one switch and what you share is stored on your computer instead of the community's server. A NAS, an S3 bucket or WebDAV works too.</p><p>You can take access back later. People who already saved a copy keep it.</p></div>
 </article>
-<article class="t-more"><h3>And the everyday things</h3><p>Replies, reactions, mentions, pins, polls, search, voice messages, threads and forum channels.</p></article>
+<article class="t-more"><h3>And the everyday things</h3><p>Replies, reactions, pins, polls, search, voice messages, threads, forum channels, forwarding, saved messages and an inbox for your mentions.</p></article>
 </div>
 </div>
 </section>
@@ -202,8 +202,8 @@
 <div class="langs">
 <div>
 <h3>Rattle</h3>
-<p class="size">About 2,500 lines, plus 2,200 lines of contracts and proofs</p>
-<p>Nine sets of rules cover permissions, moderation, messages, threads, private chats, files, the relay, voice and reactions. Some of what's proved about them:</p>
+<p class="size">About 2,700 lines, plus 2,400 lines of contracts and proofs</p>
+<p>Ten sets of rules cover permissions, moderation, word filters, messages, threads, private chats, files, the relay, voice and reactions. Some of what's proved about them:</p>
 <ul>
 <li>Nobody can hand out a permission they don't have.</li>
 <li>Only the author can edit a message.</li>
@@ -214,7 +214,7 @@
 </div>
 <div>
 <h3>Rust</h3>
-<p class="size">About 157,000 lines</p>
+<p class="size">About 183,000 lines</p>
 <p>Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.</p>
 <p>The proofs cover the rules, not this part. The Rust code is checked with ordinary tests.</p>
 <p>Rattle only runs on 64-bit Intel and AMD Linux for now. Servers on Windows use a Rust copy of the same rules, and tests compare the two on thousands of random cases.</p>
@@ -238,11 +238,12 @@
 <li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-21">21 December, night</time><h3>A real desktop app</h3><p>The native app in Rust, with voice messages and the first voice calls.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-21">21 December, morning</time><h3>The big build</h3><p>Video, screen sharing, threads, forums, polls, custom emoji, friends and moderation. The server became one program with a setup page.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-21">21 December, evening</time><h3>Your files, your PC</h3><p>Storage on your own computer, a relay that hides your IP address from people who open your files, better voice quality, and PostgreSQL as an option.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-22">22 December</time><h3>Encrypted calls and a big polish</h3><p>End-to-end encrypted calls in private chats and groups. Then animated emoji, stickers, a theme editor, sounds and a share picker with previews.</p></div></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time>Right now</time><h3>On the workbench</h3><ul><li>GIF search with KLIPY, with an off switch</li><li>Replies and reactions in private chats</li><li>An inbox for mentions</li><li>Forwarding and saved messages</li><li>Word filters and a rules screen for communities</li><li>Using the whole app from the keyboard</li></ul></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-22">22 December, morning</time><h3>Encrypted calls and a big polish</h3><p>End-to-end encrypted calls in private chats and groups. Then animated emoji, stickers, a theme editor, sounds and a share picker with previews.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-22">22 December, midday</time><h3>GIFs, an inbox and a lot more</h3><p>GIF search with KLIPY, replies and reactions in private chats, an inbox for mentions, forwarding, saved messages, word filters, a rules screen and keyboard control.</p></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time>Right now</time><h3>On the workbench</h3><ul><li>Going through every screen again and polishing it</li><li>Filling the gaps compared with other chat apps</li><li>A simple way to update the app and servers</li><li>A tidier server app, with voice switched on from the start</li></ul></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Next in sight</time><h3>Calls out in the wild</h3><p>Testing calls between different home networks, and bringing down memory use on Windows.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Further out</time><h3>Community channels nobody else can read</h3><p>End-to-end encryption for community channels too, and encrypted copies of your files so they stay reachable when your PC is off.</p></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>Signed installers and automatic updates. There's no date yet.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>Installers anyone can download. There's no date yet.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Beyond the map</time><h3>Mac and phones</h3><p>The app hasn't been tried on a Mac yet, and phone apps are only an idea so far.</p></div></li>
 </ol>
 </div>
