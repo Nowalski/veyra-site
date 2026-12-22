@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Veyra</title>
-<meta name="description" content="Veyra is a desktop chat app for communities that run their own servers, with end-to-end encrypted private chats. In development.">
+<meta name="description" content="Veyra is a desktop chat app where every community runs on its own server, with end-to-end encrypted private chats. In development.">
 <meta property="og:title" content="Veyra">
-<meta property="og:description" content="A desktop chat app for communities that run their own servers. In development.">
+<meta property="og:description" content="A desktop chat app where every community runs on its own server. In development.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nowalski.github.io/veyra-site/">
 <meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share.png">
@@ -14,190 +14,191 @@
 <meta name="theme-color" content="#8585ff">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:Gabarito;src:url(assets/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
-@font-face{font-family:Inter;src:url(assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--peri:#8585ff;--ink:#111217;--panel:#1a1b21;--line:#33353f;--soft:#b3b5c1;--amber:#f0b232;--green:#43b581}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.01em}
-h1{font-size:clamp(42px,6.4vw,84px);font-weight:700;max-width:13ch}
-h2{font-size:clamp(32px,4vw,52px);font-weight:700;max-width:18ch}
-h3{font-size:22px;font-weight:600;line-height:1.2}
-p{margin:0;max-width:62ch;text-wrap:pretty}
-a{color:inherit;text-underline-offset:4px}
-:focus-visible{outline:3px solid var(--amber);outline-offset:4px;border-radius:4px}
-img{display:block;max-width:100%;height:auto}
-.wrap{width:min(1240px,100% - max(10vw,40px));margin-inline:auto}
-.band{padding-block:clamp(64px,9vw,128px)}
-.dark{background:var(--ink);color:#f2f2f5}
-.dark p{color:var(--soft)}
-.white{background:#fff}
-
-.hero{background:var(--peri);overflow:hidden}
-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding-block:20px}
-.brand{display:flex;align-items:center;gap:12px;font:700 26px Gabarito,system-ui,sans-serif;text-decoration:none}
-.brand img{width:40px}
-nav ul{display:flex;flex-wrap:wrap;gap:0 24px;margin:0;padding:0;list-style:none}
-nav li a{display:block;padding:10px 0;font-weight:550;text-decoration:none}
-nav li a:hover{text-decoration:underline}
-.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px 56px;align-items:end;padding-block:clamp(32px,5vw,72px) clamp(36px,4.500vw,64px)}
-.lead p{font-size:19px}
-.lead p+p{margin-top:14px;font-weight:650}
-.shot{border-radius:14px;box-shadow:0 0 0 1px #0003,0 30px 60px -20px #14144d99}
-.hero .shot{width:100%;border-radius:14px 14px 0 0}
-
-.head{display:grid;gap:20px;margin-bottom:clamp(36px,5vw,64px)}
-.head p{font-size:19px}
-.servers{margin:0;padding:0;list-style:none}
-.servers li{display:grid;grid-template-columns:72px minmax(40px,1fr) minmax(0,2.4fr) minmax(0,2fr);align-items:center;gap:20px;padding-block:18px}
-.tile{width:72px;height:72px;border-radius:22px;display:grid;place-items:center;font:700 26px Gabarito,system-ui,sans-serif;color:#fff;background:var(--c)}
-.wire{height:3px;border-radius:2px;background:var(--c);container-type:inline-size}
-.wire::after{content:"";display:block;width:11px;height:11px;margin-top:-4px;border-radius:50%;background:#fff;animation:go 3.200s ease-in-out infinite alternate}
-.off .wire::after{display:none}
-li:last-child .wire::after{animation-delay:-1.400s}
-@keyframes go{to{transform:translateX(calc(100cqw - 11px))}}
-.off .wire{background:repeating-linear-gradient(90deg,#646775 0 8px,transparent 8px 16px)}
-.off .tile{background:#3a3c47;color:#b3b5c1}
-.servers h3{font-size:clamp(22px,2.4vw,30px)}
-.state{display:flex;gap:10px;align-items:baseline;color:#f2f2f5}
-.state::before{content:"";flex:none;width:11px;height:11px;border-radius:50%;background:var(--green)}
-.off .state::before{background:none;box-shadow:inset 0 0 0 3px #8b8e9b}
-.note{font-size:14px;margin-top:20px}
-
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px 72px;align-items:center}
-.split.flip{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
-.text{display:grid;gap:20px}
-.white .shot{box-shadow:0 24px 50px -22px #11121799}
-.peri{background:var(--peri)}
-
-.list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 48px;margin:0}
-.list dt{font:600 23px/1.2 Gabarito,system-ui,sans-serif;margin-bottom:8px}
-.list dd{margin:0;color:#3c3f4b}
-
-.status{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 72px}
-.status ul{margin:18px 0 0;padding:0;list-style:none}
-.status li{padding-block:14px;border-top:1px solid var(--line);color:var(--soft)}
-.status b{color:#f2f2f5;font-weight:600}
-.dark .warn{color:var(--amber);font-size:19px;font-weight:550}
-.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px 72px;align-items:center;margin-bottom:clamp(48px,6vw,80px)}
-.amber{background:var(--amber)}
-.amber h2{max-width:22ch}
-.flow{margin:0 0 clamp(48px,6vw,80px);padding:clamp(24px,3.500vw,44px);list-style:none;background:var(--ink);color:#f2f2f5;border-radius:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px}
-.flow li{position:relative;display:grid;align-content:start;gap:8px}
-.flow li+li::before{content:"";position:absolute;left:-26px;top:7px;width:12px;height:12px;border:solid var(--soft);border-width:3px 3px 0 0;transform:rotate(45deg)}
-.flow b{font:600 22px/1.2 Gabarito,system-ui,sans-serif}
-.flow span{color:var(--soft);font-size:16px}
-.flow .ask b{color:var(--amber)}
-.langs{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px 88px}
-.langs h3{font-size:clamp(48px,7vw,88px);font-weight:700;line-height:1;margin-bottom:18px}
-.langs p+p{margin-top:14px}
-.langs ul{margin:22px 0 0;padding:0;list-style:none}
-.langs li{padding-block:12px;border-top:1px solid #1112174d;font-weight:550}
-.size{font-weight:650}
-footer{border-top:1px solid var(--line);padding-block:32px;font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}
-
-@media(max-width:860px){
-.lead,.split,.split.flip,.status,.feat,.langs{grid-template-columns:minmax(0,1fr)}
-.split.flip .text{order:-1}
-.list{grid-template-columns:repeat(2,minmax(0,1fr))}
-.hero .shot{width:155%;max-width:none}
-.servers li{grid-template-columns:60px minmax(0,1fr);gap:4px 18px}
-.tile{width:60px;height:60px;border-radius:18px;grid-row:span 2;font-size:22px}
-.wire{display:none}
-.flow{grid-template-columns:minmax(0,1fr);gap:40px}
-.flow li+li::before{left:2px;top:-30px;transform:rotate(135deg)}
-}
-@media(max-width:560px){.list{grid-template-columns:minmax(0,1fr);gap:30px}nav ul{gap:0 16px}nav li a{font-size:15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wire::after{animation:none}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-<div class="wrap">
-<nav aria-label="Main">
-<a class="brand" href="./"><img src="assets/icon.svg" alt="" width="40" height="40">Veyra</a>
-<ul><li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#code">Rattle and Rust</a></li><li><a href="#status">Status</a></li></ul>
+<a class="skip" href="#main">Skip to the content</a>
+
+<!-- Drawings used across the page. --lit is the colour of the windows. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="ground" viewBox="0 0 240 200">
+<ellipse cx="120" cy="166" rx="116" ry="12" fill="#fff" opacity=".22"/>
+<path d="M12 164C28 141 70 131 120 131s92 10 108 33Z" fill="#f6d3a0"/>
+<path d="M136 131.500c46 2 78 12 92 32.500h-66c2-14-8-26-26-32.500Z" fill="#dba978"/>
+<path d="M32 151c16-24 50-34 90-34s72 10 88 34c-44-8-134-8-178 0Z" fill="#4cc596"/>
+<path d="M140 118c36 3 58 13 70 33-14-2.500-32-4.500-50-5.500 0-10-6-20-20-27.500Z" fill="#2c9a78"/>
+</symbol>
+<symbol id="tree" viewBox="0 0 40 70">
+<path d="M18 40h5v28h-5z" fill="#7a4b52"/><circle cx="20" cy="25" r="18" fill="#37b083"/><path d="M24 7.500a18 18 0 0 1-4 35.500c10-8 12-24 4-35.500Z" fill="#23836a"/>
+</symbol>
+<symbol id="isle-owls" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="44" y="78" width="34" height="58"/>
+<path d="M92 34h58v92H92z" fill="#6f6ff0"/><path d="M128 34h22v92h-22z" fill="#4a4ac2"/>
+<path d="M86 26h70v12H86z" fill="#2f2f8f"/>
+<path d="M119 4h4v24h-4z" fill="#2f2f8f"/><circle cx="121" cy="5" r="5" class="beacon"/>
+<g fill="var(--lit,#ffd257)"><path d="M100 48h12v12h-12zM100 70h12v12h-12zM100 92h12v12h-12zM132 48h12v12h-12zM132 92h12v12h-12z"/></g>
+<path d="M132 70h12v12h-12z" fill="#38389c"/>
+<path d="M156 104h36v24h-36z" fill="#ff8fab"/><path d="M178 104h14v24h-14z" fill="#d9628a"/><path d="M151 98h46v8h-46z" fill="#fff"/><path d="M162 111h11v9h-11z" fill="var(--lit,#ffd257)"/>
+</symbol>
+<symbol id="isle-family" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="160" y="68" width="42" height="68"/><use href="#tree" x="48" y="90" width="26" height="44"/>
+<path d="M130 46h12v26h-12z" fill="#b84d6d"/>
+<path d="M82 80h68v48H82z" fill="#fff4e2"/><path d="M124 80h26v48h-26z" fill="#e6cfd9"/>
+<path d="M72 84l44-38 44 38Z" fill="#ff7d92"/><path d="M116 46l44 38h-30Z" fill="#d9566f"/>
+<path d="M92 90h16v15H92z" fill="var(--lit,#ffd257)"/><path d="M130 90h13v15h-13z" fill="var(--lit,#ffd257)"/><path d="M111 104h12v24h-12z" fill="#6f6ff0"/>
+</symbol>
+<symbol id="isle-club" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="36" y="84" width="30" height="50"/>
+<path d="M70 86h92v42H70z" fill="#ffb95e"/><path d="M136 86h26v42h-26z" fill="#dc8a3a"/>
+<path d="M62 88l14-24h82l14 24Z" fill="#fff"/><path d="M134 64h24l14 24h-28Z" fill="#cfcff5"/>
+<path d="M80 128v-18a11 11 0 0 1 22 0v18ZM108 128v-18a11 11 0 0 1 22 0v18Z" fill="var(--lit,#ffd257)"/>
+<path d="M176 40h3v84h-3z" fill="#7a4b52"/><path class="flag" d="M179 42c12-6 18 6 32 0v20c-14 6-20-6-32 0Z" fill="#ff7d92"/>
+<path d="M170 140h62v5h-62zM182 145h4v20h-4zM216 145h4v20h-4z" fill="#8c5a4e"/>
+</symbol>
+<symbol id="isle-light" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="156" y="74" width="36" height="60"/>
+<path d="M102 126l7-78h26l7 78Z" fill="#fff"/><path d="M124 48h11l7 78h-14Z" fill="#cfcff5"/>
+<path d="M106.500 76h31l1.800 20h-34.600ZM103 114h38l1 12h-40Z" fill="#ff7d92"/>
+<path d="M108 28h28v18h-28z" fill="var(--lit,#ffd257)"/><path d="M103 44h38v6h-38zM106 28h32l-16-18Z" fill="#ff7d92"/>
+</symbol>
+<symbol id="isle-wild" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="70" y="62" width="46" height="74"/><use href="#tree" x="112" y="76" width="36" height="58"/><use href="#tree" x="150" y="90" width="26" height="42"/>
+</symbol>
+<symbol id="boat" viewBox="0 0 120 120">
+<path d="M58 10h4v78h-4z" fill="#7a4b52"/>
+<path d="M64 14c24 12 36 36 38 62H64Z" fill="#fff"/><path d="M64 48c14 4 28 14 37 26l1 2H64Z" fill="#d9d9fb"/>
+<path d="M56 26C44 40 32 58 28 76h28Z" fill="#8585ff"/>
+<path d="M14 84h94c-4 16-14 24-26 24H38C26 108 18 98 14 84Z" fill="#ff7d92"/><path d="M70 84h38c-4 16-14 24-26 24H64c6-6 8-14 6-24Z" fill="#d9566f"/>
+</symbol>
+</defs>
+</svg>
+
+<header class="hero" id="top">
+<nav class="bar" aria-label="Main">
+<a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="36" height="36">Veyra</a>
+<ul>
+<li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#code">Rattle</a></li><li><a class="go" href="#roadmap">Roadmap</a></li>
+</ul>
 </nav>
-<div class="lead">
-<h1>Group chat on servers you run yourselves</h1>
-<div>
-<p>Veyra is a desktop app with channels, roles, voice calls and screen sharing. Each community lives on its own server, and you see them all in one window.</p>
-<p>It's in development and there's no public download yet.</p>
+<div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div><div class="cloud c3" aria-hidden="true"></div>
+<div class="intro">
+<h1>Your group, on its own island</h1>
+<p>Veyra is a desktop chat app with voice calls and screen sharing. Every community runs on its own server, and you visit them all from one window.</p>
+<p class="cta"><a class="btn dark" href="#roadmap">Follow the voyage</a><a class="btn light" href="#servers">See how it works</a></p>
+<p class="small">In development. There's no public download yet.</p>
+</div>
+<div class="scene">
+<div class="sun" aria-hidden="true"></div>
+<svg class="isle i1" aria-hidden="true"><use href="#isle-owls"/></svg>
+<svg class="isle i2" aria-hidden="true"><use href="#isle-club"/></svg>
+<div class="sea" aria-hidden="true"><i class="wave w1"></i><i class="wave w2"></i><i class="wave w3"></i></div>
+<div class="tilt">
+<div class="app" id="app" role="group" aria-label="A small working model of the Veyra app">
+<div class="rail" id="rail"></div>
+<div class="side"><strong id="cname">Night Owls</strong><div id="chans"></div></div>
+<div class="chat">
+<div class="top"><span id="chan"># general</span></div>
+<div class="msgs" id="msgs"></div>
+<div class="typing" id="typing"></div>
+<form id="send"><label class="vh" for="msg">Message</label><input id="msg" maxlength="140" autocomplete="off" placeholder="Try it: write a message"><button aria-label="Send">➤</button></form>
+</div>
+<div class="members" id="members"></div>
 </div>
 </div>
-<img class="shot" src="assets/chat.webp" width="1366" height="768" alt="The Veyra app: a list of communities on the left, channels, a conversation with a poll, and the member list.">
+<p class="under">This is a small model of the app. Click around and type if you like. Nothing you write leaves this page.</p>
 </div>
 </header>
-<main>
-<section class="band dark" id="servers">
+
+<main id="main">
+<section class="ocean" id="servers">
+<div class="wrap">
+<div class="head mid">
+<h2>One goes dark, the rest carry on</h2>
+<p>Your app connects to each community directly. There's no central account either: your identity is a key made on your own device, so you don't need an email address or phone number. Try switching a server off.</p>
+</div>
+<div class="net">
+<div class="hub"><img src="assets/icon.svg" alt="" width="64" height="64"><b>Your app</b></div>
+<svg class="cables" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+<path d="M600 0C600 90 200 40 200 150"/><path d="M600 0V150"/><path d="M600 0C600 90 1000 40 1000 150"/>
+</svg>
+<ul class="isles" id="isles">
+<li><svg aria-hidden="true"><use href="#isle-owls"/></svg><h3>Night Owls</h3><p>on a friend's Windows PC</p><button type="button" aria-pressed="true">Switch off</button></li>
+<li><svg aria-hidden="true"><use href="#isle-family"/></svg><h3>Family</h3><p>on a small Linux computer at home</p><button type="button" aria-pressed="true">Switch off</button></li>
+<li><svg aria-hidden="true"><use href="#isle-club"/></svg><h3>Rowing club</h3><p>on a rented Linux server</p><button type="button" aria-pressed="true">Switch off</button></li>
+</ul>
+<p class="say" id="say" aria-live="polite">All three are online.</p>
+</div>
+</div>
+</section>
+
+<section class="deep" id="private">
 <div class="wrap">
 <div class="head">
-<h2>One app, many separate servers</h2>
-<p>Your app connects to each community directly. If one server goes down, the others carry on. There's no central account: your identity is a key made on your own device, so you don't need an email address or phone number.</p>
-</div>
-<ul class="servers">
-<li style="--c:#9b59b6"><span class="tile" aria-hidden="true">NG</span><span class="wire"></span><div><h3>Gaming group</h3><p>on a friend's Windows PC</p></div><p class="state">Connected</p></li>
-<li class="off"><span class="tile" aria-hidden="true">FA</span><span class="wire"></span><div><h3>Family</h3><p>on a small computer at home</p></div><p class="state">Offline, back when it's switched on</p></li>
-<li style="--c:#d97a26"><span class="tile" aria-hidden="true">RC</span><span class="wire"></span><div><h3>Rowing club</h3><p>on a rented Linux server</p></div><p class="state">Connected</p></li>
-</ul>
-<p class="note">Example communities. The server is one program with a setup page, for Windows and Linux.</p>
-</div>
-</section>
-
-<section class="band white" id="private">
-<div class="wrap split">
-<div class="text">
-<h2>Private chats stay between the people in them</h2>
+<h2>The server carries your message. It can't read it.</h2>
 <p>Direct messages, private groups, their files and their calls are end-to-end encrypted with MLS, an open internet standard. There is no master key.</p>
-<p>The server that passes a message along can see that you're talking and when, but not what you say. Community channels work differently: whoever runs that server can read them.</p>
 </div>
-<img class="shot" loading="lazy" src="assets/private-chat.webp" width="1036" height="700" alt="A private conversation in Veyra with an “End-to-end encrypted” label at the top.">
+<div class="post">
+<div class="desk"><b>You write</b><label class="vh" for="secret">Your message</label><input id="secret" maxlength="60" autocomplete="off" value="Meet at the shed at 6?"></div>
+<div class="lane" aria-hidden="true"><i></i></div>
+<div class="desk mid"><b>The server sees</b><span class="who">Ava to Ben, just now</span><code id="cipher">9f2c71e0a4d85b16c3e7</code></div>
+<div class="lane" aria-hidden="true"><i></i></div>
+<div class="desk"><b>Ben reads</b><span id="plain">Meet at the shed at 6?</span></div>
 </div>
-</section>
-
-<section class="band peri">
-<div class="wrap split flip">
-<img class="shot" loading="lazy" src="assets/files.webp" width="800" height="518" alt="The message box in Veyra with a picture, a PDF, an archive, a song and a video ready to send.">
-<div class="text">
-<h2>Keep your files on your own PC</h2>
-<p>Turn on one switch and the files you share are stored on your computer instead of the community's server. A NAS, an S3 bucket or WebDAV works too.</p>
-<p>You can take access back or delete a file later. People who already saved a copy keep it.</p>
-</div>
+<p class="foot">A drawing of the idea, not real encryption. Community channels work differently: whoever runs that server can read them.</p>
 </div>
 </section>
 
-<section class="band white" id="features">
+<section class="white" id="features">
 <div class="wrap">
-<div class="feat">
-<div class="text"><h2>What's in the app today</h2><p>The things you'd expect from a chat app, and nothing kept back for a paid plan.</p></div>
-<img class="shot" loading="lazy" src="assets/call.webp" width="787" height="343" alt="A group call in Veyra with three people, two of them speaking.">
+<div class="head"><h2>All the good stuff, none of it behind a paid plan</h2></div>
+<div class="bento">
+<article class="t-call">
+<div><h3>Hang out in voice</h3><p>Calls with camera, push to talk, noise suppression and a volume slider for each person.</p></div>
+<img loading="lazy" src="assets/call.webp" width="787" height="343" alt="A group call in Veyra with three people, two of them speaking.">
+</article>
+<article class="t-look">
+<div><h3>Make it yours</h3><p>Three themes, six accent colours and an editor for your own.</p></div>
+<div class="mini" id="mini" data-t="dark"><i></i><div><b>Ada</b><span>Looks good on midnight too.</span><b>Linus</b><span>Rose or mint?</span><em>Send</em></div></div>
+<div class="pick" id="themes"></div><div class="pick dots" id="accents"></div>
+</article>
+<article class="t-share">
+<h3>Share your screen</h3><p>A window or a whole screen, at up to its full resolution and 60 frames per second.</p>
+<div class="screen" aria-hidden="true"><svg viewBox="0 0 240 110" preserveAspectRatio="xMidYMax slice"><use href="#isle-light" x="60" y="-6" width="120" height="100"/></svg><i class="wave w2"></i><span>Live</span></div>
+</article>
+<article class="t-emoji">
+<h3>Your own emoji, everywhere</h3><p>Communities add emoji, stickers and GIFs, animated ones included. Custom emoji work in every chat, for free.</p>
+<div class="react" id="react"></div>
+</article>
+<article class="t-run">
+<h3>Run it your way</h3><p>Roles and permissions per channel, invites, timeouts, bans, slow mode and an audit log.</p>
+<ul class="roles"><li style="--c:#f0b232">Captain</li><li style="--c:#43b581">Crew</li><li style="--c:#5ca8f0">Guest</li></ul>
+</article>
+<article class="t-files">
+<img loading="lazy" src="assets/files.webp" width="800" height="518" alt="The message box in Veyra with a picture, a PDF, an archive, a song and a video ready to send.">
+<div><h3>Keep files on your own PC</h3><p>Turn on one switch and what you share is stored on your computer instead of the community's server. A NAS, an S3 bucket or WebDAV works too.</p><p>You can take access back later. People who already saved a copy keep it.</p></div>
+</article>
+<article class="t-more"><h3>And the everyday things</h3><p>Replies, reactions, mentions, pins, polls, search, voice messages, threads and forum channels.</p></article>
 </div>
-<dl class="list">
-<div><dt>Chat</dt><dd>Replies, reactions, mentions, pins, polls, search, voice messages, threads and forum channels.</dd></div>
-<div><dt>Voice and video</dt><dd>Calls with camera, push to talk, noise suppression and a volume slider for each person.</dd></div>
-<div><dt>Screen sharing</dt><dd>Share a window or a screen at up to its full resolution and 60 frames per second.</dd></div>
-<div><dt>Emoji, stickers and GIFs</dt><dd>Communities add their own, animated ones included. You can use custom emoji everywhere, for free.</dd></div>
-<div><dt>Running a community</dt><dd>Roles and permissions per channel, invites, timeouts, bans, slow mode and an audit log.</dd></div>
-<div><dt>Your look</dt><dd>Dark, light and midnight themes, plus an editor for making and sharing your own.</dd></div>
-</dl>
 </div>
 </section>
 
-<section class="band amber" id="code">
+<section class="amber" id="code">
 <div class="wrap">
 <div class="head">
 <h2>Rattle makes the decisions, Rust does the work</h2>
 <p>Veyra is also an experiment with Rattle, a new research language from Anthropic. It looks a lot like Rust, but its compiler can check a mathematical proof that a function does what it promises.</p>
 </div>
-<ol class="flow">
-<li><b>You press Send</b><span>The app, written in Rust, sends your message to the server.</span></li>
-<li><b>The server asks</b><span>The server, also Rust, looks up your roles and passes them on.</span></li>
-<li class="ask"><b>Rattle decides</b><span>May this person write in this channel? The answer is yes or no.</span></li>
-<li><b>The server acts</b><span>On a yes, it saves the message and delivers it. On a no, it refuses.</span></li>
-</ol>
+<div class="judge">
+<form id="rule">
+<h3>May Jonah write in #general?</h3>
+<label><input type="checkbox" id="r-send" checked><i></i>Jonah may send messages here</label>
+<label><input type="checkbox" id="r-time"><i></i>Jonah is timed out</label>
+<label><input type="checkbox" id="r-admin"><i></i>Jonah is an admin</label>
+</form>
+<div class="verdict" id="verdict" aria-live="polite"><b>Yes</b><span>Jonah has the permission and isn't timed out.</span></div>
+</div>
+<p class="foot">In Veyra, the server is written in Rust and asks Rattle questions like this one. This demo copies the rule in JavaScript.</p>
 <div class="langs">
 <div>
 <h3>Rattle</h3>
@@ -223,23 +224,47 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 </div>
 </section>
 
-<section class="band dark" id="status">
+<section class="voyage" id="roadmap">
 <div class="wrap">
-<div class="head"><h2>Where it stands</h2><p class="warn">Veyra is experimental. Nobody outside the project has audited its security, so don't rely on it for anything sensitive yet.</p></div>
-<div class="status">
-<div><h3>Working now</h3><ul>
-<li><b>The app</b> runs on Windows and Linux. It hasn't been tested on a Mac.</li>
-<li><b>The server</b> runs on Windows and Linux, with SQLite built in or PostgreSQL if you prefer it.</li>
-</ul></div>
-<div><h3>Being worked on</h3><ul>
-<li><b>GIF search</b> through KLIPY, with a switch in the settings to turn it off.</li>
-<li><b>Everyday polish</b>, such as an inbox for mentions, message forwarding and full keyboard control.</li>
-<li><b>A first public release.</b> There's no date yet, and the source code is still private.</li>
-</ul></div>
+<div class="head mid">
+<h2>The voyage so far</h2>
+<p>Veyra went from an empty folder to encrypted group calls in under two days. Scroll to sail along. The boat stops where the work is today.</p>
+</div>
+<div class="route" id="route">
+<svg class="path" aria-hidden="true"><path class="plan"/><path class="done"/></svg>
+<svg class="ship" id="ship" aria-hidden="true"><use href="#boat"/></svg>
+<ol>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time datetime="2026-12-20">20 December</time><h3>Land</h3><p>The first working version: communities, channels and text chat, with the rules proved in Rattle. Encrypted private chats followed the same night.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-21">21 December, night</time><h3>A real desktop app</h3><p>The native app in Rust, with voice messages and the first voice calls.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-21">21 December, morning</time><h3>The big build</h3><p>Video, screen sharing, threads, forums, polls, custom emoji, friends and moderation. The server became one program with a setup page.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-21">21 December, evening</time><h3>Your files, your PC</h3><p>Storage on your own computer, a relay that hides your IP address from people who open your files, better voice quality, and PostgreSQL as an option.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-22">22 December</time><h3>Encrypted calls and a big polish</h3><p>End-to-end encrypted calls in private chats and groups. Then animated emoji, stickers, a theme editor, sounds and a share picker with previews.</p></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time>Right now</time><h3>On the workbench</h3><ul><li>GIF search with KLIPY, with an off switch</li><li>Replies and reactions in private chats</li><li>An inbox for mentions</li><li>Forwarding and saved messages</li><li>Word filters and a rules screen for communities</li><li>Using the whole app from the keyboard</li></ul></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Next in sight</time><h3>Calls out in the wild</h3><p>Testing calls between different home networks, and bringing down memory use on Windows.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Further out</time><h3>Community channels nobody else can read</h3><p>End-to-end encryption for community channels too, and encrypted copies of your files so they stay reachable when your PC is off.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>Signed installers and automatic updates. There's no date yet.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Beyond the map</time><h3>Mac and phones</h3><p>The app hasn't been tried on a Mac yet, and phone apps are only an idea so far.</p></div></li>
+</ol>
 </div>
 </div>
 </section>
+
+<section class="shore">
+<div class="wrap">
+<h2>Still early days</h2>
+<p>Veyra is experimental. Nobody outside the project has audited its security, so don't rely on it for anything sensitive yet. The app and the server run on Windows and Linux, and the source code is still private.</p>
+</div>
+<div class="sea" aria-hidden="true"><i class="wave w1"></i><i class="wave w2"></i><i class="wave w3"></i></div>
+</section>
 </main>
-<footer class="dark"><div class="wrap"><p>Veyra is an independent project by <a href="https://github.com/Nowalski">Nowalski</a>.</p><p>No cookies or trackers here. Hosted on GitHub Pages. People in the screenshots are made up.</p></div></footer>
+<footer>
+<div class="wrap">
+<p>Veyra is an independent project by <a href="https://github.com/Nowalski">Nowalski</a>.</p>
+<ul><li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#code">Rattle and Rust</a></li><li><a href="#roadmap">Roadmap</a></li></ul>
+<button type="button" id="still" aria-pressed="false">Pause animations</button>
+<p>No cookies or trackers here. Hosted on GitHub Pages. The people and communities shown are made up.</p>
+</div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>
