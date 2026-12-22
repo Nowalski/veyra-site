@@ -8,6 +8,9 @@
 <meta property="og:title" content="Veyra">
 <meta property="og:description" content="A desktop chat app for communities that run their own servers. In development.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://nowalski.github.io/veyra-site/">
+<meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#8585ff">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
@@ -50,7 +53,11 @@ nav li a:hover{text-decoration:underline}
 .servers{margin:0;padding:0;list-style:none}
 .servers li{display:grid;grid-template-columns:72px minmax(40px,1fr) minmax(0,2.4fr) minmax(0,2fr);align-items:center;gap:20px;padding-block:18px}
 .tile{width:72px;height:72px;border-radius:22px;display:grid;place-items:center;font:700 26px Gabarito,system-ui,sans-serif;color:#fff;background:var(--c)}
-.wire{height:3px;border-radius:2px;background:var(--c)}
+.wire{height:3px;border-radius:2px;background:var(--c);container-type:inline-size}
+.wire::after{content:"";display:block;width:11px;height:11px;margin-top:-4px;border-radius:50%;background:#fff;animation:go 3.200s ease-in-out infinite alternate}
+.off .wire::after{display:none}
+li:last-child .wire::after{animation-delay:-1.400s}
+@keyframes go{to{transform:translateX(calc(100cqw - 11px))}}
 .off .wire{background:repeating-linear-gradient(90deg,#646775 0 8px,transparent 8px 16px)}
 .off .tile{background:#3a3c47;color:#b3b5c1}
 .servers h3{font-size:clamp(22px,2.4vw,30px)}
@@ -73,22 +80,38 @@ nav li a:hover{text-decoration:underline}
 .status ul{margin:18px 0 0;padding:0;list-style:none}
 .status li{padding-block:14px;border-top:1px solid var(--line);color:var(--soft)}
 .status b{color:#f2f2f5;font-weight:600}
-.warn{background:var(--amber);color:var(--ink);padding-block:26px}
-.warn p{max-width:none;font-size:19px;font-weight:550}
+.dark .warn{color:var(--amber);font-size:19px;font-weight:550}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px 72px;align-items:center;margin-bottom:clamp(48px,6vw,80px)}
+.amber{background:var(--amber)}
+.amber h2{max-width:22ch}
+.flow{margin:0 0 clamp(48px,6vw,80px);padding:clamp(24px,3.500vw,44px);list-style:none;background:var(--ink);color:#f2f2f5;border-radius:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px}
+.flow li{position:relative;display:grid;align-content:start;gap:8px}
+.flow li+li::before{content:"";position:absolute;left:-26px;top:7px;width:12px;height:12px;border:solid var(--soft);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.flow b{font:600 22px/1.2 Gabarito,system-ui,sans-serif}
+.flow span{color:var(--soft);font-size:16px}
+.flow .ask b{color:var(--amber)}
+.langs{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px 88px}
+.langs h3{font-size:clamp(48px,7vw,88px);font-weight:700;line-height:1;margin-bottom:18px}
+.langs p+p{margin-top:14px}
+.langs ul{margin:22px 0 0;padding:0;list-style:none}
+.langs li{padding-block:12px;border-top:1px solid #1112174d;font-weight:550}
+.size{font-weight:650}
 footer{border-top:1px solid var(--line);padding-block:32px;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}
 
 @media(max-width:860px){
-.lead,.split,.split.flip,.status{grid-template-columns:minmax(0,1fr)}
+.lead,.split,.split.flip,.status,.feat,.langs{grid-template-columns:minmax(0,1fr)}
 .split.flip .text{order:-1}
 .list{grid-template-columns:repeat(2,minmax(0,1fr))}
 .hero .shot{width:155%;max-width:none}
 .servers li{grid-template-columns:60px minmax(0,1fr);gap:4px 18px}
 .tile{width:60px;height:60px;border-radius:18px;grid-row:span 2;font-size:22px}
 .wire{display:none}
+.flow{grid-template-columns:minmax(0,1fr);gap:40px}
+.flow li+li::before{left:2px;top:-30px;transform:rotate(135deg)}
 }
 @media(max-width:560px){.list{grid-template-columns:minmax(0,1fr);gap:30px}nav ul{gap:0 16px}nav li a{font-size:15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wire::after{animation:none}}
 </style>
 </head>
 <body>
@@ -96,7 +119,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <div class="wrap">
 <nav aria-label="Main">
 <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="40" height="40">Veyra</a>
-<ul><li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#status">Status</a></li></ul>
+<ul><li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#code">Rattle and Rust</a></li><li><a href="#status">Status</a></li></ul>
 </nav>
 <div class="lead">
 <h1>Group chat on servers you run yourselves</h1>
@@ -148,7 +171,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 
 <section class="band white" id="features">
 <div class="wrap">
-<div class="head"><h2>What's in the app today</h2></div>
+<div class="feat">
+<div class="text"><h2>What's in the app today</h2><p>The things you'd expect from a chat app, and nothing kept back for a paid plan.</p></div>
+<img class="shot" loading="lazy" src="assets/call.webp" width="787" height="343" alt="A group call in Veyra with three people, two of them speaking.">
+</div>
 <dl class="list">
 <div><dt>Chat</dt><dd>Replies, reactions, mentions, pins, polls, search, voice messages, threads and forum channels.</dd></div>
 <div><dt>Voice and video</dt><dd>Calls with camera, push to talk, noise suppression and a volume slider for each person.</dd></div>
@@ -160,16 +186,50 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 </div>
 </section>
 
-<div class="warn"><div class="wrap"><p>Veyra is experimental. Nobody outside the project has audited its security, so don't rely on it for anything sensitive yet.</p></div></div>
+<section class="band amber" id="code">
+<div class="wrap">
+<div class="head">
+<h2>Rattle makes the decisions, Rust does the work</h2>
+<p>Veyra is also an experiment with Rattle, a new research language from Anthropic. It looks a lot like Rust, but its compiler can check a mathematical proof that a function does what it promises.</p>
+</div>
+<ol class="flow">
+<li><b>You press Send</b><span>The app, written in Rust, sends your message to the server.</span></li>
+<li><b>The server asks</b><span>The server, also Rust, looks up your roles and passes them on.</span></li>
+<li class="ask"><b>Rattle decides</b><span>May this person write in this channel? The answer is yes or no.</span></li>
+<li><b>The server acts</b><span>On a yes, it saves the message and delivers it. On a no, it refuses.</span></li>
+</ol>
+<div class="langs">
+<div>
+<h3>Rattle</h3>
+<p class="size">About 2,500 lines, plus 2,200 lines of contracts and proofs</p>
+<p>Nine sets of rules cover permissions, moderation, messages, threads, private chats, files, the relay, voice and reactions. Some of what's proved about them:</p>
+<ul>
+<li>Nobody can hand out a permission they don't have.</li>
+<li>Only the author can edit a message.</li>
+<li>Moderators can't act against someone ranked level with them or higher.</li>
+<li>A deleted file never becomes available again.</li>
+<li>Uploads can't push storage past its limit.</li>
+</ul>
+</div>
+<div>
+<h3>Rust</h3>
+<p class="size">About 157,000 lines</p>
+<p>Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.</p>
+<p>The proofs cover the rules, not this part. The Rust code is checked with ordinary tests.</p>
+<p>Rattle only runs on 64-bit Intel and AMD Linux for now. Servers on Windows use a Rust copy of the same rules, and tests compare the two on thousands of random cases.</p>
+<p><a href="https://github.com/anthropics/rattle">Rattle on GitHub</a></p>
+</div>
+</div>
+</div>
+</section>
 
 <section class="band dark" id="status">
 <div class="wrap">
-<div class="head"><h2>Where it stands</h2></div>
+<div class="head"><h2>Where it stands</h2><p class="warn">Veyra is experimental. Nobody outside the project has audited its security, so don't rely on it for anything sensitive yet.</p></div>
 <div class="status">
 <div><h3>Working now</h3><ul>
-<li><b>The app</b> runs on Windows and Linux. It's a native program written in Rust, not a web page in a window.</li>
+<li><b>The app</b> runs on Windows and Linux. It hasn't been tested on a Mac.</li>
 <li><b>The server</b> runs on Windows and Linux, with SQLite built in or PostgreSQL if you prefer it.</li>
-<li><b>The rules</b> for permissions, invites and storage are written in Rattle, a research language whose compiler checks proofs about the code.</li>
 </ul></div>
 <div><h3>Being worked on</h3><ul>
 <li><b>GIF search</b> through KLIPY, with a switch in the settings to turn it off.</li>
@@ -180,6 +240,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 </div>
 </section>
 </main>
-<footer class="dark"><div class="wrap"><p>Veyra is made by <a href="https://github.com/Nowalski">Nowalski</a>.</p><p>No cookies or trackers here. Hosted on GitHub Pages. People in the screenshots are made up.</p></div></footer>
+<footer class="dark"><div class="wrap"><p>Veyra is an independent project by <a href="https://github.com/Nowalski">Nowalski</a>.</p><p>No cookies or trackers here. Hosted on GitHub Pages. People in the screenshots are made up.</p></div></footer>
 </body>
 </html>
