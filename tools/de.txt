@@ -187,8 +187,8 @@ End-to-end encrypted</span>
 Community calls with a lock
 = Community-Anrufe mit Schloss
 
-Voice channels can be end-to-end encrypted too, with camera and screen. New communities start that way. Encrypted text channels are an early trial that a server owner has to switch on. In all other text channels, whoever runs the server can read along. <a href="help/#encryption">Who can read what</a>
-= Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. In neuen Communitys ist das von Anfang an so. Verschlüsselte Textkanäle gibt es als frühen Test, den der Serverbetreiber einschalten muss. Alle anderen Textkanäle kann er mitlesen. <a href="help/#encryption">Wer kann was lesen?</a>
+Voice channels can be end-to-end encrypted too, with camera and screen. New communities start that way. Text channels aren't yet, so whoever runs the server can read them. Their encryption is built, but stays switched off until it has been checked independently. <a href="help/#encryption">Who can read what</a>
+= Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. In neuen Communitys ist das von Anfang an so. Textkanäle sind es noch nicht: Wer den Server betreibt, kann sie lesen. Ihre Verschlüsselung ist schon gebaut, bleibt aber ausgeschaltet, bis sie unabhängig geprüft ist. <a href="help/#encryption">Wer kann was lesen?</a>
 
 All the good stuff, none of it behind a paid plan
 = Alles, was Spaß macht, und nichts davon kostet extra
@@ -586,8 +586,8 @@ Testing the newest features on Windows and Linux
 Refining calls, bots and server backups
 = Anrufe, Bots und Server-Backups verfeinern
 
-Refining encrypted community text channels
-= Verschlüsselte Textkanäle für Communitys verfeinern
+Checking the new encryption for text channels
+= Die neue Verschlüsselung für Textkanäle prüfen
 
 Next in sight
 = Als Nächstes in Sicht
@@ -604,8 +604,8 @@ Further out
 Encryption for every channel
 = Verschlüsselung für jeden Kanal
 
-An outside review of encrypted text channels, so that new channels can start encrypted, and the app in more languages.
-= Eine unabhängige Prüfung der verschlüsselten Textkanäle, damit neue Kanäle von Anfang an verschlüsselt sein können, und die App in weiteren Sprachen.
+Encrypted text channels switched on once they have been checked independently, and the app in more languages.
+= Verschlüsselte Textkanäle, sobald sie unabhängig geprüft sind, und die App in weiteren Sprachen.
 
 The harbour
 = Der Hafen
@@ -1312,8 +1312,8 @@ Voice channels with a lock
 Voice channels marked <b>Not encrypted</b>
 = Sprachkanäle mit dem Hinweis <b>Nicht verschlüsselt</b>
 
-All other text channels and their files
-= Alle anderen Textkanäle und ihre Dateien
+Community text channels and their files
+= Textkanäle von Communitys und ihre Dateien
 
 There is no master key and no recovery key. The people who make Veyra can't open your messages either.
 = Es gibt keinen Generalschlüssel und keinen Wiederherstellungsschlüssel. Auch die Entwickler von Veyra können deine Nachrichten nicht öffnen.
@@ -3157,8 +3157,8 @@ Right-click menus everywhere
 Veyra speaks German
 = Veyra spricht Deutsch
 
-The app in English and German, right-click menus almost everywhere, a window that shows what's new, private files that can be fetched from the sender again, storage that stays reachable through several relays, and encrypted text channels as an early trial.
-= Die App auf Deutsch und Englisch, Rechtsklick-Menüs fast überall, ein Fenster mit allen Neuigkeiten, private Dateien, die man beim Absender erneut anfordern kann, eigener Speicher, der über mehrere Relays erreichbar bleibt, und verschlüsselte Textkanäle als früher Test.
+The app in English and German, right-click menus almost everywhere, a window that shows what's new, private files that can be fetched from the sender again, and storage that stays reachable through several relays.
+= Die App auf Deutsch und Englisch, Rechtsklick-Menüs fast überall, ein Fenster mit allen Neuigkeiten, private Dateien, die man beim Absender erneut anfordern kann, und eigener Speicher, der über mehrere Relays erreichbar bleibt.
 
 Right-click almost anything for its menu: channels, people, mentions, emoji, files and search results.
 = Fast alles hat ein Menü, das du mit der rechten Maustaste öffnest: Kanäle, Personen, Erwähnungen, Emojis, Dateien und Suchergebnisse.
@@ -3178,23 +3178,20 @@ Choose <b>Ask the sender's app</b>. The file comes from the sender's computer as
 For this, Veyra keeps a locked copy of the files you send in private chats on your computer, for 30 days and up to 2 GB. Files with a time limit and chats with disappearing messages have no such copy. You can switch the copies off next to a file's time limit before you send it.
 = Dafür behält Veyra 30 Tage lang eine verschlüsselte Kopie der Dateien, die du in privaten Chats sendest, bis insgesamt 2 GB auf deinem Computer. Von Dateien mit Zeitlimit und in Chats mit verschwindenden Nachrichten gibt es keine Kopie. Vor dem Senden kannst du die Kopien neben dem Zeitlimit der Datei ausschalten.
 
-Text channels with a lock, and their files
-= Textkanäle mit Schloss und ihre Dateien
+Encryption for text channels
+= Verschlüsselung für Textkanäle
 
-Encrypted text channels
-= Verschlüsselte Textkanäle
+End-to-end encryption for community text channels is built, but switched off. It stays off until it has been checked independently. Until then, please assume that whoever runs the server can read every text channel. This is how it will work:
+= Die Ende-zu-Ende-Verschlüsselung für Textkanäle von Communitys ist gebaut, aber ausgeschaltet. Das bleibt so, bis sie unabhängig geprüft ist. Geh bis dahin davon aus, dass der Serverbetreiber jeden Textkanal lesen kann. So wird sie funktionieren:
 
-These are an early trial that nobody outside the project has reviewed. They exist only on servers whose owner has switched them on. Whoever manages the community can then turn on <b>Encryption</b> in the settings of a channel, or when creating one.
-= Sie sind ein früher Test, den noch niemand außerhalb des Projekts geprüft hat. Es gibt sie nur auf Servern, deren Betreiber sie eingeschaltet hat. Wer die Community verwaltet, kann dann in den Einstellungen eines Kanals oder beim Erstellen die <b>Verschlüsselung</b> einschalten.
+Whoever manages the community switches it on for each channel. A lock at the top of the channel lists every device that holds the keys.
+= Wer die Community verwaltet, schaltet sie für jeden Kanal einzeln ein. Ein Schloss oben im Kanal zeigt alle Geräte, die die Schlüssel haben.
 
-The lock at the top of the channel lists every device that holds the keys, with its safety number.
-= Das Schloss oben im Kanal zeigt alle Geräte, die die Schlüssel haben, mit ihrer Sicherheitsnummer.
-
-Messages from before encryption was switched on stay readable for the server.
+Messages from before it was switched on stay readable for the server.
 = Nachrichten aus der Zeit vor dem Einschalten bleiben für den Server lesbar.
 
-Webhooks, followed channels and link previews don't work there. The search covers only what your device has opened, and older versions of Veyra can't take part.
-= Webhooks, gefolgte Kanäle und Linkvorschauen funktionieren dort nicht. Die Suche findet nur, was dein Gerät schon geöffnet hat, und ältere Versionen von Veyra können nicht teilnehmen.
+Webhooks, followed channels and link previews won't work in encrypted channels. The search will cover only what your device has opened.
+= Webhooks, gefolgte Kanäle und Linkvorschauen funktionieren in verschlüsselten Kanälen nicht. Die Suche findet dort nur, was dein Gerät schon geöffnet hat.
 
 The small arrow beside mute and deafen changes your microphone, your speakers and their volume. A press on someone's <b>LIVE</b> badge in the channel list shows you their screen.
 = Über den kleinen Pfeil neben diesen Buttons wechselst du Mikrofon und Lautsprecher und änderst ihre Lautstärke. Mit einem Klick auf <b>LIVE</b> neben einem Namen in der Kanalliste siehst du den Bildschirm dieser Person.
