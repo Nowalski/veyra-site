@@ -166,7 +166,7 @@ isles.forEach(li => $('button', li).setAttribute('aria-describedby', ($('h3', li
 {
   const setup = $('#setup'), plot = $('#plot'), sign = $('#sign');
   let step = 0, name = 'Night Swimmers', way = 0, voice = true, files = false;
-  const bars = [0, 1, 2, 3].map(() => el('i')), page = el('div', { className: 'page' });
+  const bars = [0, 1, 2, 3].map(() => el('i')), names = ['Name', 'Access', 'Extras', 'Ready'].map(t => el('span', { textContent: t })), page = el('div', { className: 'page' });
   const back = el('button', { type: 'button', textContent: 'Back', onclick: () => go(step - 1) }), next = el('button', { type: 'button', className: 'main', onclick: () => go(step === 3 ? 0 : step + 1) });
   const option = (type, on, title, text, pick) => { const i = el('input', { type, name: type === 'radio' ? 'way' : '', checked: on, onchange: () => { pick(i.checked); build(); } }); return el('label', { className: 'pickme' }, i, el('span', {}, el('b', { textContent: title }), text)); };
   const pages = [
@@ -176,15 +176,24 @@ isles.forEach(li => $('button', li).setAttribute('aria-describedby', ($('h3', li
       option('radio', way === 1, 'With a domain name', 'It gets a free certificate by itself.', () => way = 1),
       option('radio', way === 2, 'I\'ll set it up myself', 'For a VPN, a tunnel or your home network.', () => way = 2)],
     () => [el('h4', { textContent: 'Voice and storage' }), option('checkbox', voice, 'Voice channels', 'On from the start.', v => voice = v), option('checkbox', files, 'Keep my own files here', 'Share from this computer, take access back later.', v => files = v)],
-    () => [el('h4', { textContent: `${name} is running` }), el('p', { textContent: 'Send your friends the invite:' }), el('code', { textContent: `veyra://join/${name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'home'}` }), el('p', { textContent: 'It can back itself up every night into one encrypted file. The same file moves everything to another computer.' })],
+    () => {
+      const link = `veyra://join/${name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'home'}`;
+      const copy = el('button', { type: 'button', textContent: 'Copy', onclick: async () => { try { await navigator.clipboard.writeText(link); copy.textContent = 'Copied'; } catch { copy.textContent = 'Select it'; } } });
+      const state = (on, text) => el('li', { className: on ? 'ok' : '', textContent: text });
+      return [el('h4', { textContent: `${name} is online` }), el('p', { textContent: 'Send your friends the invite:' }), el('div', { className: 'invite' }, el('code', { textContent: link }), copy),
+        el('ul', { className: 'states' }, state(true, 'Server running'), state(voice, voice ? 'Voice channels ready' : 'Voice channels off'), state(files, files ? 'Your files stay on this computer' : 'Personal file storage off')),
+        el('p', { textContent: 'An encrypted backup can run every night, and the same file moves the server to another computer.' })];
+    },
   ];
   function build() {
     sign.textContent = name;
-    const away = (s, v) => $(s, plot).classList.toggle('away', v);
-    away('.p-light', step < 1); away('.p-voice', step < 2 || !voice); away('.p-files', step < 2 || !files); away('.p-boats', step < 3); plot.classList.toggle('dark', step < 3);
+    // The board is as wide as the name on it.
+    const w = Math.max(96, sign.getComputedTextLength() + 34); $$('rect', plot).forEach((r, i) => { r.setAttribute('width', w - i * 8); r.setAttribute('x', i * 4 - w / 2); });
+    const away = (s, v) => $$(s, plot).forEach(n => n.classList.toggle('away', v));
+    away('.p-light', step < 1); away('.p-voice', step < 2 || !voice); away('.p-files', step < 2 || !files); away('.p-boats', step < 3); away('.p-lamps', step < 1); plot.classList.toggle('dark', step < 3);
   }
-  function go(n) { step = n; bars.forEach((b, i) => b.classList.toggle('full', i <= n)); page.replaceChildren(...pages[n]()); back.hidden = !n; next.textContent = ['Next', 'Next', 'Start my server', 'Build another'][n]; build(); }
-  setup.replaceChildren($('h3', setup), el('div', { className: 'steps', ariaHidden: 'true' }, ...bars), page, el('div', { className: 'turn' }, back, next)); go(0);
+  function go(n) { step = n; [bars, names].forEach(l => l.forEach((b, i) => b.classList.toggle('full', i <= n))); page.replaceChildren(...pages[n]()); back.hidden = !n; next.textContent = ['Next', 'Next', 'Start my server', 'Build another'][n]; build(); }
+  setup.replaceChildren($('h3', setup), el('div', { className: 'steps', ariaHidden: 'true' }, ...bars), el('div', { className: 'names', ariaHidden: 'true' }, ...names), page, el('div', { className: 'turn' }, back, next)); go(0);
 }
 
 /* ---------- what the server sees ---------- */
@@ -340,7 +349,9 @@ function draw() {
   ship.style.transform = `translate(${p.x - size / 2}px,${p.y - size * .86}px) rotate(${rock}deg) scaleX(${face2})`;
   done.style.strokeDasharray = `${at} ${total}`;
 }
-function sail() { at += (goal - at) * (paused ? 1 : .12); draw(); if (Math.abs(goal - at) > .5) requestAnimationFrame(sail); else moving = false; }
+// The same speed on every screen, however many frames it draws.
+let last = 0;
+function sail(now) { const gone = Math.min(now - last, 200); last = now; at += (goal - at) * (paused ? 1 : 1 - .88 ** (Math.max(gone, 1) / 16.7)); draw(); if (Math.abs(goal - at) > .5) requestAnimationFrame(sail); else moving = false; }
 addEventListener('scroll', () => { steer(); if (!moving) { moving = true; requestAnimationFrame(sail); } }, { passive: true });
 const resized = new ResizeObserver(chart); resized.observe(route);
 

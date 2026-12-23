@@ -123,6 +123,7 @@
 <div class="sun" aria-hidden="true"></div>
 <svg class="isle i1" aria-hidden="true"><use href="#isle-owls"/></svg>
 <svg class="isle i2" aria-hidden="true"><use href="#isle-club"/></svg>
+<svg class="isle i3" aria-hidden="true"><use href="#isle-light"/></svg>
 <div class="sea" aria-hidden="true"><i class="wave w1"></i><svg class="ferry"><use href="#boat"/></svg><i class="wave w2"></i><i class="wave w3"></i></div>
 <div class="stage">
 <div class="app" id="app" role="group" aria-label="A small working model of the Veyra app">
@@ -168,15 +169,39 @@
 <p>The server app is one program with a setup page. It asks four short things:</p>
 <ol><li>Name your community.</li><li>Let it open the way in through your router, or use your own domain.</li><li>Keep voice channels on, and store your own files there if you like.</li><li>Send your friends the invite.</li></ol>
 </div>
-<svg class="plot" id="plot" viewBox="0 0 480 400" role="img" aria-label="An island with a house, a lighthouse and a stage, and two boats arriving.">
-<g class="p-boats"><use href="#boat" x="6" y="262" width="92" height="92"/><use href="#boat" x="392" y="286" width="76" height="76"/></g>
-<use href="#ground" width="480" height="400"/>
-<g class="p-house"><path d="M150 170h110v88H150z" fill="#fff4e2"/><path d="M218 170h42v88h-42z" fill="#e6cfd9"/><path d="M132 176l73-64 73 64Z" fill="#6f6ff0"/><path d="M205 112l73 64h-50Z" fill="#4a4ac2"/><g class="glass"><path d="M164 188h26v26h-26zM228 188h22v26h-22z"/></g><path d="M196 212h20v46h-20z" fill="#ff7d92"/></g>
-<g class="p-light"><path class="beam" d="M322 96L470 40v112Z"/><path d="M296 252l12-140h28l12 140Z" fill="#fff"/><path d="M326 112h10l12 140h-22Z" fill="#cfcff5"/><path d="M304 158h36l3 30h-42ZM299 216h46l3 26h-52Z" fill="#ff7d92"/><path class="glass" d="M306 80h32v32h-32z"/><path d="M300 108h44v8h-44zM304 80h36l-18-24Z" fill="#ff7d92"/></g>
-<g class="p-voice"><path d="M66 208h34v54H66z" fill="#25254f"/><circle cx="83" cy="222" r="6" fill="#ff7d92"/><circle cx="83" cy="244" r="11" fill="#ff7d92"/><path class="note" d="M108 182v-26l20-5v25a6 5 0 1 1-4-5v-14l-12 3v22a6 5 0 1 1-4-5Z" fill="#ffd257"/></g>
-<g class="p-files"><path d="M362 236h44v32h-44z" fill="#ffb95e"/><path d="M362 236h44v10h-44z" fill="#dc8a3a"/><path d="M378 244h12v9h-12z" fill="#fff4e2"/></g>
-<g class="p-sign"><path d="M236 290h7v50h-7z" fill="#7a4b52"/><path d="M146 278h188v36H146z" fill="#fff"/><path d="M146 308h188v6H146z" fill="#cfcff5"/><text x="240" y="301" text-anchor="middle" id="sign">Night Swimmers</text></g>
-</svg>
+<div class="bay"><svg class="plot" id="plot" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="An island at night with a house, a lighthouse, speakers and a boathouse, and two boats arriving.">
+<defs>
+<linearGradient id="n-sky" x2="0" y2="1"><stop stop-color="#141445"/><stop offset=".6" stop-color="#4b409e"/><stop offset="1" stop-color="#a07ac4"/></linearGradient>
+<linearGradient id="n-sea" x2="0" y2="1"><stop stop-color="#6a62d8"/><stop offset="1" stop-color="#3a3ab4"/></linearGradient>
+<linearGradient id="n-beam"><stop stop-color="#ffe9a8" stop-opacity=".75"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></linearGradient>
+<radialGradient id="n-glow"><stop stop-color="#ffd257" stop-opacity=".6"/><stop offset="1" stop-color="#ffd257" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M0 0h640v340H0z" fill="url(#n-sky)"/><g class="stars" fill="#fff"><circle cx="251" cy="89" r="1"/><circle cx="415" cy="134" r="1"/><circle cx="102" cy="29" r="1"/><circle cx="421" cy="152" r="1.3"/><circle cx="70" cy="68" r="1.8"/><circle cx="559" cy="104" r="1.3"/><circle cx="186" cy="223" r="1"/><circle cx="278" cy="66" r="1"/><circle cx="276" cy="216" r="1.3"/><circle cx="208" cy="54" r="1.3"/><circle cx="306" cy="172" r="1.8"/><circle cx="391" cy="34" r="1.8"/><circle cx="355" cy="183" r="1.3"/><circle cx="528" cy="75" r="1"/><circle cx="263" cy="133" r="1.3"/><circle cx="101" cy="221" r="1.8"/><circle cx="317" cy="13" r="1.3"/><circle cx="596" cy="192" r="1.3"/><circle cx="530" cy="61" r="1.3"/><circle cx="443" cy="165" r="1.3"/><circle cx="451" cy="127" r="1"/><circle cx="248" cy="90" r="1.3"/><circle cx="54" cy="32" r="1"/><circle cx="483" cy="172" r="1.3"/><circle cx="541" cy="148" r="1.8"/><circle cx="492" cy="191" r="1.3"/><circle cx="158" cy="184" r="1"/><circle cx="78" cy="117" r="1"/><circle cx="461" cy="82" r="1"/><circle cx="374" cy="123" r="1.8"/><circle cx="612" cy="94" r="1.8"/><circle cx="581" cy="62" r="1.3"/><circle cx="113" cy="226" r="1"/><circle cx="244" cy="83" r="1.8"/></g>
+<circle cx="104" cy="92" r="52" fill="#fff4d6" opacity=".12"/><circle cx="104" cy="92" r="32" fill="#fff4d6"/><g fill="#ecd9b4"><circle cx="94" cy="84" r="6"/><circle cx="115" cy="99" r="8"/><circle cx="103" cy="110" r="3.500"/></g>
+<path d="M0 332c30-22 70-26 104-10 20-10 44-6 62 10ZM474 332c24-14 52-16 76-6 26-18 64-14 90 6Z" fill="#6f5fb6"/>
+<path d="M0 330h640v190H0z" fill="url(#n-sea)"/><path d="M66 344h78v4H66zM80 358h54v4H80zM74 372h44v4H74zM92 386h30v4H92z" fill="#fff4d6" opacity=".3"/>
+<ellipse cx="320" cy="428" rx="276" ry="24" fill="#fff" opacity=".2"/>
+<g class="p-light"><g class="beam"><path d="M420 134L720 14V230Z" fill="url(#n-beam)" opacity=".45"/><path d="M420 134L720 66V172Z" fill="url(#n-beam)" opacity=".7"/></g></g>
+<use href="#tree" x="112" y="286" width="42" height="74"/><use href="#tree" x="352" y="252" width="38" height="66"/><use href="#tree" x="500" y="308" width="34" height="60"/>
+<path d="M64 424C110 384 200 366 320 366S530 384 576 424Q320 448 64 424Z" fill="#f6d3a0"/><path d="M400 371C478 379 544 396 576 424Q500 435 420 438C440 410 430 388 400 371Z" fill="#dba978"/>
+<path d="M112 398C150 320 230 296 320 296S490 320 528 398Q320 370 112 398Z" fill="#4cc596"/><path d="M372 299C450 307 506 336 528 398Q480 389 430 385C436 352 412 320 372 299Z" fill="#2c9a78"/>
+<path d="M258 320C262 344 224 350 226 372S250 396 246 416h24C276 392 250 384 252 370S288 344 280 320Z" fill="#f6d3a0"/>
+<g class="p-light"><path d="M396 328l9-174h30l9 174q-24 10-48 0Z" fill="#fff"/><path d="M424 154h11l9 174q-8 4-17 4.500Z" fill="#cfcff5"/><path d="M402.500 200h35l2 36h-39ZM398.500 276h43l2 36h-47Z" fill="#ff7d92"/><path d="M425 200h12.500l2 36h-13.400ZM427 276h14.500l2 36h-15.700Z" fill="#d9566f"/><path d="M413 330v-20a7 7 0 0 1 14 0v20Z" fill="#25254f"/><path class="glass" d="M415 170h10v14h-10z"/>
+<path d="M398 148h44v7h-44z" fill="#25254f"/><path d="M400 136h2v12h-2zM410 136h2v12h-2zM428 136h2v12h-2zM438 136h2v12h-2zM400 136h40v2h-40z" fill="#25254f"/><circle class="halo" cx="420" cy="133" r="46" fill="url(#n-glow)"/><path class="glass" d="M408 120h24v28h-24z"/><path d="M419 120h2v28h-2z" fill="#25254f"/><path d="M403 121h34l-17-24Z" fill="#ff7d92"/><path d="M420 97l17 24h-11Z" fill="#d9566f"/><circle cx="420" cy="95" r="3.500" fill="#fff"/></g>
+<g class="p-house"><g class="smoke" fill="#fff"><circle cx="313" cy="188" r="6"/><circle cx="313" cy="188" r="6"/><circle cx="313" cy="188" r="6"/></g><path d="M304 196h17v36h-17z" fill="#b84d6d"/><path d="M301 192h23v7h-23z" fill="#8f3753"/>
+<path d="M208 246h126v82q-63 10-126 0Z" fill="#fff4e2"/><path d="M290 246h44v82q-22 4-44 5Z" fill="#e3ccd8"/>
+<path d="M192 254l56-66h52l48 66Z" fill="#6f6ff0"/><path d="M300 188l48 66h-58l-24-66Z" fill="#4a4ac2"/><path d="M192 251h156v6H192z" fill="#38389c"/>
+<g class="glass"><path d="M220 270h28v30h-28zM300 270h24v28h-24z"/><circle cx="249" cy="226" r="9"/></g><path d="M233 270h2v30h-2zM220 284h28v2h-28zM311 270h2v28h-2zM300 283h24v2h-24zM217 300h34v4h-34zM297 298h30v4h-30zM248 217h2v18h-2zM240 225h18v2h-18z" fill="#fff"/><g fill="#ff7d92"><circle cx="223" cy="299" r="3"/><circle cx="231" cy="298" r="3"/><circle cx="239" cy="299" r="3"/><circle cx="246" cy="298" r="3"/></g>
+<path d="M258 331v-42a11 11 0 0 1 22 0v42Z" fill="#d9566f"/><circle cx="275" cy="310" r="2" fill="#fff4e2"/><path d="M253 329h32v6h-32z" fill="#cfcff5"/></g>
+<g class="p-lamps"><path d="M340 254Q374 282 403 232M437 236Q444 312 474 332" fill="none" stroke="#25254f" stroke-width="1.600"/><g class="glass"><circle cx="350" cy="261" r="3.400"/><circle cx="362" cy="266" r="3.400"/><circle cx="375" cy="265" r="3.400"/><circle cx="387" cy="256" r="3.400"/><circle cx="396" cy="244" r="3.400"/><circle cx="439" cy="256" r="3.400"/><circle cx="444" cy="278" r="3.400"/><circle cx="451" cy="299" r="3.400"/><circle cx="461" cy="318" r="3.400"/></g></g>
+<g class="p-voice"><path d="M150 358h4v12h-4zM204 356h4v12h-4z" fill="#5b3840"/><path d="M144 350h70v9h-70z" fill="#8c5a4e"/><path d="M150 296h30v54h-30z" fill="#25254f"/><path d="M174 296h6v54h-6z" fill="#17173a"/><path d="M184 312h24v38h-24z" fill="#25254f"/><path d="M203 312h5v38h-5z" fill="#17173a"/><g fill="#ff7d92"><circle cx="162" cy="309" r="5"/><circle class="cone" cx="162" cy="331" r="10"/><circle cx="193.500" cy="321" r="4"/><circle class="cone" cx="193.500" cy="336" r="7"/></g><g fill="#25254f"><circle cx="162" cy="331" r="3.500"/><circle cx="193.500" cy="336" r="2.500"/></g>
+<path class="note" d="M168 282v-24l18-5v23a6 5 0 1 1-4-5v-12l-10 3v20a6 5 0 1 1-4-5Z" fill="#ffd257"/><path class="note n2" d="M142 274v-22l9 6-1 4-5-3v17a5 4 0 1 1-3-4Z" fill="#ffd257"/></g>
+<g class="p-files"><path d="M456 340h56v40q-28 5-56 0Z" fill="#ffb95e"/><path d="M494 340h18v40l-18 3Z" fill="#dc8a3a"/><path d="M448 344l12-22h48l12 22Z" fill="#fff4e2"/><path d="M490 322h18l12 22h-22Z" fill="#e3ccd8"/><path d="M463 382v-26h24v27q-12 1-24-1Z" fill="#7a4b52"/><path d="M466 368h18v14h-18z" fill="#fff4e2"/><path d="M473 368h4v6h-4z" fill="#ff7d92"/><path class="glass" d="M499 352h8v9h-8z"/></g>
+<path d="M243 412h30l7 50h-44z" fill="#8c5a4e"/><path d="M242 420h32v2h-32zM241 430h34v2h-34zM239 440h37v2h-37zM238 450h40v2h-40z" fill="#5b3840"/>
+<g class="p-sign" id="post"><path d="M-46-6h5v34h-5zM41-6h5v34h-5z" fill="#5b3840"/><rect x="-80" y="-19" width="160" height="32" rx="7" fill="#7a4b52"/><rect x="-76" y="-15" width="152" height="24" rx="4" fill="#fff4e2"/><text y="3" text-anchor="middle" id="sign">Night Swimmers</text></g>
+<g class="p-boats"><g class="b1"><g class="rock"><circle cx="122" cy="420" r="7" fill="#ffd0ad"/><path d="M115 419a7 7 0 0 1 14 0Z" fill="#17174d"/><use href="#boat" x="84" y="352" width="100" height="100"/></g></g><g class="b2"><g class="rock"><circle cx="584" cy="437" r="6.500" fill="#8c5a4e"/><path d="M577.500 436a6.500 6.500 0 0 1 13 0Z" fill="#ffc04a"/><use href="#boat" x="514" y="374" width="92" height="92"/></g></g></g>
+<path class="swell" d="M-160 446q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V540H-160Z" fill="#3d3dbc"/><path class="swell back" d="M-160 478q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V540H-160Z" fill="#2c2c94"/>
+</svg></div>
 </div>
 </div>
 </section>
@@ -328,7 +353,7 @@
 <div class="wrap">
 <div class="head mid">
 <h2>The voyage so far</h2>
-<p>On 20 December this was an empty folder. Scroll to sail along and see how far it has come. The boat stops where the work is today.</p>
+<p>Development started on 20 December 2026. Scroll to sail from the first version to today, and on to what comes next.</p>
 </div>
 <div class="route" id="route">
 <svg class="path" aria-hidden="true"><path class="plan"/><path class="done"/></svg>
@@ -342,11 +367,11 @@
 <li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-22">22 December, afternoon</time><h3>A new call screen</h3><p>Calls got a new look with the chat beside them. Text formatting, message requests, code and documents that open inside the app, larger text and high contrast, and a tidier server app.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-stage"/></svg><div class="card"><time datetime="2026-12-22">22 December, evening</time><h3>Profiles, events and better sound</h3><p>Profiles with badges, events with reminders, noise removal that runs on your computer, smoother screen sharing, reports and lockdown, roles you pick yourself, and two new themes.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-23">23 December, night</time><h3>Locks, bots and a soundboard</h3><p>End-to-end encrypted calls in communities, disappearing messages, photos without hidden details, bots with slash commands, a soundboard, encrypted server backups and an installer.</p></div><svg class="extra whale" aria-hidden="true"><use href="#whale"/></svg></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Right now</time><h3>On the workbench</h3><ul><li>Trying last night's work on a real Windows PC</li><li>Another careful comparison with other chat apps</li><li>Fixing and smoothing what that turns up</li></ul></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Next in sight</time><h3>Calls out in the wild</h3><p>Testing calls between different home networks, and bringing down memory use on Windows.</p></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Further out</time><h3>Text channels nobody else can read</h3><p>End-to-end encryption for text channels too. How it should work is still being decided.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>The installer and signed updates are built, but nothing is published yet. There's no date.</p></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Beyond the map</time><h3>Mac and phones</h3><p>The app hasn't been tried on a Mac yet, and phone apps are only an idea so far.</p></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Right now</time><h3>Testing and refinement</h3><ul><li>Testing the newest features on Windows and Linux</li><li>Refining calls, bots and server backups</li><li>Closing the remaining gaps to established chat apps</li></ul></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Next in sight</time><h3>Calls across networks</h3><p>Reliable calls between different home networks, and lower memory use on Windows.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Further out</time><h3>Text channels nobody else can read</h3><p>End-to-end encryption for community text channels. The design is under review.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>The installer and signed updates are built. A release date hasn't been set.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Beyond the map</time><h3>Mac and phones</h3><p>macOS is not tested yet. Phone apps are under consideration.</p></div></li>
 </ol>
 </div>
 </div>
