@@ -65,6 +65,33 @@
 <symbol id="isle-wild" viewBox="0 0 240 200">
 <use href="#ground"/><use href="#tree" x="70" y="62" width="46" height="74"/><use href="#tree" x="112" y="76" width="36" height="58"/><use href="#tree" x="150" y="90" width="26" height="42"/>
 </symbol>
+<symbol id="isle-stage" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="34" y="82" width="32" height="54"/>
+<path d="M70 72c10-34 90-34 100 0v50H70Z" fill="#6f6ff0"/><path d="M82 78c10-24 66-24 76 0v44H82Z" fill="#2f2f8f"/>
+<path d="M92 84c8-16 48-16 56 0v38H92Z" fill="var(--lit,#ffd257)"/>
+<path d="M64 118h112v12H64z" fill="#fff4e2"/><path d="M140 118h36v12h-36z" fill="#e6cfd9"/>
+<path d="M119 92h3v28h-3z" fill="#2f2f8f"/><circle cx="120.500" cy="91" r="5" fill="#2f2f8f"/>
+<path d="M52 92h20v36H52zM168 92h20v36h-20z" fill="#25254f"/><g fill="#ff7d92"><circle cx="62" cy="102" r="4"/><circle cx="62" cy="117" r="7"/><circle cx="178" cy="102" r="4"/><circle cx="178" cy="117" r="7"/></g>
+</symbol>
+<symbol id="isle-harbour" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="40" y="86" width="28" height="48"/>
+<path d="M112 34h10v94h-10z" fill="#ffb95e"/><path d="M118 34h4v94h-4z" fill="#dc8a3a"/><path d="M84 38h112v8H84z" fill="#ffb95e"/><path d="M84 46h22v14H84z" fill="#dc8a3a"/><path d="M117 14l70 24h-6l-64-20-24 20h-5Z" fill="#dc8a3a"/>
+<path d="M104 50h24v18h-24z" fill="#fff"/><path d="M108 54h10v8h-10z" fill="var(--lit,#ffd257)"/>
+<path d="M179 46h2v30h-2z" fill="#25254f"/><path class="load" d="M168 76h24v16h-24z" fill="#ff7d92"/>
+<path d="M136 108h26v20h-26z" fill="#6f6ff0"/><path d="M162 108h26v20h-26z" fill="#ff7d92"/><path d="M148 90h26v18h-26z" fill="#fff4e2"/><path d="M148 97h26v4h-26z" fill="#e6cfd9"/>
+</symbol>
+<symbol id="isle-camp" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="38" y="66" width="42" height="68"/><use href="#tree" x="178" y="84" width="28" height="48"/>
+<path d="M84 128l38-66 38 66Z" fill="#ff7d92"/><path d="M122 62l38 66h-26Z" fill="#d9566f"/><path d="M108 128l14-32 14 32Z" fill="var(--lit,#ffd257)"/>
+<path d="M164 124l24 6-1 4-24-6zM187 124l-24 6 1 4 24-6z" fill="#7a4b52"/><path d="M176 102c10 10 10 14 8 20-2 4-14 4-16 0-2-5 2-7 3-12 2 2 3 3 3 5 3-3 3-8 2-13Z" fill="#ffc04a"/>
+</symbol>
+<symbol id="whale" viewBox="0 0 170 110">
+<path class="spout" d="M62 34c-2-14-12-18-20-16 4-8 18-8 22 2 4-10 18-10 22-2-8-2-18 2-20 16Z" fill="#dcdcff"/>
+<path d="M12 78c0-26 22-42 54-42 36 0 54 24 72 24 8 0 10-8 6-16-12 0-18-8-18-16 12 0 20 4 24 10 4-6 10-10 18-10 0 14-6 20-14 22 4 22-10 44-44 44H40C22 94 12 88 12 78Z" fill="#8c8cf6"/>
+<path d="M12 78c20 6 60 6 84 2-6 10-16 14-24 14H40C22 94 12 88 12 78Z" fill="#dcdcff"/><circle cx="38" cy="66" r="4" fill="#17174d"/>
+</symbol>
+<symbol id="gull" viewBox="0 0 60 26"><path d="M2 14C12 2 22 4 30 16 38 4 48 2 58 14c-10-4-20-2-28 10C22 12 12 10 2 14Z" fill="#fff"/></symbol>
+<symbol id="lock" viewBox="0 0 16 18"><path d="M3 8V5a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Zm2.200 0h5.600V5a2.800 2.800 0 0 0-5.600 0Z" fill="currentColor"/></symbol>
 <symbol id="boat" viewBox="0 0 120 120">
 <path d="M58 10h4v78h-4z" fill="#7a4b52"/>
 <path d="M64 14c24 12 36 36 38 62H64Z" fill="#fff"/><path d="M64 48c14 4 28 14 37 26l1 2H64Z" fill="#d9d9fb"/>
@@ -74,17 +101,21 @@
 </defs>
 </svg>
 
-<header class="hero" id="top">
 <nav class="bar" aria-label="Main">
 <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="36" height="36">Veyra</a>
 <ul>
 <li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#code">Rattle</a></li><li><a class="go" href="#roadmap">Roadmap</a></li>
 </ul>
+<button type="button" class="lamp" id="lamp" aria-pressed="false" aria-label="Night"><i></i></button>
 </nav>
+
+<header class="hero" id="top">
+<div class="night" aria-hidden="true"><i></i></div>
+<svg class="gull g1" aria-hidden="true"><use href="#gull"/></svg><svg class="gull g2" aria-hidden="true"><use href="#gull"/></svg>
 <div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div><div class="cloud c3" aria-hidden="true"></div>
 <div class="intro">
 <h1>Your group, on its own island</h1>
-<p>Veyra is a desktop chat app with voice calls and screen sharing. Every community runs on its own server, and you visit them all from one window.</p>
+<p>Veyra is a desktop chat app with voice, video and screen sharing. Every community runs on its own server, and you visit them all from one window.</p>
 <p class="cta"><a class="btn dark" href="#roadmap">Follow the voyage</a><a class="btn light" href="#servers">See how it works</a></p>
 <p class="small">In development. There's no public download yet.</p>
 </div>
@@ -92,21 +123,23 @@
 <div class="sun" aria-hidden="true"></div>
 <svg class="isle i1" aria-hidden="true"><use href="#isle-owls"/></svg>
 <svg class="isle i2" aria-hidden="true"><use href="#isle-club"/></svg>
-<div class="sea" aria-hidden="true"><i class="wave w1"></i><i class="wave w2"></i><i class="wave w3"></i></div>
+<div class="sea" aria-hidden="true"><i class="wave w1"></i><svg class="ferry"><use href="#boat"/></svg><i class="wave w2"></i><i class="wave w3"></i></div>
 <div class="stage">
 <div class="app" id="app" role="group" aria-label="A small working model of the Veyra app">
 <div class="rail" id="rail"></div>
 <div class="side"><strong id="cname">Night Owls</strong><div id="chans"></div></div>
 <div class="chat">
-<div class="top"><span id="chan"># general</span></div>
+<div class="top"><span id="chan"># general</span><button type="button" id="join">Join voice</button></div>
 <div class="msgs" id="msgs"></div>
 <div class="typing" id="typing"></div>
-<form id="send"><label class="vh" for="msg">Message</label><input id="msg" maxlength="140" autocomplete="off" placeholder="Try it: write a message"><button aria-label="Send">➤</button></form>
+<div class="cmds" id="cmds" hidden></div>
+<form id="send"><label class="vh" for="msg">Message</label><input id="msg" maxlength="140" autocomplete="off" placeholder="Write something, or type /"><button aria-label="Send">➤</button></form>
 </div>
 <div class="members" id="members"></div>
+<div class="room" id="room" hidden></div>
 </div>
 </div>
-<p class="under">This is a small model of the app. Click around and type if you like. Nothing you write leaves this page.</p>
+<p class="under">This is a small model of the app. Click around, join the call, type if you like. Nothing you write leaves this page.</p>
 </div>
 </header>
 
@@ -129,6 +162,22 @@
 </ul>
 <p class="say" id="say" aria-live="polite">All three are online.</p>
 </div>
+<div class="build">
+<div class="setup" id="setup">
+<h3>Put up your own</h3>
+<p>The server app is one program with a setup page. It asks four short things:</p>
+<ol><li>Name your community.</li><li>Let it open the way in through your router, or use your own domain.</li><li>Keep voice channels on, and store your own files there if you like.</li><li>Send your friends the invite.</li></ol>
+</div>
+<svg class="plot" id="plot" viewBox="0 0 480 400" role="img" aria-label="An island with a house, a lighthouse and a stage, and two boats arriving.">
+<g class="p-boats"><use href="#boat" x="6" y="262" width="92" height="92"/><use href="#boat" x="392" y="286" width="76" height="76"/></g>
+<use href="#ground" width="480" height="400"/>
+<g class="p-house"><path d="M150 170h110v88H150z" fill="#fff4e2"/><path d="M218 170h42v88h-42z" fill="#e6cfd9"/><path d="M132 176l73-64 73 64Z" fill="#6f6ff0"/><path d="M205 112l73 64h-50Z" fill="#4a4ac2"/><g class="glass"><path d="M164 188h26v26h-26zM228 188h22v26h-22z"/></g><path d="M196 212h20v46h-20z" fill="#ff7d92"/></g>
+<g class="p-light"><path class="beam" d="M322 96L470 40v112Z"/><path d="M296 252l12-140h28l12 140Z" fill="#fff"/><path d="M326 112h10l12 140h-22Z" fill="#cfcff5"/><path d="M304 158h36l3 30h-42ZM299 216h46l3 26h-52Z" fill="#ff7d92"/><path class="glass" d="M306 80h32v32h-32z"/><path d="M300 108h44v8h-44zM304 80h36l-18-24Z" fill="#ff7d92"/></g>
+<g class="p-voice"><path d="M66 208h34v54H66z" fill="#25254f"/><circle cx="83" cy="222" r="6" fill="#ff7d92"/><circle cx="83" cy="244" r="11" fill="#ff7d92"/><path class="note" d="M108 182v-26l20-5v25a6 5 0 1 1-4-5v-14l-12 3v22a6 5 0 1 1-4-5Z" fill="#ffd257"/></g>
+<g class="p-files"><path d="M362 236h44v32h-44z" fill="#ffb95e"/><path d="M362 236h44v10h-44z" fill="#dc8a3a"/><path d="M378 244h12v9h-12z" fill="#fff4e2"/></g>
+<g class="p-sign"><path d="M236 290h7v50h-7z" fill="#7a4b52"/><path d="M146 278h188v36H146z" fill="#fff"/><path d="M146 308h188v6H146z" fill="#cfcff5"/><text x="240" y="301" text-anchor="middle" id="sign">Night Swimmers</text></g>
+</svg>
+</div>
 </div>
 </section>
 
@@ -145,7 +194,21 @@
 <div class="lane" aria-hidden="true"><i></i></div>
 <div class="desk"><b>Ben reads</b><span id="plain">Meet at the shed at 6?</span></div>
 </div>
-<p class="foot">A drawing of the idea, not real encryption. Community channels work differently: whoever runs that server can read them.</p>
+<p class="foot">A drawing of the idea, not real encryption.</p>
+<div class="hush">
+<article>
+<div class="pic vanish" aria-hidden="true"><p>The door code is 4471<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg></p><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<h3>Messages that disappear</h3><p>Set a private chat to forget after anything from an hour to four weeks. Every device deletes its copy.</p>
+</article>
+<article>
+<div class="pic strip" aria-hidden="true"><div><svg viewBox="0 0 240 200"><use href="#isle-camp"/></svg></div><span>📍 Location</span><span>📷 Camera</span><span>🕑 Date</span></div>
+<h3>Photos that don't tell on you</h3><p>Location, camera and date are taken out of pictures and videos before they leave your computer. The picture itself stays as sharp as it was.</p>
+</article>
+<article>
+<div class="pic seal on" id="seal"><b>🔊 Campfire</b><span id="sealed"><svg aria-hidden="true"><use href="#lock"/></svg>End-to-end encrypted</span><label><input type="checkbox" id="r-seal" checked><i></i>Encrypt calls</label></div>
+<h3>Community calls with a lock</h3><p>Voice channels can be end-to-end encrypted too, with camera and screen. New communities start that way. Text channels aren't yet, so whoever runs that server can read those.</p>
+</article>
+</div>
 </div>
 </section>
 
@@ -154,31 +217,63 @@
 <div class="head"><h2>All the good stuff, none of it behind a paid plan</h2></div>
 <div class="bento">
 <article class="t-call">
-<div><h3>Hang out in voice</h3><p>Calls with camera, push to talk, noise suppression and a volume slider for each person.</p></div>
-<img loading="lazy" src="assets/call.webp" width="787" height="343" alt="A group call in Veyra with three people, two of them speaking.">
+<div><h3>Hang out in voice</h3><p>Camera, push to talk, a volume slider for each person and the chat open beside the call. Move the call to its own window, or keep a small list of who's talking on top of your game.</p></div>
+<div class="talkers" id="talkers" aria-hidden="true">
+<div class="tile on" style="--c:#4b3f8f"><svg viewBox="0 0 100 100"><path d="M22 34L18 12l20 12h24l20-12-4 22v34c0 16-12 24-28 24S22 84 22 68Z" fill="#a9a2ff"/><path d="M34 62c0-8 32-8 32 0v14c0 8-8 12-16 12s-16-4-16-12Z" fill="#e4e1ff"/><circle cx="37" cy="44" r="13" fill="#fff"/><circle cx="63" cy="44" r="13" fill="#fff"/><g class="eyes" fill="#17174d"><circle cx="39" cy="45" r="6"/><circle cx="61" cy="45" r="6"/></g><path class="beak" d="M44 54h12l-6 10Z" fill="#ffc04a"/></svg><b>Jo</b></div>
+<div class="tile" style="--c:#1f6a62"><svg viewBox="0 0 100 100"><path d="M18 92c-4-22 8-36 26-36h16c20 0 26 16 22 36Z" fill="#ffd257"/><circle cx="50" cy="38" r="26" fill="#ffd257"/><path d="M44 14c0-10 12-10 10 0Z" fill="#ffd257"/><g class="eyes" fill="#17174d"><circle cx="41" cy="33" r="4"/><circle cx="59" cy="33" r="4"/></g><path d="M34 44c8-6 24-6 32 0l-4 5H38Z" fill="#ff9a3d"/><path class="beak" d="M38 48h24l-6 6H44Z" fill="#dc7420"/></svg><b>Sam</b></div>
+<div class="tile" style="--c:#8a3550"><svg viewBox="0 0 100 100"><g class="claws" fill="#ff7d92"><path d="M20 52C4 46 2 26 14 20l4 12 10-8c6 12 2 22-8 28Z"/><path d="M80 52c16-6 18-26 6-32l-4 12-10-8c-6 12-2 22 8 28Z"/></g><ellipse cx="50" cy="68" rx="36" ry="24" fill="#ff7d92"/><path d="M38 48V32h4v16zM58 48V32h4v16z" fill="#ff7d92"/><circle cx="40" cy="29" r="9" fill="#fff"/><circle cx="60" cy="29" r="9" fill="#fff"/><g class="eyes" fill="#17174d"><circle cx="41" cy="30" r="4.500"/><circle cx="59" cy="30" r="4.500"/></g><path class="beak" d="M38 68c6 8 18 8 24 0Z" fill="#8a2440"/></svg><b>Mika</b></div>
+<div class="tile you" style="--c:#33346e"><img src="assets/icon.svg" alt="" width="80" height="80"><b>You</b></div>
+</div>
 </article>
-<article class="t-look">
-<div><h3>Make it yours</h3><p>Three themes, six accent colours and an editor for your own.</p></div>
-<div class="mini" id="mini" data-t="dark"><i></i><div><b>Ada</b><span>Looks good on midnight too.</span><b>Linus</b><span>Rose or mint?</span><em>Send</em></div></div>
-<div class="pick" id="themes"></div><div class="pick dots" id="accents"></div>
+<article class="t-board">
+<h3>A soundboard</h3><p>Communities add their own short sounds, and you can pick one as your entrance. These six really play.</p>
+<div class="pads" id="pads"></div>
+</article>
+<article class="t-noise">
+<h3>Only your voice</h3><p>The strongest setting takes out typing, fans and street noise. It runs on your own computer.</p>
+<div class="bars" id="bars" aria-hidden="true"></div>
+<label class="flip"><input type="checkbox" id="r-noise"><i></i>Noise removal</label>
 </article>
 <article class="t-share">
-<h3>Share your screen</h3><p>A window or a whole screen, at up to its full resolution and 60 frames per second.</p>
-<div class="screen" aria-hidden="true"><svg viewBox="0 0 240 110" preserveAspectRatio="xMidYMax slice"><use href="#isle-light" x="60" y="-6" width="120" height="100"/></svg><i class="wave w2"></i><span>Live</span></div>
+<div><h3>Share your screen, look closer</h3><p>A window or a whole screen, with its sound, at up to full resolution and 60 frames per second. Anyone watching can zoom in as far as eight times.</p>
+<label class="zoom" for="zoom">Zoom <output id="times" for="zoom">1×</output><input type="range" id="zoom" min="1" max="8" step="0.1" value="1"></label></div>
+<div class="screen" id="screen"><svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A shared screen showing islands at sunset, with a tiny note on the lighthouse door.">
+<linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#8585ff"/><stop offset=".65" stop-color="#ffc9a8"/></linearGradient><path d="M0 0h640v400H0z" fill="url(#dusk)"/><circle cx="450" cy="230" r="96" fill="#ffe9c4"/>
+<path d="M0 262h640v138H0z" fill="#7272f2"/><use href="#isle-stage" x="390" y="120" width="216" height="180"/><use href="#boat" class="sway" x="306" y="206" width="70" height="70"/>
+<path d="M0 306h640v94H0z" fill="#4a4ad4"/><use href="#isle-light" x="24" y="68" width="324" height="270"/>
+<path d="M180 219h17v22h-17z" fill="#17174d"/><path d="M181.200 222h14.600v11h-14.600z" fill="#fff"/><g font-size="2.500" font-family="Inter,sans-serif" font-weight="700" fill="#17174d" text-anchor="middle"><text x="188.500" y="225.600">Back soon.</text><text x="188.500" y="228.600">Feeding</text><text x="188.500" y="231.600">the whale.</text></g>
+<path d="M0 362h640v38H0z" fill="#26267f"/></svg><span>Live</span></div>
+</article>
+<article class="t-look">
+<div><h3>Make it yours</h3><p>Five themes, nine accent colours and an editor for your own.</p></div>
+<div class="mini" id="mini" data-t="dark"><i></i><div><b>Ada</b><span>Looks good on midnight too.</span><b>Linus</b><span>Rose or mint?</span><em>Send</em></div></div>
+<div class="pick" id="themes"></div><div class="pick dots" id="accents"></div>
 </article>
 <article class="t-emoji">
 <h3>Your own emoji, everywhere</h3><p>Communities add emoji, stickers and GIFs, animated ones included. Custom emoji work in every chat, for free. GIF search comes from KLIPY, and you can switch it off.</p>
 <div class="react" id="react"></div>
 </article>
-<article class="t-run">
-<h3>Run it your way</h3><p>Roles and permissions per channel, invites, timeouts, bans, word filters, a rules screen and an audit log.</p>
-<ul class="roles"><li style="--c:#f0b232">Captain</li><li style="--c:#43b581">Crew</li><li style="--c:#5ca8f0">Guest</li></ul>
+<article class="t-event">
+<h3>Plan something</h3><p>Events show in everyone's own time zone, and your computer reminds you when it's time.</p>
+<div class="ticket" id="ticket"><div class="leaf"><small>Fri</small><b>20:00</b></div><div><b>Night swim</b><span id="going">4 people are interested</span></div><button type="button" id="keen" aria-pressed="false">I'm interested</button></div>
+<svg class="dip" viewBox="0 0 360 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0h360v150H0z" fill="#17174d"/><circle cx="276" cy="44" r="24" fill="#fff4d6"/><g fill="#fff"><circle cx="40" cy="26" r="2"/><circle cx="104" cy="50" r="1.500"/><circle cx="176" cy="22" r="2"/><circle cx="222" cy="60" r="1.500"/><circle cx="330" cy="22" r="1.500"/></g><g class="swim"><circle cx="92" cy="86" r="13" fill="#ffd0ad"/><path d="M79 84a13 13 0 0 1 26 0Z" fill="#ff7d92"/></g><g class="swim s2"><circle cx="150" cy="90" r="11" fill="#8c5a4e"/><path d="M139 88a11 11 0 0 1 22 0Z" fill="#ffc04a"/></g><path d="M0 92c30-9 60-9 90 0s60 9 90 0 60-9 90 0 60 9 90 0v58H0Z" fill="#4a4ad4" opacity=".92"/><path d="M0 118c30-9 60-9 90 0s60 9 90 0 60-9 90 0 60 9 90 0v32H0Z" fill="#3636ac"/><path d="M250 100h52v4h-52zM258 112h36v4h-36zM266 124h20v4h-20z" fill="#fff4d6" opacity=".35"/></svg>
 </article>
 <article class="t-files">
 <img loading="lazy" src="assets/files.webp" width="800" height="518" alt="The message box in Veyra with a picture, a PDF, an archive, a song and a video ready to send.">
 <div><h3>Keep files on your own PC</h3><p>Turn on one switch and what you share is stored on your computer instead of the community's server. A NAS, an S3 bucket or WebDAV works too.</p><p>You can take access back later. People who already saved a copy keep it.</p></div>
 </article>
-<article class="t-more"><h3>And the everyday things</h3><p>Replies, reactions, pins, polls, search, voice messages, threads, forum channels, forwarding, saved messages and an inbox for your mentions.</p></article>
+<article class="t-bots">
+<h3>Bots you can write yourself</h3><p>They answer slash commands with cards, buttons and forms. A bot only hears what's meant for it, unless someone lets it read along.</p>
+<div class="pick" id="tricks"></div>
+<div class="bot" id="bot" aria-live="polite"></div>
+</article>
+<article class="t-run">
+<h3>Run it your way</h3><p>Roles and permissions for each channel, word filters, timeouts and bans, reports, an audit log, and a lockdown for bad days. New people can answer a few questions and pick their own roles.</p>
+<ul class="roles"><li style="--c:#f0b232">Captain</li><li style="--c:#43b581">Crew</li><li style="--c:#5ca8f0">Guest</li></ul>
+<div class="self" id="self"></div>
+</article>
+<article class="t-more"><h3>And the everyday things</h3>
+<ul class="wall"><li>Replies</li><li>Reactions</li><li>Polls</li><li>Threads</li><li>Forum channels</li><li>Voice messages</li><li>Announcement channels</li><li>Search</li><li>Inbox for mentions</li><li>Scheduled messages</li><li>Reminders on any message</li><li>Drafts</li><li>Saved messages</li><li>Forwarding</li><li>Pins</li><li>Profiles and badges</li><li>See which friends are in voice</li><li>Message requests</li><li>Group pictures</li><li>Spell check</li><li>Read aloud</li><li>High contrast</li><li>Bigger text</li><li>Full keyboard control</li><li>Streamer mode</li><li>Webhooks</li><li>Community templates</li><li>Server folders</li><li>Your chats on a new device</li><li>Export or delete your data</li></ul></article>
 </div>
 </div>
 </section>
@@ -189,9 +284,10 @@
 <h2>Rattle makes the decisions, Rust does the work</h2>
 <p>Veyra is also an experiment with Rattle, a new research language from Anthropic. It looks a lot like Rust, but its compiler can check a mathematical proof that a function does what it promises.</p>
 </div>
+<div class="pick asks" id="asks"></div>
 <div class="judge">
 <form id="rule">
-<h3>May Jonah write in #general?</h3>
+<h3 id="ask">May Jonah write in #general?</h3>
 <label><input type="checkbox" id="r-send" checked><i></i>Jonah may send messages here</label>
 <label><input type="checkbox" id="r-time"><i></i>Jonah is timed out</label>
 <label><input type="checkbox" id="r-admin"><i></i>Jonah is an admin</label>
@@ -202,10 +298,13 @@
 <div class="langs">
 <div>
 <h3>Rattle</h3>
-<p class="size">About 2,700 lines, plus 2,400 lines of contracts and proofs</p>
-<p>Ten sets of rules cover permissions, moderation, word filters, messages, threads, private chats, files, the relay, voice and reactions. Some of what's proved about them:</p>
+<p class="size">About 3,800 lines, plus 3,400 lines of contracts and proofs</p>
+<p>Fourteen sets of rules cover permissions, roles, moderation, safety, word filters, messages, threads, reactions, private chats, events, bots, voice, files and the relay. Some of what's proved about them:</p>
 <ul>
 <li>Nobody can hand out a permission they don't have.</li>
+<li>No bot can ever become an admin.</li>
+<li>A role you pick for yourself can't carry moderator powers.</li>
+<li>Nobody reviews a report about themselves.</li>
 <li>Only the author can edit a message.</li>
 <li>Moderators can't act against someone ranked level with them or higher.</li>
 <li>A deleted file never becomes available again.</li>
@@ -214,7 +313,7 @@
 </div>
 <div>
 <h3>Rust</h3>
-<p class="size">About 183,000 lines</p>
+<p class="size">About 285,000 lines</p>
 <p>Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.</p>
 <p>The proofs cover the rules, not this part. The Rust code is checked with ordinary tests.</p>
 <p>Rattle only runs on 64-bit Intel and AMD Linux for now. Servers on Windows use a Rust copy of the same rules, and tests compare the two on thousands of random cases.</p>
@@ -225,25 +324,28 @@
 </section>
 
 <section class="voyage" id="roadmap">
+<div class="sky" aria-hidden="true"><i></i><i></i><b></b></div>
 <div class="wrap">
 <div class="head mid">
 <h2>The voyage so far</h2>
-<p>Veyra went from an empty folder to encrypted group calls in under two days. Scroll to sail along. The boat stops where the work is today.</p>
+<p>On 20 December this was an empty folder. Scroll to sail along and see how far it has come. The boat stops where the work is today.</p>
 </div>
 <div class="route" id="route">
 <svg class="path" aria-hidden="true"><path class="plan"/><path class="done"/></svg>
 <svg class="ship" id="ship" aria-hidden="true"><use href="#boat"/></svg>
 <ol>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time datetime="2026-12-20">20 December</time><h3>Land</h3><p>The first working version: communities, channels and text chat, with the rules proved in Rattle. Encrypted private chats followed the same night.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-21">21 December, night</time><h3>A real desktop app</h3><p>The native app in Rust, with voice messages and the first voice calls.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-21">21 December, morning</time><h3>The big build</h3><p>Video, screen sharing, threads, forums, polls, custom emoji, friends and moderation. The server became one program with a setup page.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-21">21 December, evening</time><h3>Your files, your PC</h3><p>Storage on your own computer, a relay that hides your IP address from people who open your files, better voice quality, and PostgreSQL as an option.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-21">21 December, morning</time><h3>A real desktop app</h3><p>A native app in Rust with voice, video and screen sharing, then threads, forums, polls, custom emoji and moderation. The server became one program with a setup page.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-21">21 December, evening</time><h3>Your files, your PC</h3><p>Storage on your own computer, a relay that hides your IP address from people who open your files, and better voice quality.</p></div><svg class="extra whale" aria-hidden="true"><use href="#whale"/></svg></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-22">22 December, morning</time><h3>Encrypted calls and a big polish</h3><p>End-to-end encrypted calls in private chats and groups. Then animated emoji, stickers, a theme editor, sounds and a share picker with previews.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-22">22 December, midday</time><h3>GIFs, an inbox and a lot more</h3><p>GIF search with KLIPY, replies and reactions in private chats, an inbox for mentions, forwarding, saved messages, word filters, a rules screen and keyboard control.</p></div></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time>Right now</time><h3>On the workbench</h3><ul><li>Going through every screen again and polishing it</li><li>Filling the gaps compared with other chat apps</li><li>A simple way to update the app and servers</li><li>A tidier server app, with voice switched on from the start</li></ul></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-22">22 December, midday</time><h3>GIFs, an inbox and a lot more</h3><p>GIF search with KLIPY, replies and reactions in private chats, an inbox for mentions, forwarding, saved messages, word filters and keyboard control.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-22">22 December, afternoon</time><h3>A new call screen</h3><p>Calls got a new look with the chat beside them. Text formatting, message requests, code and documents that open inside the app, larger text and high contrast, and a tidier server app.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-stage"/></svg><div class="card"><time datetime="2026-12-22">22 December, evening</time><h3>Profiles, events and better sound</h3><p>Profiles with badges, events with reminders, noise removal that runs on your computer, smoother screen sharing, reports and lockdown, roles you pick yourself, and two new themes.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-23">23 December, night</time><h3>Locks, bots and a soundboard</h3><p>End-to-end encrypted calls in communities, disappearing messages, photos without hidden details, bots with slash commands, a soundboard, encrypted server backups and an installer.</p></div><svg class="extra whale" aria-hidden="true"><use href="#whale"/></svg></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Right now</time><h3>On the workbench</h3><ul><li>Trying last night's work on a real Windows PC</li><li>Another careful comparison with other chat apps</li><li>Fixing and smoothing what that turns up</li></ul></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Next in sight</time><h3>Calls out in the wild</h3><p>Testing calls between different home networks, and bringing down memory use on Windows.</p></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Further out</time><h3>Community channels nobody else can read</h3><p>End-to-end encryption for community channels too, and encrypted copies of your files so they stay reachable when your PC is off.</p></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>Installers anyone can download. There's no date yet.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Further out</time><h3>Text channels nobody else can read</h3><p>End-to-end encryption for text channels too. How it should work is still being decided.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>The installer and signed updates are built, but nothing is published yet. There's no date.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Beyond the map</time><h3>Mac and phones</h3><p>The app hasn't been tried on a Mac yet, and phone apps are only an idea so far.</p></div></li>
 </ol>
 </div>

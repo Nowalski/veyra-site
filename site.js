@@ -7,7 +7,7 @@ let paused = calm.matches;
 /* ---------- the little app ---------- */
 const people = {
   Mika: '#5b8def', Jo: '#ec6a8c', Sam: '#e8a33d', Ava: '#3fae86', Ben: '#5b8def', Finn: '#e0643f',
-  Mum: '#c05ac8', Leo: '#e8a33d', Nina: '#3fae86', You: '#8585ff',
+  Mum: '#c05ac8', Leo: '#e8a33d', Nina: '#3fae86', You: '#8585ff', Dice: '#5b5be4',
 };
 // Each script line is [who, text, reactions].
 const places = [
@@ -44,6 +44,9 @@ const places = [
 ];
 places.forEach(p => { p.at = 5; p.mine = []; p.shown = p.log.slice(0, 5).map(x => ({ line: x })); });
 let here = 0;
+const lock = () => { const n = el('span'); n.innerHTML = '<svg aria-hidden="true"><use href="#lock"/></svg>'; return n.firstChild; };
+// True while a part of the page is on screen and animations may run, so nothing works for nobody.
+const watch = node => { let near = false; new IntersectionObserver(([e]) => near = e.isIntersecting).observe(node); return () => near && !paused && !document.hidden; };
 const face = (who, talk) => { const n = el('span', { className: 'av' + (talk ? ' talk' : ''), textContent: who.slice(0, 2).toUpperCase() }); n.style.setProperty('--c', people[who]); n.ariaHidden = 'true'; return n; };
 
 function reaction(sym, n) {
@@ -51,10 +54,11 @@ function reaction(sym, n) {
   const paint = () => { b.textContent = `${sym} ${n + on}`; b.setAttribute('aria-pressed', on); };
   b.onclick = () => { on = !on; paint(); }; paint(); return b;
 }
-function message([who, text, rx], fresh) {
-  const name = el('b', { textContent: who }, el('small', { textContent: fresh ? 'just now' : 'today' })); name.style.setProperty('--c', people[who]);
+function message([who, text, rx, again], fresh) {
+  const name = el('b', { textContent: who }, ...(who === 'Dice' ? [el('span', { className: 'tag', textContent: 'BOT' })] : []), el('small', { textContent: fresh ? 'just now' : 'today' })); name.style.setProperty('--c', people[who]);
   const row = el('div', { className: 'm' + (fresh ? ' in' : '') }, face(who), name, el('p', { textContent: text }));
   if (rx) row.append(el('div', { className: 'rx' }, ...Object.entries(rx).map(([s, n]) => reaction(s, n))));
+  if (again) row.append(el('button', { type: 'button', className: 'again', textContent: 'Roll again', onclick: again }));
   return row;
 }
 function add(i, line) {
@@ -64,13 +68,31 @@ function add(i, line) {
   while ($('#msgs').children.length > 14) $('#msgs').firstChild.remove();
 }
 function show(i) {
+  if (i !== here && joined) call(false);
   here = i; const p = places[i]; p.unread = 0;
   $('#cname').textContent = p.name;
-  $('#chans').replaceChildren(...p.chans.map((c, k) => el('span', { className: k ? '' : 'on', textContent: '# ' + c })), el('span', { textContent: 'Voice' }), ...p.voice.map((v, k) => el('small', {}, face(v, !k), v)));
+  $('#chans').replaceChildren(...p.chans.map((c, k) => el('span', { className: k ? '' : 'on', textContent: '# ' + c })), el('button', { type: 'button', className: 'vc', textContent: '🔊 Voice', onclick: () => call(!joined) }), ...[...p.voice, ...(joined ? ['You'] : [])].map((v, k) => el('small', {}, face(v, !k), v)));
   $('#members').replaceChildren('Online', ...p.who.map(w => el('div', {}, face(w), w)));
   $('#msgs').replaceChildren(...p.shown.map(s => s.node ||= message(s.line)));
   $('#typing').replaceChildren(); rail();
 }
+// Joining the voice channel opens a small call window over the chat.
+let joined = false, muted = false;
+function call(on) {
+  joined = on; muted = false; const p = places[here], room = $('#room'), crew = [...new Set([...p.voice, ...p.who])].slice(0, 2);
+  $('#app').classList.toggle('incall', on); $('#join').textContent = on ? 'Leave voice' : 'Join voice'; room.hidden = !on;
+  if (on) {
+    const tiles = [...crew, 'You'].map(w => el('li', {}, face(w), w)); tiles[0].classList.add('talks');
+    const mic = el('button', { type: 'button', textContent: 'Mute', onclick: () => { muted = !muted; mic.setAttribute('aria-pressed', muted); mic.textContent = muted ? 'Unmute' : 'Mute'; tiles[2].classList.remove('talks'); } });
+    const wave = el('button', { type: 'button', textContent: 'Wave 👋', onclick: () => { tiles[2].append(burst('👋')); setTimeout(() => tiles[0].append(burst('👋')), 700); } });
+    room.replaceChildren(el('p', {}, lock(), 'Call encrypted end to end'), el('ul', {}, ...tiles), el('div', {}, mic, wave, el('button', { type: 'button', textContent: 'Leave', onclick: () => { call(false); $('#join').focus(); } })));
+  }
+  show(here);
+}
+function burst(sym) { const f = el('span', { className: 'fly', textContent: sym }); f.style.setProperty('--x', '10px'); f.style.setProperty('--r', '14deg'); setTimeout(() => f.remove(), 900); return f; }
+$('#join').onclick = () => call(!joined);
+const appSeen = watch($('#app'));
+setInterval(() => { if (!joined || !appSeen()) return; const t = $$('#room li'), k = Math.random() * (muted ? 2 : 3) | 0; t.forEach((n, i) => n.classList.toggle('talks', i === k)); }, 1500);
 function rail() {
   $$('#rail button').forEach((b, k) => { b.setAttribute('aria-pressed', k === here); const n = places[k].unread || 0; b.classList.toggle('new', n > 0); b.dataset.n = n; b.ariaLabel = places[k].name + (n ? `, ${n} new` : ''); });
 }
@@ -101,14 +123,33 @@ live();
 
 const answers = ['ha, welcome aboard', 'good point', 'writing that on the wall', 'someone pin this', 'agreed!'];
 let said = 0;
+const roll = i => add(i, ['Dice', `rolled ${1 + (Math.random() * 6 | 0)} and ${1 + (Math.random() * 6 | 0)}`, null, () => roll(i)]);
+const slash = { '/roll': 'Two dice, from a bot', '/shrug': '¯\\_(ツ)_/¯', '/tableflip': '(╯°□°)╯︵ ┻━┻', '/unflip': '┬─┬ ノ( ゜-゜ノ)' };
+const cmds = $('#cmds'), box = $('#msg');
+function suggest() {
+  const hits = /^\/\S*$/.test(box.value) ? Object.keys(slash).filter(k => k.startsWith(box.value) && k !== box.value) : [];
+  cmds.hidden = !hits.length;
+  cmds.replaceChildren(...hits.map(k => el('button', { type: 'button', onclick: () => { box.value = k; cmds.hidden = true; $('#send').requestSubmit(); box.focus(); } }, el('b', { textContent: k }), el('span', { textContent: slash[k] }))));
+}
+box.addEventListener('input', suggest);
+box.addEventListener('keydown', e => { if (e.key === 'Escape') cmds.hidden = true; });
 $('#send').addEventListener('submit', async e => {
   e.preventDefault();
-  const box = $('#msg'); let text = box.value.trim(); if (!text) return;
-  const slash = { '/shrug': '¯\\_(ツ)_/¯', '/tableflip': '(╯°□°)╯︵ ┻━┻', '/unflip': '┬─┬ ノ( ゜-゜ノ)' }, cmd = text.split(' ')[0];
+  let text = box.value.trim(); if (!text) return;
+  const cmd = text.split(' ')[0], i = here; box.value = ''; cmds.hidden = true;
+  if (cmd === '/roll') return roll(i);
   if (slash[cmd]) text = `${text.slice(cmd.length).trim()} ${slash[cmd]}`.trim();
-  box.value = ''; const i = here; add(i, ['You', text]);
+  add(i, ['You', text]);
   await wait(1500); add(i, [places[i].who[said % 3], answers[said++ % answers.length]]);
 });
+
+/* ---------- day and night ---------- */
+$('#lamp').onclick = () => { const dark = document.documentElement.classList.toggle('night'); $('#lamp').setAttribute('aria-pressed', dark); };
+
+/* ---------- the menu shows where you are ---------- */
+const links = $$('.bar li a');
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50%' });
+$$('header[id],section[id]').forEach(x => spy.observe(x));
 
 /* ---------- islands you can switch off ---------- */
 const isles = $$('#isles li'), cables = $$('.cables path');
@@ -121,6 +162,31 @@ isles.forEach((li, i) => $('button', li).addEventListener('click', () => {
 isles.forEach(li => $('button', li).removeAttribute('aria-pressed'));
 isles.forEach(li => $('button', li).setAttribute('aria-describedby', ($('h3', li).id = 'n' + isles.indexOf(li))));
 
+/* ---------- put up your own ---------- */
+{
+  const setup = $('#setup'), plot = $('#plot'), sign = $('#sign');
+  let step = 0, name = 'Night Swimmers', way = 0, voice = true, files = false;
+  const bars = [0, 1, 2, 3].map(() => el('i')), page = el('div', { className: 'page' });
+  const back = el('button', { type: 'button', textContent: 'Back', onclick: () => go(step - 1) }), next = el('button', { type: 'button', className: 'main', onclick: () => go(step === 3 ? 0 : step + 1) });
+  const option = (type, on, title, text, pick) => { const i = el('input', { type, name: type === 'radio' ? 'way' : '', checked: on, onchange: () => { pick(i.checked); build(); } }); return el('label', { className: 'pickme' }, i, el('span', {}, el('b', { textContent: title }), text)); };
+  const pages = [
+    () => { const i = el('input', { type: 'text', maxLength: 18, value: name, id: 'yours', autocomplete: 'off', oninput: () => { name = i.value.trim() || 'Night Swimmers'; build(); } }); return [el('h4', {}, el('label', { htmlFor: 'yours', textContent: 'What\'s your community called?' })), i, el('p', { textContent: 'The server is one program for Windows or Linux. The setup page asks four short things.' })]; },
+    () => [el('h4', { textContent: 'How do people get in?' }),
+      option('radio', way === 0, 'Automatic', 'It asks your router to open the way.', () => way = 0),
+      option('radio', way === 1, 'With a domain name', 'It gets a free certificate by itself.', () => way = 1),
+      option('radio', way === 2, 'I\'ll set it up myself', 'For a VPN, a tunnel or your home network.', () => way = 2)],
+    () => [el('h4', { textContent: 'Voice and storage' }), option('checkbox', voice, 'Voice channels', 'On from the start.', v => voice = v), option('checkbox', files, 'Keep my own files here', 'Share from this computer, take access back later.', v => files = v)],
+    () => [el('h4', { textContent: `${name} is running` }), el('p', { textContent: 'Send your friends the invite:' }), el('code', { textContent: `veyra://join/${name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'home'}` }), el('p', { textContent: 'It can back itself up every night into one encrypted file. The same file moves everything to another computer.' })],
+  ];
+  function build() {
+    sign.textContent = name;
+    const away = (s, v) => $(s, plot).classList.toggle('away', v);
+    away('.p-light', step < 1); away('.p-voice', step < 2 || !voice); away('.p-files', step < 2 || !files); away('.p-boats', step < 3); plot.classList.toggle('dark', step < 3);
+  }
+  function go(n) { step = n; bars.forEach((b, i) => b.classList.toggle('full', i <= n)); page.replaceChildren(...pages[n]()); back.hidden = !n; next.textContent = ['Next', 'Next', 'Start my server', 'Build another'][n]; build(); }
+  setup.replaceChildren($('h3', setup), el('div', { className: 'steps', ariaHidden: 'true' }, ...bars), page, el('div', { className: 'turn' }, back, next)); go(0);
+}
+
 /* ---------- what the server sees ---------- */
 const noise = n => [...crypto.getRandomValues(new Uint8Array(n))].map(b => b.toString(16).padStart(2, '0')).join('');
 let timer;
@@ -129,9 +195,82 @@ $('#secret').addEventListener('input', e => {
   clearTimeout(timer); timer = setTimeout(() => $('#plain').textContent = text || '…', 350);
 });
 $('#cipher').textContent = noise(24);
-setInterval(() => { if (!paused && !document.hidden) $('#cipher').textContent = noise(24); }, 2400);
+const postSeen = watch($('.post'));
+setInterval(() => { if (postSeen()) $('#cipher').textContent = noise(24); }, 2400);
+
+$('#r-seal').addEventListener('change', e => { const on = e.target.checked; $('#seal').classList.toggle('on', on); $('#sealed').lastChild.textContent = on ? 'End-to-end encrypted' : 'Not encrypted'; });
 
 /* ---------- features ---------- */
+const talkers = $$('#talkers .tile'), talkSeen = watch($('#talkers'));
+setInterval(() => { if (!talkSeen()) return; const k = Math.random() * 3 | 0; talkers.forEach((t, i) => t.classList.toggle('on', i === k)); }, 1900);
+
+// The six sounds are made here, on the first press. No audio files.
+let ear;
+function tone(type, notes, len, vol = .16) {
+  const o = ear.createOscillator(), g = ear.createGain(), t = ear.currentTime; o.type = type;
+  notes.forEach(([at, hz, slide]) => slide ? o.frequency.exponentialRampToValueAtTime(hz, t + at) : o.frequency.setValueAtTime(hz, t + at));
+  g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0001, t + len); o.connect(g).connect(ear.destination); o.start(); o.stop(t + len);
+}
+function hiss(at, len, hz, vol = .2) {
+  const b = ear.createBuffer(1, ear.sampleRate * len, ear.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length) ** 2;
+  const s = ear.createBufferSource(), f = ear.createBiquadFilter(), g = ear.createGain(); s.buffer = b; f.type = 'bandpass'; f.frequency.value = hz; g.gain.value = vol; s.connect(f).connect(g).connect(ear.destination); s.start(ear.currentTime + at);
+}
+const sounds = [
+  ['🦆', 'Quack', () => { tone('sawtooth', [[0, 420], [.09, 240, 1]], .14, .12); setTimeout(() => tone('sawtooth', [[0, 400], [.1, 210, 1]], .16, .12), 190); }],
+  ['🚢', 'Horn', () => { tone('sawtooth', [[0, 98]], 1.3, .1); tone('sawtooth', [[0, 123]], 1.3, .07); }],
+  ['🥁', 'Ba-dum tss', () => { tone('sine', [[0, 170], [.12, 60, 1]], .2, .4); setTimeout(() => tone('sine', [[0, 130], [.12, 50, 1]], .2, .4), 170); hiss(.42, .5, 7000, .35); }],
+  ['🔔', 'Bell', () => { tone('sine', [[0, 880]], 1.4, .14); tone('sine', [[0, 2217]], .8, .06); }],
+  ['🐸', 'Boing', () => tone('triangle', [[0, 140], [.12, 520, 1], [.3, 180, 1], [.45, 400, 1]], .55, .22)],
+  ['👏', 'Applause', () => { for (let i = 0; i < 26; i++) hiss(i * .045 + Math.random() * .04, .07, 1100 + Math.random() * 1600, .3); }],
+];
+$('#pads').append(...sounds.map(([sym, name, play]) => el('button', { type: 'button', onclick: () => {
+  try { ear ||= new AudioContext(); ear.resume(); play(); } catch { /* no sound here, the picture still shows */ }
+  $('.you .pop')?.remove(); const n = el('i', { className: 'pop', textContent: sym }); $('.you').append(n); $('.you').classList.add('on'); clearTimeout(ear?.off); const off = setTimeout(() => { n.remove(); $('.you').classList.remove('on'); }, 1500); if (ear) ear.off = off;
+} }, el('span', { textContent: sym }), name)));
+
+// A made-up voice with clicks and hum around it. The switch leaves only the voice.
+const bars = $('#bars'), quiet = $('#r-noise'), barSeen = watch(bars); let beat = 0;
+bars.append(...Array.from({ length: 34 }, () => el('i')));
+function hear() {
+  beat++;
+  [...bars.children].forEach((b, i) => {
+    const x = i + beat, voice = Math.max(0, Math.sin(x / 5.5)) ** 1.4 * (.45 + .5 * Math.abs(Math.sin(x * 1.7))), noise = quiet.checked ? 0 : .16 + .5 * Math.abs(Math.sin(x * 12.9898) * 43758.5453 % 1) * (x % 7 < 2 ? 1 : .5);
+    b.style.transform = `scaleY(${Math.min(1, Math.max(.05, voice * .85 + noise)).toFixed(3)})`;
+  });
+}
+hear(); quiet.addEventListener('change', hear); setInterval(() => { if (barSeen()) hear(); }, 150);
+
+const screen = $('#screen'), glass = $('svg', screen), zoom = $('#zoom');
+const look = () => { glass.style.transform = `scale(${zoom.value})`; $('#times').textContent = `${+(+zoom.value).toFixed(1)}×`; screen.style.cursor = zoom.value > 1 ? 'zoom-out' : 'zoom-in'; };
+glass.style.transformOrigin = '29.45% 56.7%'; // the note on the lighthouse door
+zoom.addEventListener('input', look);
+const aim = e => { const r = screen.getBoundingClientRect(); glass.style.transformOrigin = `${(e.clientX - r.left) / r.width * 100}% ${(e.clientY - r.top) / r.height * 100}%`; };
+screen.addEventListener('pointermove', e => { if (e.pointerType === 'mouse' && zoom.value > 1) aim(e); });
+screen.addEventListener('click', e => { const near = zoom.value > 1; if (!near) aim(e); zoom.value = near ? 1 : 4; look(); });
+
+$('#keen').onclick = () => { const on = $('#ticket').classList.toggle('set'); $('#keen').setAttribute('aria-pressed', on); $('#keen').textContent = on ? 'You\'ll get a reminder' : 'I\'m interested'; $('#going').textContent = `${4 + on} people are interested`; };
+
+// Picking your own roles.
+{
+  const mine = el('div', { className: 'you' }, 'You'), pick = el('div', { className: 'pick' });
+  [['Rowing', '#5b5be4'], ['Cooking', '#d9566f'], ['Photos', '#b06a10'], ['Quiz nights', '#1f7a54']].forEach(([role, color], i) => {
+    const pill = el('span', { textContent: role }); pill.style.setProperty('--c', color);
+    const b = el('button', { type: 'button', textContent: role, onclick: () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); on ? mine.append(pill) : pill.remove(); } });
+    b.setAttribute('aria-pressed', !i); if (!i) mine.append(pill); pick.append(b);
+  });
+  $('#self').append(el('b', { textContent: 'What are you here for?' }), pick, mine);
+}
+
+const bot = $('#bot');
+const card = (cmd, color, title, ...kids) => { const c = el('div', { className: 'slip' }, el('b', { textContent: title }), ...kids); c.style.setProperty('--c', color); bot.replaceChildren(el('div', { className: 'who2', textContent: `You used ${cmd}` }), c); };
+const act = (text, onclick, className = '') => el('button', { type: 'button', textContent: text, onclick, className });
+const die = n => { const s = el('span'), at = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] }[n]; s.innerHTML = `<svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="13" fill="#fff"/>${at.map(k => `<circle cx="${14 + (k - 1) % 3 * 14}" cy="${14 + ((k - 1) / 3 | 0) * 14}" r="5" fill="#17174d"/>`).join('')}</svg>`; return s.firstChild; };
+const tricks = {
+  '/tide': () => { const w = el('span'); w.innerHTML = '<svg class="tide" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><path d="M4 40C50 0 90 0 134 30S220 60 266 26 350 4 396 36"/></svg>'; card('/tide', '#8fb9ff', 'Tides on Saturday', w.firstChild, el('span', { textContent: 'Low at 06:40, high at 12:55.' })); },
+  '/roll': () => { const a = 1 + (Math.random() * 6 | 0), b = 1 + (Math.random() * 6 | 0); card('/roll', '#ffc04a', `You rolled ${a + b}`, el('div', { className: 'dice' }, die(a), die(b)), el('div', { className: 'acts' }, act('Roll again', () => tricks['/roll']()))); },
+  '/crew': (yes = 3, no = 1, mine) => card('/crew', '#4cc596', 'Who rows on Saturday?', el('span', { textContent: `${yes} in, ${no} out${mine ? '. Thanks, noted.' : ''}` }), el('div', { className: 'acts' }, act('I\'m in', () => tricks['/crew'](4, 1, 1), 'yes'), act('Not this time', () => tricks['/crew'](3, 2, 1)))),
+};
+
 const mini = $('#mini');
 function choices(box, list, label, pick) {
   box.append(...list.map((x, i) => {
@@ -139,10 +278,11 @@ function choices(box, list, label, pick) {
     b.onclick = () => { $$('button', box).forEach(o => o.setAttribute('aria-pressed', o === b)); pick(x); }; return b;
   }));
 }
-choices($('#themes'), ['Dark', 'Light', 'Midnight'], (b, x) => b.textContent = x, x => mini.dataset.t = x.toLowerCase());
-choices($('#accents'), [['Veyra', '#8585ff'], ['Ocean', '#4f9cf5'], ['Mint', '#3fbf8f'], ['Amber', '#e8a33d'], ['Rose', '#ec6a8c'], ['Slate', '#8a93a8']],
+choices($('#tricks'), Object.keys(tricks), (b, x) => b.textContent = x, x => tricks[x]()); tricks['/tide']();
+choices($('#themes'), ['Dark', 'Dusk', 'Midnight', 'Light', 'Dawn'], (b, x) => b.textContent = x, x => mini.dataset.t = x.toLowerCase());
+choices($('#accents'), [['Veyra', '#8585ff'], ['Ocean', '#4f9cf5'], ['Mint', '#3fbf8f'], ['Amber', '#e8a33d'], ['Rose', '#ec6a8c'], ['Slate', '#8a93a8'], ['Violet', '#b070f0'], ['Teal', '#2bbcc4'], ['Crimson', '#e5545f']],
   (b, x) => { b.ariaLabel = x[0]; b.style.setProperty('--c', x[1]); }, x => mini.style.setProperty('--a', x[1]));
-$('#react').append(...[['🎉', 12], ['🦉', 8], ['🚣', 5], ['🍰', 21], ['🔥', 3]].map(([s, n]) => {
+$('#react').append(...[['🎉', 12], ['🦉', 8], ['🚣', 5], ['🍰', 21], ['🔥', 3], ['🐋', 14], ['🫡', 6], ['🧀', 9]].map(([s, n]) => {
   const count = el('small', { textContent: n }), b = el('button', { type: 'button', ariaLabel: `React with ${s}` }, s, count);
   b.setAttribute('aria-pressed', false);
   b.onclick = () => {
@@ -153,13 +293,24 @@ $('#react').append(...[['🎉', 12], ['🦉', 8], ['🚣', 5], ['🍰', 21], ['�
 }));
 
 /* ---------- the rule ---------- */
-$('#rule').addEventListener('change', () => {
-  const send = $('#r-send').checked, out = $('#r-time').checked, admin = $('#r-admin').checked;
-  const yes = admin || (send && !out);
-  const why = admin ? 'Admins have every permission, and a timeout doesn\'t apply to them.' : out ? 'Timed-out members can\'t write until the time is up.' : send ? 'Jonah has the permission and isn\'t timed out.' : 'Without the permission, the answer is no.';
+// Three of Veyra's rules, copied by hand. Each has a question, three facts and an answer.
+const rules = [
+  ['Writing a message', 'May Jonah write in #general?', ['Jonah may send messages here', 'Jonah is timed out', 'Jonah is an admin'], [true, false, false],
+    (send, out, admin) => [admin || (send && !out), admin ? 'Admins have every permission, and a timeout doesn\'t apply to them.' : out ? 'Timed-out members can\'t write until the time is up.' : send ? 'Jonah has the permission and isn\'t timed out.' : 'Without the permission, the answer is no.']],
+  ['Adding a bot', 'May Jo add a bot that manages channels?', ['Jo may add bots here', 'Jo may manage channels', 'The bot also wants to be an admin'], [true, true, false],
+    (add, manage, admin) => [add && manage && !admin, admin ? 'No bot can be an admin. Not even the owner can allow it.' : !add ? 'Jo needs the permission to add bots.' : !manage ? 'Jo can\'t give a bot something Jo doesn\'t have.' : 'Jo may add bots, and gives this one nothing extra.']],
+  ['Playing a sound', 'May Sam play the duck sound?', ['Sam may talk and use the soundboard', 'A moderator muted Sam', 'Sam played one a second ago'], [true, false, false],
+    (talk, mute, soon) => [talk && !mute && !soon, !talk ? 'The soundboard needs both permissions.' : mute ? 'Muted is muted, ducks included.' : soon ? 'There have to be two seconds between sounds.' : 'Quack.']],
+];
+let rule = rules[0];
+const facts = ['#r-send', '#r-time', '#r-admin'].map(s => $(s));
+function judge() {
+  const [yes, why] = rule[4](...facts.map(f => f.checked));
   $('#verdict').classList.toggle('no', !yes);
   $('#verdict').replaceChildren(el('b', { textContent: yes ? 'Yes' : 'No' }), el('span', { textContent: why }));
-});
+}
+choices($('#asks'), rules, (b, r) => b.textContent = r[0], r => { rule = r; $('#ask').textContent = r[1]; facts.forEach((f, i) => { f.checked = r[3][i]; f.parentNode.lastChild.textContent = r[2][i]; }); judge(); });
+$('#rule').addEventListener('change', judge);
 $('#rule').addEventListener('submit', e => e.preventDefault());
 
 /* ---------- the voyage ---------- */
