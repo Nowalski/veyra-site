@@ -35,7 +35,7 @@ Help
 = Hilfe
 
 Roadmap
-= Fahrplan
+= Roadmap
 
 Language
 = Sprache
@@ -44,13 +44,13 @@ Night
 = Nacht
 
 Your group, on its own island
-= Deine Gruppe, auf ihrer eigenen Insel
+= Deine Gruppe auf ihrer eigenen Insel
 
 Veyra is a desktop chat app with voice, video and screen sharing. Every community runs on its own server, and you visit them all from one window.
-= Veyra ist eine Chat-App für den Desktop mit Sprache, Video und Bildschirmübertragung. Jede Community läuft auf ihrem eigenen Server, und du besuchst sie alle in einem Fenster.
+= Veyra ist eine Chat-App für den Desktop mit Sprachkanälen, Video und Bildschirmübertragung. Jede Community läuft auf ihrem eigenen Server, und du hast sie alle in einem Fenster.
 
 <a class="btn dark" href="#roadmap">Follow the voyage</a><a class="btn light" href="#servers">See how it works</a>
-= <a class="btn dark" href="#roadmap">Zur Reise</a><a class="btn light" href="#servers">So funktioniert's</a>
+= <a class="btn dark" href="#roadmap">Zur Roadmap</a><a class="btn light" href="#servers">So funktioniert's</a>
 
 In development. There's no public download yet.
 = In Entwicklung. Es gibt noch keinen öffentlichen Download.
@@ -71,25 +71,25 @@ Message
 = Nachricht
 
 Write something, or type /
-= Schreib etwas, oder tippe /
+= Nachricht oder /
 
 Send
 = Senden
 
 This is a small model of the app. Click around, join the call, type if you like. Nothing you write leaves this page.
-= Das ist ein kleines Modell der App. Klick dich durch, geh in den Anruf, schreib etwas. Nichts davon verlässt diese Seite.
+= Das ist ein kleines Modell der App. Klick dich durch, tritt dem Anruf bei oder schreib etwas. Nichts davon verlässt diese Seite.
 
 One goes dark, the rest carry on
 = Einer fällt aus, die anderen laufen weiter
 
 Your app connects to each community directly. There's no central account either: your identity is a key made on your own device, so you don't need an email address or phone number. Try switching a server off.
-= Deine App verbindet sich direkt mit jeder Community. Auch ein zentrales Konto gibt es nicht: Deine Identität ist ein Schlüssel, der auf deinem Gerät entsteht. Du brauchst also weder E-Mail-Adresse noch Telefonnummer. Schalte ruhig einmal einen Server aus.
+= Deine App verbindet sich direkt mit jeder Community. Auch ein zentrales Konto gibt es nicht: Deine Identität ist ein Schlüssel, der auf deinem eigenen Gerät erstellt wird. Du brauchst also weder E-Mail-Adresse noch Telefonnummer. Probier es aus und schalte einen Server ab.
 
 Your app
 = Deine App
 
 on a friend's Windows PC
-= auf einem Windows-PC im Freundeskreis
+= auf dem Windows-PC eines Freundes
 
 Switch off
 = Ausschalten
@@ -110,22 +110,22 @@ All three are online.
 = Alle drei sind online.
 
 Put up your own
-= Bau deine eigene
+= Bau deine eigene Insel
 
 The server app is one program with a setup page. It asks four short things:
-= Die Server-App ist ein einziges Programm mit einer Einrichtungsseite. Sie fragt vier kurze Dinge:
+= Die Server-App ist ein einziges Programm mit einer Einrichtungsseite. In vier kurzen Schritten ist alles bereit:
 
 Name your community.
 = Gib deiner Community einen Namen.
 
 Let it open the way in through your router, or use your own domain.
-= Lass sie den Weg durch deinen Router öffnen, oder nimm deine eigene Domain.
+= Lass den Zugang über deinen Router automatisch einrichten oder nutze deine eigene Domain.
 
 Keep voice channels on, and store your own files there if you like.
-= Lass die Sprachkanäle an, und bewahre dort auf Wunsch auch deine eigenen Dateien auf.
+= Lass die Sprachkanäle an und speichere dort auf Wunsch auch deine eigenen Dateien.
 
 Send your friends the invite.
-= Schick die Einladung an deine Freunde.
+= Schick deinen Freunden die Einladung.
 
 An island at night with a house, a lighthouse, speakers and a boathouse, and two boats arriving.
 = Eine Insel bei Nacht mit einem Haus, einem Leuchtturm, Lautsprechern und einem Bootshaus, und zwei Boote, die ankommen.
@@ -134,10 +134,10 @@ Night Swimmers
 = Nachtschwimmer
 
 The server carries your message. It can't read it.
-= Der Server überbringt deine Nachricht. Lesen kann er sie nicht.
+= Der Server überträgt deine Nachricht. Lesen kann er sie nicht.
 
 Direct messages, private groups, their files and their calls are end-to-end encrypted with MLS, an open internet standard. There is no master key. If a server goes offline, messages between two people take another server they share.
-= Direktnachrichten, private Gruppen, ihre Dateien und ihre Anrufe sind Ende-zu-Ende-verschlüsselt, mit dem offenen Internetstandard MLS. Einen Generalschlüssel gibt es nicht. Fällt ein Server aus, nehmen Nachrichten zwischen zwei Personen den Weg über einen anderen gemeinsamen Server.
+= Direktnachrichten, private Gruppen, ihre Dateien und ihre Anrufe sind Ende-zu-Ende-verschlüsselt, mit dem offenen Internetstandard MLS. Einen Generalschlüssel gibt es nicht. Fällt ein Server aus, laufen Nachrichten zwischen zwei Personen über einen anderen gemeinsamen Server.
 
 You write
 = Du schreibst
@@ -155,7 +155,7 @@ Meet at the shed at 6?
 = <b>Ben liest</b><span id="plain">Um 6 am Schuppen?</span>
 
 A drawing of the idea, not real encryption.
-= Eine Darstellung der Idee, keine echte Verschlüsselung.
+= Nur zur Veranschaulichung, keine echte Verschlüsselung.
 
 The door code is 4471
 = Der Türcode ist 4471
@@ -164,7 +164,7 @@ Messages that disappear
 = Nachrichten, die verschwinden
 
 Set a private chat to forget after anything from an hour to four weeks. Every device deletes its copy.
-= Ein privater Chat kann nach einer Stunde bis vier Wochen vergessen. Jedes Gerät löscht dann seine Kopie.
+= Du bestimmst, wann Nachrichten in einem privaten Chat verschwinden, nach einer Stunde bis zu vier Wochen. Jedes Gerät löscht dann seine Kopie.
 
 <span>📍 Location</span><span>📷 Camera</span><span>🕑 Date</span>
 = <span>📍 Ort</span><span>📷 Kamera</span><span>🕑 Datum</span>
@@ -188,7 +188,7 @@ Community calls with a lock
 = Community-Anrufe mit Schloss
 
 Voice channels can be end-to-end encrypted too, with camera and screen. New communities start that way. Text channels aren't yet, so whoever runs that server can read those. <a href="help/#encryption">Who can read what</a>
-= Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. Neue Communitys beginnen so. Textkanäle sind es noch nicht, wer den Server betreibt, kann sie also lesen. <a href="help/#encryption">Wer kann was lesen</a>
+= Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. In neuen Communitys ist das von Anfang an so. Textkanäle sind es noch nicht: Wer den Server betreibt, kann sie lesen. <a href="help/#encryption">Wer kann was lesen?</a>
 
 All the good stuff, none of it behind a paid plan
 = Alles, was Spaß macht, und nichts davon kostet extra
@@ -197,7 +197,7 @@ Hang out in voice
 = Zusammen im Sprachkanal
 
 Camera, push to talk, a volume slider for each person and the chat open beside the call. Move the call to its own window, or keep a small list of who's talking on top of your game.
-= Mit Kamera, Push-to-Talk, eigener Lautstärke für jede Person und dem Chat gleich neben dem Anruf. Der Anruf kann in ein eigenes Fenster umziehen, oder eine kleine Liste zeigt über deinem Spiel, wer gerade spricht.
+= Mit Kamera, Push-to-Talk, eigener Lautstärke für jede Person und dem Chat direkt neben dem Anruf. Du kannst den Anruf in ein eigenes Fenster verschieben oder dir über deinem Spiel anzeigen lassen, wer gerade spricht.
 
 Jo
 = Jo
@@ -215,22 +215,22 @@ A soundboard
 = Ein Soundboard
 
 Communities add their own short sounds, and you can pick one as your entrance. These six really play.
-= Communitys fügen eigene kurze Sounds hinzu, und einen davon kannst du zu deinem Auftritt machen. Diese sechs klingen wirklich.
+= Communitys fügen eigene kurze Sounds hinzu, und du kannst dir einen als Auftrittssound aussuchen. Diese sechs kannst du wirklich abspielen.
 
 Only your voice
 = Nur deine Stimme
 
 The strongest setting takes out typing, fans and street noise. It runs on your own computer.
-= Die stärkste Stufe entfernt Tippen, Lüfter und Straßenlärm. Sie läuft auf deinem eigenen Computer.
+= Die stärkste Stufe filtert Tastaturgeklapper, Lüfter und Straßenlärm heraus. Das passiert auf deinem eigenen Computer.
 
 <i></i>Noise removal
-= <i></i>Geräusche entfernen
+= <i></i>Geräusche filtern
 
 Share your screen, look closer
 = Bildschirm teilen, genauer hinsehen
 
 A window or a whole screen, with its sound, at up to full resolution and 60 frames per second. Anyone watching can zoom in as far as eight times.
-= Ein Fenster oder der ganze Bildschirm, mit Ton, in bis zu voller Auflösung und 60 Bildern pro Sekunde. Wer zuschaut, kann bis zu achtfach hineinzoomen.
+= Teile ein Fenster oder den ganzen Bildschirm, mit Ton, in voller Auflösung und mit bis zu 60 Bildern pro Sekunde. Wer zuschaut, kann bis zu achtfach hineinzoomen.
 
 Zoom
 = Zoom
@@ -251,16 +251,16 @@ Live
 = Live
 
 Make it yours
-= So, wie du es magst
+= Ganz nach deinem Geschmack
 
 Five themes, nine accent colours and an editor for your own.
-= Fünf Designs, neun Akzentfarben und ein Editor für deine eigenen.
+= Fünf Designs, neun Akzentfarben und ein Editor für eigene Designs.
 
 <b>Ada</b><span>Looks good on midnight too.</span><b>Linus</b><span>Rose or mint?</span><em>Send</em>
-= <b>Ada</b><span>Sieht auch um Mitternacht gut aus.</span><b>Linus</b><span>Rosé oder Mint?</span><em>Senden</em>
+= <b>Ada</b><span>Mit „Mitternacht“ sieht es auch gut aus.</span><b>Linus</b><span>Rosé oder Mint?</span><em>Senden</em>
 
 Your own emoji, everywhere
-= Deine eigenen Emojis, überall
+= Eigene Emojis, überall
 
 Communities add emoji, stickers and GIFs, animated ones included. Custom emoji work in every chat, for free. GIF search comes from KLIPY, and you can switch it off.
 = Communitys fügen Emojis, Sticker und GIFs hinzu, auch animierte. Eigene Emojis funktionieren kostenlos in jedem Chat. Die GIF-Suche kommt von KLIPY, und du kannst sie abschalten.
@@ -269,13 +269,13 @@ Plan something
 = Plant etwas zusammen
 
 Events show in everyone's own time zone, and your computer reminds you when it's time.
-= Events erscheinen für alle in ihrer eigenen Zeitzone, und dein Computer erinnert dich, wenn es so weit ist.
+= Alle sehen Events in ihrer eigenen Zeitzone, und dein Computer erinnert dich rechtzeitig daran.
 
 Fri
 = Fr
 
 <b>Night swim</b><span id="going">4 people are interested</span>
-= <b>Nachtschwimmen</b><span id="going">4 Personen haben Interesse</span>
+= <b>Baden bei Nacht</b><span id="going">4 Personen haben Interesse</span>
 
 I'm interested
 = Interessiert mich
@@ -284,25 +284,25 @@ The message box in Veyra with a picture, a PDF, an archive, a song and a video r
 = Das Nachrichtenfeld in Veyra mit einem Bild, einem PDF, einem Archiv, einem Lied und einem Video, bereit zum Senden.
 
 Keep files on your own PC
-= Dateien auf dem eigenen PC behalten
+= Dateien auf dem eigenen PC speichern
 
 Turn on one switch and what you share is stored on your computer instead of the community's server. A NAS, an S3 bucket or WebDAV works too.
-= Ein Schalter genügt, und was du teilst, liegt auf deinem Computer statt auf dem Server der Community. Ein NAS, ein S3-Bucket oder WebDAV geht auch.
+= Ein Schalter genügt, und was du teilst, wird auf deinem Computer gespeichert statt auf dem Server der Community. Ein NAS, ein S3-Bucket oder WebDAV funktionieren auch.
 
 You can take access back later. People who already saved a copy keep it.
-= Du kannst den Zugriff später zurücknehmen. Wer schon eine Kopie gespeichert hat, behält sie.
+= Du kannst den Zugriff später wieder entziehen. Wer schon eine Kopie gespeichert hat, behält sie.
 
 Bots you can write yourself
-= Bots zum Selberschreiben
+= Bots, die du selbst schreibst
 
 They answer slash commands with cards, buttons and forms. A bot only hears what's meant for it, unless someone lets it read along.
-= Sie beantworten Slash-Befehle mit Karten, Knöpfen und Formularen. Ein Bot hört nur, was für ihn bestimmt ist, außer jemand lässt ihn mitlesen.
+= Sie beantworten Slash-Befehle mit Karten, Buttons und Formularen. Ein Bot sieht nur, was für ihn bestimmt ist, es sei denn, jemand lässt ihn mitlesen.
 
 Run it your way
 = Deine Community, deine Regeln
 
 Roles and permissions for each channel, word filters, timeouts and bans, reports, an audit log, and a lockdown for bad days. New people can answer a few questions and pick their own roles.
-= Rollen und Berechtigungen für jeden Kanal, Wortfilter, Timeouts und Bans, Meldungen, ein Audit-Log und eine Abriegelung für schlechte Tage. Neue Mitglieder können ein paar Fragen beantworten und ihre Rollen selbst wählen.
+= Rollen und Berechtigungen für jeden Kanal, Wortfilter, Timeouts und Bans, Meldungen, ein Audit-Log und ein Lockdown für den Notfall. Neue Mitglieder können ein paar Fragen beantworten und ihre Rollen selbst auswählen.
 
 Captain
 = Kapitän
@@ -314,7 +314,7 @@ Guest
 = Gast
 
 And the everyday things
-= Und die alltäglichen Dinge
+= Und alles für den Alltag
 
 Replies
 = Antworten
@@ -356,7 +356,7 @@ Drafts
 = Entwürfe
 
 Undo in every text box
-= Rückgängig in jedem Textfeld
+= Rückgängig machen in jedem Textfeld
 
 Saved messages
 = Gespeicherte Nachrichten
@@ -371,7 +371,7 @@ Profiles and badges
 = Profile und Abzeichen
 
 See which friends are in voice
-= Sehen, welche Freunde im Sprachkanal sind
+= Sehen, wer gerade im Sprachkanal ist
 
 Message requests
 = Nachrichtenanfragen
@@ -392,7 +392,7 @@ Bigger text
 = Größerer Text
 
 Full keyboard control
-= Ganz mit der Tastatur bedienbar
+= Komplett per Tastatur bedienbar
 
 Streamer mode
 = Streamer-Modus
@@ -404,7 +404,7 @@ Community templates
 = Community-Vorlagen
 
 Approve new members
-= Neue Mitglieder freigeben
+= Neue Mitglieder freischalten
 
 Server folders
 = Ordner für Communitys
@@ -419,7 +419,7 @@ Rattle makes the decisions, Rust does the work
 = Rattle entscheidet, Rust erledigt die Arbeit
 
 Veyra is also an experiment with Rattle, a new research language from Anthropic. It looks a lot like Rust, but its compiler can check a mathematical proof that a function does what it promises.
-= Veyra ist auch ein Experiment mit Rattle, einer neuen Forschungssprache von Anthropic. Sie sieht Rust sehr ähnlich, aber ihr Compiler kann einen mathematischen Beweis dafür prüfen, dass eine Funktion hält, was sie verspricht.
+= Veyra ist auch ein Experiment mit Rattle, einer neuen Forschungssprache von Anthropic. Sie sieht Rust sehr ähnlich, aber ihr Compiler kann mathematische Beweise dafür prüfen, dass eine Funktion hält, was sie verspricht.
 
 May Jonah write in #general?
 = Darf Jonah in #allgemein schreiben?
@@ -428,22 +428,22 @@ May Jonah write in #general?
 = <i></i>Jonah darf hier Nachrichten senden
 
 <i></i>Jonah is timed out
-= <i></i>Jonah hat einen Timeout
+= <i></i>Jonah ist im Timeout
 
 <i></i>Jonah is an admin
 = <i></i>Jonah ist Admin
 
 <b>Yes</b><span>Jonah has the permission and isn't timed out.</span>
-= <b>Ja</b><span>Jonah hat die Berechtigung und keinen Timeout.</span>
+= <b>Ja</b><span>Jonah hat die Berechtigung und ist nicht im Timeout.</span>
 
 In Veyra, the server is written in Rust and asks Rattle questions like this one. This demo copies the rule in JavaScript.
-= In Veyra ist der Server in Rust geschrieben und stellt Rattle Fragen wie diese. Diese Demo bildet die Regel in JavaScript nach.
+= In Veyra ist der Server in Rust geschrieben und stellt Rattle Fragen wie diese. Für diese Demo ist die Regel in JavaScript nachgebaut.
 
 About 3,900 lines, plus 3,600 lines of contracts and proofs
 = Rund 3.900 Zeilen, dazu 3.600 Zeilen Verträge und Beweise
 
 Fourteen sets of rules cover permissions, roles, moderation, safety, word filters, messages, threads, reactions, private chats, events, bots, voice, files and the relay. Some of what's proved about them:
-= Vierzehn Regelwerke decken Berechtigungen, Rollen, Moderation, Sicherheit, Wortfilter, Nachrichten, Threads, Reaktionen, private Chats, Events, Bots, Sprache, Dateien und das Relay ab. Einiges von dem, was darüber bewiesen ist:
+= Vierzehn Regelwerke decken Berechtigungen, Rollen, Moderation, Sicherheit, Wortfilter, Nachrichten, Threads, Reaktionen, private Chats, Events, Bots, Sprache, Dateien und das Relay ab. Unter anderem ist bewiesen:
 
 Nobody can hand out a permission they don't have.
 = Niemand kann eine Berechtigung vergeben, die er selbst nicht hat.
@@ -452,22 +452,22 @@ No bot can ever become an admin.
 = Kein Bot kann jemals Admin werden.
 
 A role you pick for yourself can't carry moderator powers.
-= Eine Rolle, die man sich selbst nimmt, kann keine Moderationsrechte enthalten.
+= Eine Rolle, die man sich selbst aussucht, kann keine Moderationsrechte enthalten.
 
 Nobody reviews a report about themselves.
-= Niemand prüft eine Meldung über sich selbst.
+= Niemand bearbeitet eine Meldung über sich selbst.
 
 Only the author can edit a message.
 = Nur wer eine Nachricht geschrieben hat, kann sie bearbeiten.
 
 Moderators can't act against someone ranked level with them or higher.
-= Niemand kann gegen Personen vorgehen, die gleich hoch oder höher stehen.
+= Moderatoren können nicht gegen Mitglieder vorgehen, die gleich hoch oder höher stehen.
 
 A deleted file never becomes available again.
 = Eine gelöschte Datei wird nie wieder verfügbar.
 
 Uploads can't push storage past its limit.
-= Uploads können den Speicher nie über seine Grenze füllen.
+= Uploads können das Speicherlimit nicht überschreiten.
 
 Rust
 = Rust
@@ -476,22 +476,22 @@ About 310,000 lines
 = Rund 310.000 Zeilen
 
 Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.
-= Rust macht alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.
+= Rust übernimmt alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.
 
 The proofs cover the rules, not this part. The Rust code is checked with ordinary tests.
 = Die Beweise gelten für die Regeln, nicht für diesen Teil. Der Rust-Code wird mit gewöhnlichen Tests geprüft.
 
 Rattle only runs on 64-bit Intel and AMD Linux for now. Servers on Windows use a Rust copy of the same rules, and tests compare the two on thousands of random cases.
-= Rattle läuft vorerst nur auf Linux mit 64-Bit-Prozessoren von Intel und AMD. Server auf Windows verwenden eine Rust-Kopie derselben Regeln, und Tests vergleichen beide in Tausenden zufälliger Fälle.
+= Rattle läuft bisher nur unter Linux mit 64-Bit-Prozessoren von Intel und AMD. Server unter Windows verwenden eine Rust-Kopie derselben Regeln, und Tests vergleichen beide anhand tausender zufälliger Fälle.
 
 Rattle on GitHub
 = Rattle auf GitHub
 
 The voyage so far
-= Die Reise bis hierher
+= Die bisherige Reise
 
 Development started on 20 December 2026. Scroll to sail from the first version to today, and on to what comes next.
-= Die Entwicklung begann am 20. Dezember 2026. Scrolle, um von der ersten Version bis heute zu segeln, und weiter zu dem, was kommt.
+= Die Entwicklung begann am 20. Dezember 2026. Scrolle nach unten und segle von der ersten Version bis heute und weiter zu dem, was noch kommt.
 
 20 December
 = 20. Dezember
@@ -500,7 +500,7 @@ Land
 = Land in Sicht
 
 The first working version: communities, channels and text chat, with the rules proved in Rattle. Encrypted private chats followed the same night.
-= Die erste lauffähige Version: Communitys, Kanäle und Textchat, mit in Rattle bewiesenen Regeln. Verschlüsselte private Chats folgten noch in derselben Nacht.
+= Die erste funktionierende Version: Communitys, Kanäle und Textchat, mit in Rattle bewiesenen Regeln. Verschlüsselte private Chats folgten noch in derselben Nacht.
 
 21 December, morning
 = 21. Dezember, morgens
@@ -509,7 +509,7 @@ A real desktop app
 = Eine echte Desktop-App
 
 A native app in Rust with voice, video and screen sharing, then threads, forums, polls, custom emoji and moderation. The server became one program with a setup page.
-= Eine native App in Rust mit Sprache, Video und Bildschirmübertragung, dann Threads, Foren, Umfragen, eigene Emojis und Moderation. Der Server wurde zu einem einzigen Programm mit Einrichtungsseite.
+= Eine native App in Rust mit Sprach- und Videoanrufen und Bildschirmübertragung, dann Threads, Foren, Umfragen, eigene Emojis und Moderation. Der Server wurde zu einem einzigen Programm mit Einrichtungsseite.
 
 21 December, evening
 = 21. Dezember, abends
@@ -518,7 +518,7 @@ Your files, your PC
 = Deine Dateien, dein PC
 
 Storage on your own computer, a relay that hides your IP address from people who open your files, and better voice quality.
-= Speicher auf dem eigenen Computer, ein Relay, das deine IP-Adresse vor Leuten verbirgt, die deine Dateien öffnen, und bessere Sprachqualität.
+= Dateien auf dem eigenen Computer speichern, ein Relay, das deine IP-Adresse vor Leuten verbirgt, die deine Dateien öffnen, und bessere Sprachqualität.
 
 22 December, morning
 = 22. Dezember, morgens
@@ -527,7 +527,7 @@ Encrypted calls and a big polish
 = Verschlüsselte Anrufe und viel Feinschliff
 
 End-to-end encrypted calls in private chats and groups. Then animated emoji, stickers, a theme editor, sounds and a share picker with previews.
-= Ende-zu-Ende-verschlüsselte Anrufe in privaten Chats und Gruppen. Danach animierte Emojis, Sticker, ein Design-Editor, Sounds und eine Auswahl mit Vorschau beim Teilen des Bildschirms.
+= Ende-zu-Ende-verschlüsselte Anrufe in privaten Chats und Gruppen. Danach animierte Emojis, Sticker, ein Design-Editor, Sounds und Vorschaubilder beim Teilen des Bildschirms.
 
 22 December, midday
 = 22. Dezember, mittags
@@ -536,7 +536,7 @@ GIFs, an inbox and a lot more
 = GIFs, ein Posteingang und vieles mehr
 
 GIF search with KLIPY, replies and reactions in private chats, an inbox for mentions, forwarding, saved messages, word filters and keyboard control.
-= GIF-Suche mit KLIPY, Antworten und Reaktionen in privaten Chats, ein Posteingang für Erwähnungen, Weiterleiten, gespeicherte Nachrichten, Wortfilter und Bedienung mit der Tastatur.
+= GIF-Suche mit KLIPY, Antworten und Reaktionen in privaten Chats, ein Posteingang für Erwähnungen, Weiterleiten, gespeicherte Nachrichten, Wortfilter und Tastaturbedienung.
 
 22 December, afternoon
 = 22. Dezember, nachmittags
@@ -545,7 +545,7 @@ A new call screen
 = Eine neue Anrufansicht
 
 Calls got a new look with the chat beside them. Text formatting, message requests, code and documents that open inside the app, larger text and high contrast, and a tidier server app.
-= Anrufe bekamen ein neues Aussehen mit dem Chat daneben. Dazu Textformatierung, Nachrichtenanfragen, Code und Dokumente direkt in der App, größerer Text und hoher Kontrast und eine aufgeräumtere Server-App.
+= Anrufe haben ein neues Design mit dem Chat direkt daneben. Dazu Textformatierung, Nachrichtenanfragen, Code und Dokumente direkt in der App, größerer Text, hoher Kontrast und eine aufgeräumtere Server-App.
 
 22 December, evening
 = 22. Dezember, abends
@@ -554,7 +554,7 @@ Profiles, events and better sound
 = Profile, Events und besserer Klang
 
 Profiles with badges, events with reminders, noise removal that runs on your computer, smoother screen sharing, reports and lockdown, roles you pick yourself, and two new themes.
-= Profile mit Abzeichen, Events mit Erinnerung, Geräuschentfernung auf dem eigenen Computer, flüssigere Bildschirmübertragung, Meldungen und Abriegelung, Rollen zum Selberwählen und zwei neue Designs.
+= Profile mit Abzeichen, Events mit Erinnerungen, Geräuschfilter auf dem eigenen Computer, flüssigere Bildschirmübertragung, Meldungen und Lockdown, Rollen zum Selbstauswählen und zwei neue Designs.
 
 23 December, night
 = 23. Dezember, nachts
@@ -563,7 +563,7 @@ Locks, bots and a soundboard
 = Schlösser, Bots und ein Soundboard
 
 End-to-end encrypted calls in communities, disappearing messages, photos without hidden details, bots with slash commands, a soundboard, encrypted server backups and an installer.
-= Ende-zu-Ende-verschlüsselte Anrufe in Communitys, verschwindende Nachrichten, Fotos ohne versteckte Angaben, Bots mit Slash-Befehlen, ein Soundboard, verschlüsselte Server-Backups und ein Installationsprogramm.
+= Ende-zu-Ende-verschlüsselte Anrufe in Communitys, verschwindende Nachrichten, Fotos ohne versteckte Metadaten, Bots mit Slash-Befehlen, ein Soundboard, verschlüsselte Server-Backups und ein Installationsprogramm.
 
 23 December, morning
 = 23. Dezember, morgens
@@ -581,7 +581,7 @@ Testing and refinement
 = Tests und Feinschliff
 
 Testing the newest features on Windows and Linux
-= Neueste Funktionen auf Windows und Linux testen
+= Die neuesten Funktionen unter Windows und Linux testen
 
 Refining calls, bots and server backups
 = Anrufe, Bots und Server-Backups verfeinern
@@ -596,10 +596,10 @@ Next in sight
 = Als Nächstes in Sicht
 
 Calls across networks
-= Anrufe über Netzgrenzen hinweg
+= Anrufe zwischen Heimnetzen
 
 Reliable calls between different home networks, and lower memory use on Windows.
-= Zuverlässige Anrufe zwischen verschiedenen Heimnetzen und weniger Speicherverbrauch unter Windows.
+= Zuverlässige Anrufe zwischen verschiedenen Heimnetzen und geringerer Speicherverbrauch unter Windows.
 
 Further out
 = Weiter draußen
@@ -617,7 +617,7 @@ A first public download
 = Ein erster öffentlicher Download
 
 The installer and signed updates are built. A release date hasn't been set.
-= Das Installationsprogramm und signierte Updates sind fertig gebaut. Ein Termin steht noch nicht fest.
+= Das Installationsprogramm und signierte Updates sind fertig. Einen Termin für die Veröffentlichung gibt es noch nicht.
 
 Beyond the map
 = Jenseits der Karte
@@ -626,13 +626,13 @@ Mac and phones
 = Mac und Handys
 
 macOS is not tested yet. Phone apps are under consideration.
-= macOS ist noch nicht getestet. Apps fürs Handy sind in Überlegung.
+= macOS ist noch nicht getestet. Handy-Apps sind denkbar, aber noch nicht beschlossen.
 
 Still early days
 = Noch ganz am Anfang
 
 Veyra is experimental. Nobody outside the project has audited its security, so don't rely on it for anything sensitive yet. The app and the server run on Windows and Linux, and the source code is still private.
-= Veyra ist experimentell. Niemand außerhalb des Projekts hat die Sicherheit geprüft, verlass dich also noch bei nichts Vertraulichem darauf. App und Server laufen auf Windows und Linux, und der Quellcode ist noch nicht öffentlich.
+= Veyra ist experimentell. Niemand außerhalb des Projekts hat die Sicherheit geprüft, nutze es also noch nicht für vertrauliche Dinge. App und Server laufen unter Windows und Linux, und der Quellcode ist noch nicht öffentlich.
 
 Veyra is an independent project by <a href="https://github.com/Nowalski">Nowalski</a>.
 = Veyra ist ein unabhängiges Projekt von <a href="https://github.com/Nowalski">Nowalski</a>.
@@ -644,13 +644,13 @@ Pause animations
 = Animationen anhalten
 
 No cookies or trackers here. Hosted on GitHub Pages. The people and communities shown are made up.
-= Hier gibt es keine Cookies und keine Tracker. Gehostet auf GitHub Pages. Die gezeigten Personen und Communitys sind erfunden.
+= Hier gibt es keine Cookies und keine Tracker. Gehostet auf GitHub Pages. Die gezeigten Personen und Communitys sind frei erfunden.
 
 Veyra Help
 = Veyra-Hilfe
 
 Help for Veyra: joining a community, private chats, calls, backups, and running your own server.
-= Hilfe zu Veyra: einer Community beitreten, private Chats, Anrufe, Backups und der Betrieb eines eigenen Servers.
+= Hilfe zu Veyra: Communitys beitreten, private Chats, Anrufe, Backups und der Betrieb eines eigenen Servers.
 
 Short guides for using Veyra and running your own server.
 = Kurze Anleitungen für Veyra und den eigenen Server.
@@ -677,10 +677,10 @@ First steps
 = Erste Schritte
 
 Set up Veyra and find your way around
-= Veyra einrichten und sich zurechtfinden
+= Veyra einrichten und kennenlernen
 
 Get started
-= Loslegen
+= Erste Einrichtung
 
 Join a community
 = Einer Community beitreten
@@ -689,7 +689,7 @@ Write and find messages
 = Nachrichten schreiben und finden
 
 Inbox, saved messages and favourites
-= Posteingang, Gespeichertes und Favoriten
+= Posteingang, gespeicherte Nachrichten und Favoriten
 
 Notifications
 = Benachrichtigungen
@@ -707,7 +707,7 @@ Private chats and safety
 = Private Chats und Sicherheit
 
 Who can read what, and who can reach you
-= Wer was lesen kann und wer dich erreicht
+= Wer was lesen kann und wer dich erreichen kann
 
 Private chats and friends
 = Private Chats und Freunde
@@ -719,7 +719,7 @@ Blocking and reporting
 = Blockieren und melden
 
 Calls and sharing
-= Anrufe und Teilen
+= Anrufe und Übertragungen
 
 Voice, camera, screen and files
 = Sprache, Kamera, Bildschirm und Dateien
@@ -734,7 +734,7 @@ Microphone and sound
 = Mikrofon und Ton
 
 Do things together
-= Gemeinsam etwas machen
+= Zusammen etwas machen
 
 Topics, votes and plans
 = Themen, Abstimmungen und Pläne
@@ -758,7 +758,7 @@ Use Veyra on another device
 = Veyra auf einem weiteren Gerät
 
 Run a community
-= Eine Community leiten
+= Eine Community verwalten
 
 Roles, rules, bots and moderation
 = Rollen, Regeln, Bots und Moderation
@@ -782,22 +782,22 @@ Host a server
 = Einen Server betreiben
 
 Your own server, on Windows or Linux
-= Dein eigener Server, auf Windows oder Linux
+= Dein eigener Server unter Windows oder Linux
 
 Host on Windows
-= Server auf Windows
+= Server unter Windows
 
 Host on Linux
-= Server auf Linux
+= Server unter Linux
 
 Help friends reach your server
 = Den Server erreichbar machen
 
 Back up and look after a server
-= Server sichern und pflegen
+= Server sichern und warten
 
 <b>Keyboard shortcuts</b><span>Every key on one page</span>
-= <b>Tastenkürzel</b><span>Alle Tasten auf einer Seite</span>
+= <b>Tastenkürzel</b><span>Alle auf einer Seite</span>
 
 <b>Solve a problem</b><span>Common messages and what to do</span>
 = <b>Problem lösen</b><span>Häufige Meldungen und was hilft</span>
@@ -827,16 +827,16 @@ install download setup begin new smartscreen windows linux update
 = installieren installation download herunterladen einrichten anfangen neu smartscreen windows linux update
 
 Your account is made on your own computer. You need no email address, no phone number and no password.
-= Dein Konto entsteht auf deinem eigenen Computer. Du brauchst keine E-Mail-Adresse, keine Telefonnummer und kein Passwort.
+= Dein Konto wird auf deinem eigenen Computer erstellt. Du brauchst weder E-Mail-Adresse noch Telefonnummer oder Passwort.
 
 Get the app
-= Die App bekommen
+= So bekommst du die App
 
 Veyra is in development and there is no public download yet. For now you need a copy from the person who runs your community. The app runs on Windows and Linux.
-= Veyra ist in Entwicklung, und es gibt noch keinen öffentlichen Download. Im Moment bekommst du die App von der Person, die deine Community betreibt. Sie läuft auf Windows und Linux.
+= Veyra ist noch in Entwicklung, und es gibt keinen öffentlichen Download. Im Moment bekommst du die App von der Person, die deine Community betreibt. Sie läuft unter Windows und Linux.
 
 Copies are not signed yet, so Windows may show a SmartScreen warning. Only continue if you trust the person who gave you the file.
-= Die Programme sind noch nicht signiert, daher kann Windows eine SmartScreen-Warnung zeigen. Mach nur weiter, wenn du der Person vertraust, von der du die Datei hast.
+= Die Dateien sind noch nicht signiert, deshalb zeigt Windows eventuell eine SmartScreen-Warnung. Mach nur weiter, wenn du der Person vertraust, von der du die Datei hast.
 
 The first start
 = Der erste Start
@@ -845,37 +845,37 @@ On <b>Welcome to Veyra</b>, type <b>Your name</b> and press <b>Continue</b>.
 = Gib bei <b>Willkommen bei Veyra</b> unter <b>Dein Name</b> einen Namen ein und drücke <b>Weiter</b>.
 
 Go through the short setup: picture, look, microphone, notifications, a community and a backup. You can skip any step, or all of them with <b>Skip setup</b>.
-= Geh durch die kurze Einrichtung: Bild, Aussehen, Mikrofon, Benachrichtigungen, eine Community und ein Backup. Du kannst jeden Schritt überspringen, oder alle mit <b>Einrichtung überspringen</b>.
+= Folge der kurzen Einrichtung: Bild, Aussehen, Mikrofon, Benachrichtigungen, eine Community und ein Backup. Du kannst jeden Schritt überspringen oder mit <b>Einrichtung überspringen</b> alle auf einmal.
 
 Join a community with an invite, or create your own.
-= Tritt mit einer Einladung einer Community bei, oder erstelle deine eigene.
+= Tritt mit einer Einladung einer Community bei oder erstelle deine eigene.
 
 Already using Veyra on another computer? Choose <b>Link to that PC</b> or <b>Restore a backup file</b> instead. See <a href="#new-device">Use Veyra on another device</a>.
-= Du verwendest Veyra schon auf einem anderen Computer? Dann wähle <b>Mit diesem PC verbinden</b> oder <b>Backup-Datei wiederherstellen</b>. Siehe <a href="#new-device">Veyra auf einem weiteren Gerät</a>.
+= Du verwendest Veyra schon auf einem anderen Computer? Dann wähle stattdessen <b>Mit diesem PC verbinden</b> oder <b>Backup-Datei wiederherstellen</b>. Mehr dazu unter <a href="#new-device">Veyra auf einem weiteren Gerät</a>.
 
 Find your way around
-= Dich zurechtfinden
+= Der Überblick
 
 The bar on the far left holds your private messages and your communities.
-= Die Leiste ganz links enthält deine privaten Nachrichten und deine Communitys.
+= In der Leiste ganz links findest du deine privaten Nachrichten und deine Communitys.
 
 The <b>+</b> in that bar creates a community, joins one, or connects to a server by its address.
 = Mit dem <b>+</b> in dieser Leiste erstellst du eine Community, trittst einer bei oder verbindest dich über die Adresse mit einem Server.
 
 [[Ctrl+K]] jumps to any channel, community or person.
-= [[Ctrl+K]] springt zu jedem Kanal, jeder Community und jeder Person.
+= Mit [[Ctrl+K]] springst du zu jedem Kanal, jeder Community und jeder Person.
 
 [[Ctrl+,]] opens the settings, and [[Ctrl+/]] lists every keyboard shortcut.
 = [[Ctrl+,]] öffnet die Einstellungen, und [[Ctrl+/]] zeigt alle Tastenkürzel.
 
 Save a backup early. Your account exists only on your devices, and nobody can give it back to you. <a href='#backup'>How to back up</a>
-= Speichere früh ein Backup. Dein Konto gibt es nur auf deinen Geräten, und niemand kann es dir zurückgeben. <a href='#backup'>So sicherst du es</a>
+= Erstelle möglichst früh ein Backup. Dein Konto gibt es nur auf deinen Geräten, und niemand kann es dir zurückgeben. <a href='#backup'>So sicherst du es</a>
 
 invite link enter code approval request rules
 = einladung einladen link eingeben code freigabe anfrage regeln beitreten
 
 You join with an invite from someone who is already there.
-= Du trittst mit einer Einladung von jemandem bei, der schon dabei ist.
+= Du brauchst eine Einladung von jemandem, der schon dabei ist.
 
 Join with an invite
 = Mit einer Einladung beitreten
@@ -890,43 +890,43 @@ Press <b>+</b> on the left, then <b>Join a community</b>.
 = Drücke links auf <b>+</b>, dann auf <b>Community beitreten</b>.
 
 Paste the link into <b>Invite link</b>. The dialog shows which server the community lives on.
-= Füge den Link bei <b>Einladungslink</b> ein. Der Dialog zeigt, auf welchem Server die Community lebt.
+= Füge den Link bei <b>Einladungslink</b> ein. Der Dialog zeigt, auf welchem Server die Community läuft.
 
 Press <b>Join</b>.
 = Drücke <b>Beitreten</b>.
 
 You can also paste an invite into the quick switcher ([[Ctrl+K]]). An invite in a chat appears as a card with a <b>Join</b> button. If you have never used that server, the card may first offer <b>Show invite</b>, because asking the server for details shows it your network address.
-= Du kannst eine Einladung auch in den Schnellwechsler einfügen ([[Ctrl+K]]). In einem Chat erscheint eine Einladung als Karte mit dem Knopf <b>Beitreten</b>. Wenn du den Server noch nie verwendet hast, steht dort zuerst <b>Einladung anzeigen</b>, denn beim Nachfragen sieht der Server deine Netzwerkadresse.
+= Du kannst eine Einladung auch in den Schnellwechsler einfügen ([[Ctrl+K]]). In einem Chat erscheint eine Einladung als Karte mit dem Button <b>Beitreten</b>. Wenn du den Server noch nie verwendet hast, steht dort eventuell zuerst <b>Einladung anzeigen</b>, denn beim Abrufen der Details sieht der Server deine Netzwerkadresse.
 
 If you can't talk right away
-= Wenn du nicht sofort schreiben kannst
+= Wenn du nicht sofort mitreden kannst
 
 <b>Approval:</b> some communities review people first. You answer their questions and wait. A request without an answer ends after 14 days, and <b>Take back request</b> withdraws it.
-= <b>Freigabe:</b> Manche Communitys prüfen neue Leute zuerst. Du beantwortest ihre Fragen und wartest. Eine Anfrage ohne Antwort endet nach 14 Tagen, und mit <b>Anfrage zurückziehen</b> nimmst du sie zurück.
+= <b>Freischaltung:</b> Manche Communitys prüfen neue Leute zuerst. Du beantwortest ihre Fragen und wartest auf die Antwort. Unbeantwortete Anfragen laufen nach 14 Tagen ab. Mit <b>Anfrage zurückziehen</b> kannst du deine Anfrage zurücknehmen.
 
 <b>Rules:</b> press <b>Read the rules</b>, then <b>I accept</b>.
-= <b>Regeln:</b> Drücke <b>Regeln lesen</b>, dann <b>Ich akzeptiere</b>.
+= <b>Regeln:</b> Drücke <b>Regeln lesen</b> und dann <b>Ich akzeptiere</b>.
 
 <b>Waiting time:</b> some communities ask new members to wait before writing.
-= <b>Wartezeit:</b> In manchen Communitys müssen neue Mitglieder etwas warten, bevor sie schreiben können.
+= <b>Wartezeit:</b> In manchen Communitys können neue Mitglieder erst nach einer Weile schreiben.
 
 The community menu
 = Das Community-Menü
 
 Click the community's name above the channel list. There you can invite people, pick roles under <b>Channels &amp; roles</b>, change your nickname, set notifications or leave.
-= Klicke über der Kanalliste auf den Namen der Community. Dort kannst du Leute einladen, unter <b>Kanäle und Rollen</b> Rollen wählen, deinen Nicknamen ändern, Benachrichtigungen einstellen oder die Community verlassen.
+= Klicke über der Kanalliste auf den Namen der Community. Dort kannst du Leute einladen, unter <b>Kanäle und Rollen</b> Rollen auswählen, deinen Nicknamen ändern, Benachrichtigungen einstellen oder die Community verlassen.
 
 Follow an announcement channel
 = Einem Ankündigungskanal folgen
 
 <b>Follow</b> brings an announcement channel's published messages into a channel of another community on the same server. You need the <b>Manage webhooks</b> permission there. Files are not copied.
-= <b>Folgen</b> bringt veröffentlichte Nachrichten eines Ankündigungskanals in einen Kanal einer anderen Community auf demselben Server. Dort brauchst du die Berechtigung <b>Webhooks verwalten</b>. Dateien werden nicht kopiert.
+= Mit <b>Folgen</b> landen die veröffentlichten Nachrichten eines Ankündigungskanals in einem Kanal einer anderen Community auf demselben Server. Dort brauchst du die Berechtigung <b>Webhooks verwalten</b>. Dateien werden nicht kopiert.
 
 bold italic edit reply reaction schedule reminder draft gif emoji sticker search find
 = fett kursiv bearbeiten antworten reaktion planen erinnerung entwurf gif emoji sticker suchen finden
 
 Everything you can do in a channel or a private chat, from formatting to scheduled messages.
-= Alles, was in einem Kanal oder privaten Chat geht, vom Formatieren bis zu geplanten Nachrichten.
+= Alles, was in einem Kanal oder privaten Chat möglich ist, von der Formatierung bis zu geplanten Nachrichten.
 
 Write and format
 = Schreiben und formatieren
@@ -950,7 +950,7 @@ Struck through
 = Durchgestrichen
 
 Spoiler, hidden until someone clicks it
-= Spoiler, verborgen, bis jemand darauf klickt
+= Spoiler, bleibt verdeckt, bis jemand darauf klickt
 
 Code
 = Code
@@ -959,52 +959,52 @@ New line
 = Neue Zeile
 
 [[Ctrl+Z]] undoes your typing in every text box. A half-written message stays in its chat as a draft.
-= [[Ctrl+Z]] macht in jedem Textfeld rückgängig, was du getippt hast. Eine halb geschriebene Nachricht bleibt als Entwurf in ihrem Chat.
+= Mit [[Ctrl+Z]] machst du in jedem Textfeld rückgängig, was du getippt hast. Eine angefangene Nachricht bleibt als Entwurf in ihrem Chat.
 
 Edit, reply and react
 = Bearbeiten, antworten und reagieren
 
 Double-click the empty part of a message to edit your own or reply to someone else's.
-= Ein Doppelklick auf den leeren Teil einer Nachricht bearbeitet deine eigene oder antwortet auf eine andere.
+= Doppelklicke auf den leeren Teil einer Nachricht, um deine eigene zu bearbeiten oder auf eine andere zu antworten.
 
 [[Up]] in an empty message box edits your last message.
-= [[Up]] in einem leeren Nachrichtenfeld bearbeitet deine letzte Nachricht.
+= Mit [[Up]] bearbeitest du in einem leeren Nachrichtenfeld deine letzte Nachricht.
 
 Right-click a message for reply, forward, pin and more. Hold [[Shift]] while pointing at one to see more actions at once.
-= Ein Rechtsklick auf eine Nachricht bietet Antworten, Weiterleiten, Anpinnen und mehr. Halte [[Shift]], während du auf eine zeigst, um mehr Aktionen auf einmal zu sehen.
+= Klicke mit der rechten Maustaste auf eine Nachricht, um zu antworten, sie weiterzuleiten, anzupinnen und mehr. Hältst du [[Shift]] gedrückt, während der Mauszeiger auf einer Nachricht steht, siehst du mehr Aktionen auf einmal.
 
 Type <code>+:name:</code> to react to the last message with an emoji.
-= Tippe <code>+:name:</code>, um auf die letzte Nachricht mit einem Emoji zu reagieren.
+= Tippe <code>+:name:</code>, um mit einem Emoji auf die letzte Nachricht zu reagieren.
 
 Send later, or be reminded
-= Später senden oder erinnert werden
+= Später senden oder erinnern lassen
 
 Schedule a message from the <b>[+]</b> menu beside the message box. It can carry files, up to 200 MB in total. It is kept encrypted on your computer until it is sent, so Veyra has to be running at that time. If it couldn't be sent, you find it under <b>Inbox</b>, <b>Later</b>.
-= Nachrichten planst du im Menü <b>[+]</b> neben dem Nachrichtenfeld. Sie können Dateien enthalten, zusammen bis 200 MB. Bis zum Senden liegen sie verschlüsselt auf deinem Computer, Veyra muss zu dieser Zeit also laufen. Was nicht gesendet werden konnte, findest du im <b>Posteingang</b> unter <b>Später</b>.
+= Im Menü <b>[+]</b> neben dem Nachrichtenfeld kannst du Nachrichten planen, auch mit Dateien bis insgesamt 200 MB. Bis zum Senden bleiben sie verschlüsselt auf deinem Computer, deshalb muss Veyra zu dieser Zeit laufen. Was nicht gesendet werden konnte, findest du im <b>Posteingang</b> unter <b>Später</b>.
 
 <b>Remind me</b> on any message brings it back to you when you choose.
-= <b>Erinnere mich</b> bringt dir jede Nachricht zu einer Zeit zurück, die du wählst.
+= Mit <b>Erinnere mich</b> kannst du dich zur gewünschten Zeit an jede Nachricht erinnern lassen.
 
 Emoji, GIFs and stickers
 = Emojis, GIFs und Sticker
 
 [[Ctrl+E]] opens the picker. <b>My stickers</b> holds up to 30 small pictures of your own and follows you to your other devices. GIF search uses KLIPY, an outside service that sees your searches and your address. You can switch it off under <b>Privacy &amp; safety</b> in the settings.
-= [[Ctrl+E]] öffnet die Auswahl. <b>Meine Sticker</b> fasst bis zu 30 eigene kleine Bilder und kommt auf deine anderen Geräte mit. Die GIF-Suche verwendet KLIPY, einen fremden Dienst, der deine Suchen und deine Adresse sieht. Du kannst sie in den Einstellungen unter <b>Privatsphäre und Sicherheit</b> abschalten.
+= [[Ctrl+E]] öffnet die Auswahl. Unter <b>Meine Sticker</b> ist Platz für bis zu 30 eigene kleine Bilder, die du auch auf deinen anderen Geräten hast. Die GIF-Suche nutzt KLIPY, einen externen Dienst, der deine Suchanfragen und deine Adresse sieht. Du kannst sie in den Einstellungen unter <b>Privatsphäre und Sicherheit</b> abschalten.
 
 [[Ctrl+F]] searches the messages. In private chats the search looks only at what is stored on your device.
-= [[Ctrl+F]] durchsucht die Nachrichten. In privaten Chats umfasst die Suche nur, was auf deinem Gerät gespeichert ist.
+= Mit [[Ctrl+F]] durchsuchst du die Nachrichten. In privaten Chats findet die Suche nur, was auf deinem Gerät gespeichert ist.
 
 mentions unread saved bookmark later folder pin favorite
 = erwähnungen ungelesen gespeichert lesezeichen später ordner anpinnen favorit merken
 
 Find what you missed, and keep what you want to see again.
-= Finde, was du verpasst hast, und behalte, was du wiedersehen möchtest.
+= Finde, was du verpasst hast, und behalte, was du wiedersehen willst.
 
 The inbox
 = Der Posteingang
 
 Open <b>Inbox</b> at the top of the window. It has four parts:
-= Öffne oben im Fenster den <b>Posteingang</b>. Er hat vier Teile:
+= Öffne oben im Fenster den <b>Posteingang</b>. Er hat vier Bereiche:
 
 <b>Mentions</b> lists messages that mention or answer you, from all your communities.
 = <b>Erwähnungen</b> zeigt Nachrichten aus allen deinen Communitys, die dich erwähnen oder dir antworten.
@@ -1013,7 +1013,7 @@ Open <b>Inbox</b> at the top of the window. It has four parts:
 = <b>Ungelesen</b> zeigt Kanäle und private Chats mit neuen Nachrichten. Du kannst einzelne oder alle als gelesen markieren.
 
 <b>Saved</b> holds the messages you kept.
-= <b>Gespeichert</b> enthält die Nachrichten, die du aufgehoben hast.
+= <b>Gespeichert</b> enthält die Nachrichten, die du behalten wolltest.
 
 <b>Later</b> holds your scheduled messages and reminders.
 = <b>Später</b> enthält deine geplanten Nachrichten und Erinnerungen.
@@ -1022,115 +1022,115 @@ Save a message
 = Eine Nachricht speichern
 
 Right-click a message and choose <b>Save message</b>. Only you see your list, and it follows you to your other devices, encrypted.
-= Klicke mit der rechten Maustaste auf eine Nachricht und wähle <b>Nachricht speichern</b>. Nur du siehst deine Liste, und sie kommt verschlüsselt auf deine anderen Geräte mit.
+= Klicke mit der rechten Maustaste auf eine Nachricht und wähle <b>Nachricht speichern</b>. Nur du siehst deine Liste. Sie wird verschlüsselt mit deinen anderen Geräten synchronisiert.
 
 To keep a picture, video or sound, choose <b>Keep in Saved media</b>. You find it next to the emoji when you write.
-= Um ein Bild, ein Video oder einen Ton aufzuheben, wähle <b>In gespeicherten Medien behalten</b>. Beim Schreiben findest du es neben den Emojis.
+= Um ein Bild, ein Video oder einen Sound zu behalten, wähle <b>In gespeicherten Medien behalten</b>. Du findest es dann beim Schreiben neben den Emojis.
 
 Favourites
 = Favoriten
 
 Right-click a channel, thread or private chat and choose <b>Add to favourites</b>. Favourites from all your communities stand together above the channel list. Drag them to change the order, or sort them into groups.
-= Klicke mit der rechten Maustaste auf einen Kanal, einen Thread oder einen privaten Chat und wähle <b>Zu Favoriten hinzufügen</b>. Favoriten aus allen Communitys stehen zusammen über der Kanalliste. Zieh sie in deine Reihenfolge, oder ordne sie in Gruppen.
+= Klicke mit der rechten Maustaste auf einen Kanal, einen Thread oder einen privaten Chat und wähle <b>Zu Favoriten hinzufügen</b>. Die Favoriten aus allen Communitys stehen gemeinsam über der Kanalliste. Du kannst sie per Ziehen umsortieren oder in Gruppen ordnen.
 
 Folders for communities
 = Ordner für Communitys
 
 Drag one community onto another in the bar on the left to make a folder. Right-click the folder for its name and settings.
-= Zieh in der Leiste links eine Community auf eine andere, um einen Ordner zu machen. Name und Einstellungen des Ordners bekommst du mit einem Rechtsklick.
+= Ziehe in der Leiste links eine Community auf eine andere, um einen Ordner anzulegen. Mit einem Rechtsklick auf den Ordner änderst du seinen Namen und seine Einstellungen.
 
 Pinned messages
 = Angepinnte Nachrichten
 
 Pins are for everyone in a channel or chat. Choose <b>Pin message</b> in a message's menu. In a community you need the permission for it.
-= Angepinntes ist für alle in einem Kanal oder Chat da. Wähle im Menü einer Nachricht <b>Nachricht anpinnen</b>. In einer Community brauchst du dafür die Berechtigung.
+= Angepinnte Nachrichten sind für alle im Kanal oder Chat sichtbar. Wähle im Menü einer Nachricht <b>Nachricht anpinnen</b>. In einer Community brauchst du dafür die passende Berechtigung.
 
 mute quiet sound silent ping mention dnd
 = stumm stummschalten ruhe ton lautlos ping erwähnung nicht stören
 
 Choose what may interrupt you, everywhere or for a single channel.
-= Bestimme, was dich unterbrechen darf, überall oder für einen einzelnen Kanal.
+= Lege fest, worüber du benachrichtigt wirst, überall oder nur in einem einzelnen Kanal.
 
 For everything
-= Für alles
+= Allgemeine Einstellungen
 
 Open <b>Settings</b>, then <b>Notifications</b>:
-= Öffne <b>Einstellungen</b>, dann <b>Benachrichtigungen</b>:
+= Öffne die <b>Einstellungen</b> und dann <b>Benachrichtigungen</b>:
 
 <b>Desktop notifications</b> shows new messages and calls while Veyra is in the background.
-= <b>Desktop-Benachrichtigungen</b> zeigt neue Nachrichten und Anrufe, während Veyra im Hintergrund ist.
+= <b>Desktop-Benachrichtigungen</b> informieren dich über neue Nachrichten und Anrufe, während Veyra im Hintergrund läuft.
 
 <b>Do not disturb hours</b> keeps things quiet between two times each day.
-= <b>Nicht-stören-Zeiten</b> sorgt jeden Tag zwischen zwei Uhrzeiten für Ruhe.
+= <b>Ruhezeiten</b> halten Veyra jeden Tag zwischen zwei Uhrzeiten still.
 
 <b>Quiet while a full-screen program runs</b> is made for games and films.
-= <b>Ruhe, während ein Vollbildprogramm läuft</b> ist für Spiele und Filme gedacht.
+= <b>Ruhe bei Vollbildprogrammen</b> ist für Spiele und Filme gedacht.
 
 <b>Sounds</b> has the volume, the sound set and each single sound. You can use your own files.
-= <b>Töne</b> enthält die Lautstärke, das Klangpaket und jeden einzelnen Ton. Du kannst eigene Dateien verwenden.
+= Unter <b>Töne</b> stellst du die Lautstärke, das Klangpaket und jeden einzelnen Ton ein. Du kannst auch eigene Dateien verwenden.
 
 The status <b>Do not disturb</b> in your profile also silences messages and calls.
-= Auch der Status <b>Nicht stören</b> in deinem Profil hält Nachrichten und Anrufe stumm.
+= Auch der Status <b>Nicht stören</b> in deinem Profil schaltet Nachrichten und Anrufe stumm.
 
 For one community or channel
 = Für eine Community oder einen Kanal
 
 Right-click it and choose <b>Notification settings</b>: <b>All messages</b>, <b>Only @mentions</b> or <b>Nothing</b>. You can ignore @everyone and role mentions there too.
-= Klicke mit der rechten Maustaste darauf und wähle <b>Benachrichtigungseinstellungen</b>: <b>Alle Nachrichten</b>, <b>Nur @Erwähnungen</b> oder <b>Nichts</b>. Dort kannst du auch @everyone und Rollen-Erwähnungen ignorieren.
+= Klicke mit der rechten Maustaste darauf und wähle <b>Benachrichtigungseinstellungen</b>: <b>Alle Nachrichten</b>, <b>Nur @Erwähnungen</b> oder <b>Nichts</b>. Dort kannst du auch @everyone und Erwähnungen deiner Rollen ignorieren.
 
 <b>Mute</b> lasts 15 minutes, 1 hour, 8 hours, 24 hours or <b>Until I turn it off</b>. Right-click a private chat to mute it.
-= <b>Stummschalten</b> gilt für 15 Minuten, 1 Stunde, 8 Stunden, 24 Stunden oder <b>Bis ich es ausschalte</b>. Einen privaten Chat schaltest du mit einem Rechtsklick stumm.
+= <b>Stummschalten</b> gilt für 15 Minuten, 1 Stunde, 8 Stunden, 24 Stunden oder <b>Bis ich es ausschalte</b>. Private Chats schaltest du per Rechtsklick stumm.
 
 Hide what a message says
-= Nachrichtentext verbergen
+= Den Inhalt von Nachrichten verbergen
 
 Switch off <b>Show message text in notifications</b> under <b>Privacy &amp; safety</b>. A notification then shows only who wrote. <b>Streamer mode</b> does this for you while you share your screen.
-= Schalte unter <b>Privatsphäre und Sicherheit</b> die Option <b>Nachrichtentext in Benachrichtigungen zeigen</b> aus. Eine Benachrichtigung zeigt dann nur, wer geschrieben hat. Der <b>Streamer-Modus</b> macht das für dich, während du deinen Bildschirm teilst.
+= Schalte unter <b>Privatsphäre und Sicherheit</b> die Option <b>Nachrichtentext in Benachrichtigungen anzeigen</b> aus. Benachrichtigungen zeigen dann nur noch, wer geschrieben hat. Der <b>Streamer-Modus</b> macht das automatisch, während du deinen Bildschirm teilst.
 
 Be told about more
-= Über mehr informiert werden
+= Öfter benachrichtigt werden
 
 Under <b>App behaviour</b> you can add <b>Words that notify me</b> and switch on <b>Tell me when a friend comes online</b>.
-= Unter <b>App-Verhalten</b> kannst du <b>Wörter, die mich benachrichtigen</b> hinzufügen und <b>Bescheid geben, wenn Freunde online kommen</b> einschalten.
+= Unter <b>App-Verhalten</b> kannst du <b>Wörter, die mich benachrichtigen</b> festlegen und <b>Benachrichtigen, wenn Freunde online kommen</b> einschalten.
 
 avatar picture photo banner bio nickname pronouns badge online idle invisible
 = avatar bild foto banner bio nickname pronomen abzeichen online abwesend unsichtbar
 
 Choose how others see you, everywhere or in a single community.
-= Bestimme, wie andere dich sehen, überall oder in einer einzelnen Community.
+= Lege fest, wie andere dich sehen, überall oder nur in einer einzelnen Community.
 
 Edit your profile
 = Dein Profil bearbeiten
 
 Open <b>Settings</b>, then <b>Profile</b>. You can change your <b>Display name</b>, picture and banner, your pronouns and <b>About me</b>.
-= Öffne <b>Einstellungen</b>, dann <b>Profil</b>. Du kannst deinen <b>Anzeigenamen</b>, Bild und Banner, deine Pronomen und <b>Über mich</b> ändern.
+= Öffne die <b>Einstellungen</b> und dann <b>Profil</b>. Dort änderst du deinen <b>Anzeigenamen</b>, Bild und Banner, deine Pronomen und <b>Über mich</b>.
 
 Look different in one community
-= In einer Community anders aussehen
+= Ein eigenes Profil für jede Community
 
 Under <b>Profile per community</b> you can use another picture, banner, text and pronouns in one place. Anything you leave empty follows your main profile. Your nickname there is in the community's menu.
-= Unter <b>Profil je Community</b> kannst du an einem Ort ein anderes Bild, ein anderes Banner, einen anderen Text und andere Pronomen verwenden. Was du leer lässt, folgt deinem Hauptprofil. Deinen Nicknamen dort findest du im Menü der Community.
+= Unter <b>Profil pro Community</b> kannst du für eine Community ein anderes Bild, ein anderes Banner, einen anderen Text und andere Pronomen festlegen. Was du leer lässt, wird aus deinem Hauptprofil übernommen. Deinen Nicknamen änderst du im Menü der Community.
 
 Set your status
-= Deinen Status setzen
+= Deinen Status festlegen
 
 Choose <b>Online</b>, <b>Idle</b>, <b>Do not disturb</b> or <b>Invisible</b>, and add a few words of your own with <b>Set custom status</b>. It can clear itself after a time you pick.
-= Wähle <b>Online</b>, <b>Abwesend</b>, <b>Nicht stören</b> oder <b>Unsichtbar</b>, und ergänze mit <b>Eigenen Status setzen</b> ein paar eigene Worte. Der Status kann nach einer Zeit, die du wählst, von selbst verschwinden.
+= Wähle <b>Online</b>, <b>Abwesend</b>, <b>Nicht stören</b> oder <b>Unsichtbar</b> und schreib mit <b>Eigenen Status festlegen</b> ein paar Worte dazu. Auf Wunsch wird der Status nach einer bestimmten Zeit automatisch gelöscht.
 
 Add a website or GitHub account
 = Eine Website oder ein GitHub-Konto hinzufügen
 
 Under <b>Connections</b>, choose <b>Website</b> or <b>GitHub</b>.
-= Wähle unter <b>Verknüpfungen</b> <b>Website</b> oder <b>GitHub</b>.
+= Wähle bei <b>Verknüpfungen</b> entweder <b>Website</b> oder <b>GitHub</b>.
 
 Put the line that Veyra shows you on your page or in your GitHub bio.
-= Setze die Zeile, die Veyra dir zeigt, auf deine Seite oder in deine GitHub-Bio.
+= Füge die Zeile, die Veyra dir anzeigt, auf deiner Seite oder in deiner GitHub-Bio ein.
 
 Press <b>Check and add</b>.
 = Drücke <b>Prüfen und hinzufügen</b>.
 
 A tick on your profile then shows that the page is really yours. Checking asks that site, which sees your network address.
-= Ein Häkchen in deinem Profil zeigt dann, dass die Seite wirklich dir gehört. Beim Prüfen wird diese Seite abgefragt, die dabei deine Netzwerkadresse sieht.
+= Ein Häkchen in deinem Profil zeigt dann, dass die Seite wirklich dir gehört. Bei der Prüfung ruft Veyra die Seite auf, die dabei deine Netzwerkadresse sieht.
 
 Badges and mutual friends
 = Abzeichen und gemeinsame Freunde
@@ -1142,25 +1142,25 @@ theme dark light color font zoom contrast accessibility motion spelling
 = design theme dunkel hell farbe schrift zoom kontrast barrierefreiheit bewegung rechtschreibung aussehen
 
 Change colours, text size and motion until Veyra is comfortable for you.
-= Ändere Farben, Textgröße und Bewegung, bis Veyra angenehm für dich ist.
+= Passe Farben, Textgröße und Animationen an, bis Veyra für dich angenehm ist.
 
 Themes and colours
 = Designs und Farben
 
 Open <b>Settings</b>, then <b>Appearance</b>. Pick a <b>Theme</b> and an <b>Accent colour</b>. <b>Match my computer</b> switches between light and dark together with your system.
-= Öffne <b>Einstellungen</b>, dann <b>Darstellung</b>. Wähle ein <b>Design</b> und eine <b>Akzentfarbe</b>. <b>An meinen Computer anpassen</b> wechselt zusammen mit deinem System zwischen hell und dunkel.
+= Öffne die <b>Einstellungen</b> und dann <b>Darstellung</b>. Wähle ein <b>Design</b> und eine <b>Akzentfarbe</b>. Mit <b>Wie mein Computer</b> wechselt Veyra zusammen mit deinem System zwischen Hell und Dunkel.
 
 <b>New theme</b> opens an editor for your own colours. A theme is a small file that you can export and give to friends.
-= <b>Neues Design</b> öffnet einen Editor für eigene Farben. Ein Design ist eine kleine Datei, die du exportieren und an Freunde weitergeben kannst.
+= Mit <b>Neues Design</b> öffnest du einen Editor für eigene Farben. Ein Design ist eine kleine Datei, die du exportieren und an Freunde weitergeben kannst.
 
 More or fewer messages on the screen
 = Mehr oder weniger Nachrichten auf dem Bildschirm
 
 <b>Density</b> moves rows closer together or further apart. Under <b>Message display</b>, <b>Compact</b> shows one line per message, without pictures.
-= <b>Dichte</b> rückt Zeilen näher zusammen oder weiter auseinander. Unter <b>Nachrichtenanzeige</b> zeigt <b>Kompakt</b> eine Zeile je Nachricht, ohne Bilder.
+= Mit <b>Dichte</b> rücken die Zeilen näher zusammen oder weiter auseinander. Unter <b>Nachrichtenanzeige</b> zeigt <b>Kompakt</b> nur eine Zeile pro Nachricht, ohne Bilder.
 
 Easier to read
-= Leichter lesbar
+= Besser lesbar
 
 These settings are under <b>Accessibility</b>:
 = Diese Einstellungen findest du unter <b>Barrierefreiheit</b>:
@@ -1169,7 +1169,7 @@ Setting
 = Einstellung
 
 What it does
-= Was sie macht
+= Wirkung
 
 Makes everything in the window larger or smaller
 = Macht alles im Fenster größer oder kleiner
@@ -1187,7 +1187,7 @@ Colour strength
 = Farbstärke
 
 Softens strong colours
-= Mildert kräftige Farben
+= Schwächt kräftige Farben ab
 
 Underline links
 = Links unterstreichen
@@ -1196,25 +1196,25 @@ Shows links without relying on colour
 = Macht Links auch ohne Farbe erkennbar
 
 Motion
-= Bewegung
+= Animationen
 
 <b>Reduce motion</b> stops things from sliding and fading
-= <b>Bewegung reduzieren</b> sorgt dafür, dass nichts mehr gleitet oder überblendet
+= Mit <b>Bewegung reduzieren</b> wird nichts mehr verschoben oder überblendet
 
 <b>Clock</b> and <b>Dates</b>
 = <b>Uhrzeit</b> und <b>Datum</b>
 
 12 or 24 hours, and the order of day and month
-= 12 oder 24 Stunden und die Reihenfolge von Tag und Monat
+= 12 oder 24 Stunden sowie die Reihenfolge von Tag und Monat
 
 Have a message read aloud
 = Eine Nachricht vorlesen lassen
 
 Choose <b>Read aloud</b> in a message's menu. Veyra uses the voices of your system. For screen readers, see <a href="#shortcuts-readers">Screen readers</a>.
-= Wähle im Menü einer Nachricht <b>Vorlesen</b>. Veyra verwendet die Stimmen deines Systems. Zu Bildschirmlesern siehe <a href="#shortcuts-readers">Screenreader</a>.
+= Wähle im Menü einer Nachricht <b>Vorlesen</b>. Veyra nutzt dafür die Stimmen deines Systems. Mehr zu Screenreadern findest du unter <a href="#shortcuts-readers">Screenreader</a>.
 
 Veyra underlines misspelled words in the message box. Right-click one for suggestions or to add it to your own words. The check runs on your computer.
-= Veyra unterstreicht falsch geschriebene Wörter im Nachrichtenfeld. Ein Rechtsklick bietet Vorschläge oder nimmt das Wort in dein eigenes Wörterbuch auf. Die Prüfung läuft auf deinem Computer.
+= Veyra unterstreicht falsch geschriebene Wörter im Nachrichtenfeld. Per Rechtsklick bekommst du Vorschläge oder fügst das Wort deinem eigenen Wörterbuch hinzu. Die Prüfung läuft auf deinem Computer.
 
 dm direct message friend group request safety number verify disappearing
 = dm direktnachricht freund gruppe anfrage sicherheitsnummer prüfen verschwindend
@@ -1226,40 +1226,40 @@ Add a friend
 = Freunde hinzufügen
 
 Open <b>Direct messages</b> at the top left, then <b>Friends</b> and <b>Add friend</b>.
-= Öffne oben links <b>Direktnachrichten</b>, dann <b>Freunde</b> und <b>Freund hinzufügen</b>.
+= Öffne oben links <b>Direktnachrichten</b>, dann <b>Freunde</b> und dort <b>Freund hinzufügen</b>.
 
 Paste their friend link or Veyra ID.
-= Füge den Freundeslink oder die Veyra-ID der anderen Person ein.
+= Füge den Freundschaftslink oder die Veyra-ID der anderen Person ein.
 
 Press <b>Send request</b>.
 = Drücke <b>Anfrage senden</b>.
 
 <b>Your friend link</b> on the same page is what you give to others. If no server on the way answers, the request waits up to 30 days and goes out by itself.
-= <b>Dein Freundeslink</b> auf derselben Seite ist das, was du anderen gibst. Antwortet kein Server auf dem Weg, wartet die Anfrage bis zu 30 Tage und geht von selbst hinaus.
+= Auf derselben Seite findest du <b>Dein Freundschaftslink</b>, den du an andere weitergeben kannst. Ist gerade kein passender Server erreichbar, wartet die Anfrage bis zu 30 Tage und wird dann automatisch gesendet.
 
 Start a chat or a group
-= Einen Chat oder eine Gruppe beginnen
+= Einen Chat oder eine Gruppe starten
 
 Choose <b>Message</b> in someone's profile, or <b>New group</b> under <b>Direct messages</b>. A group can have you and up to nine people you share a community with.
-= Wähle <b>Nachricht</b> im Profil einer Person, oder <b>Neue Gruppe</b> unter <b>Direktnachrichten</b>. In einer Gruppe können neben dir bis zu neun Personen sein, mit denen du eine Community teilst.
+= Wähle im Profil einer Person <b>Nachricht</b> oder unter <b>Direktnachrichten</b> den Punkt <b>Neue Gruppe</b>. Eine Gruppe besteht aus dir und bis zu neun Personen, mit denen du eine Community teilst.
 
 Someone who isn't your friend lands in <b>Message requests</b>. You can <b>Accept</b>, <b>Ignore</b> or <b>Block</b>, and they aren't told whether you have seen it.
-= Wer nicht mit dir befreundet ist, landet in den <b>Nachrichtenanfragen</b>. Du kannst sie <b>Annehmen</b>, <b>Ignorieren</b> oder <b>Blockieren</b>. Ob du sie gesehen hast, erfährt die Person nicht.
+= Nachrichten von Leuten, mit denen du nicht befreundet bist, landen in den <b>Nachrichtenanfragen</b>. Du kannst sie <b>Annehmen</b>, <b>Ignorieren</b> oder die Person <b>Blockieren</b>. Ob du die Anfrage gesehen hast, erfährt sie nicht.
 
 When a server is off
-= Wenn ein Server aus ist
+= Wenn ein Server offline ist
 
 A private chat is carried by a server you both use. If that server is off, messages between two people take another server you share, still encrypted, and appear in the same chat. Without another server, and in groups, they wait up to 7 days. Files, edits, reactions and calls need the chat's own server.
-= Ein privater Chat läuft über einen Server, den ihr beide verwendet. Ist dieser Server aus, nehmen Nachrichten zwischen zwei Personen den Weg über einen anderen gemeinsamen Server, weiterhin verschlüsselt, und erscheinen im selben Chat. Ohne einen anderen Server und in Gruppen warten sie bis zu 7 Tage. Dateien, Bearbeitungen, Reaktionen und Anrufe brauchen den Server des Chats.
+= Ein privater Chat läuft über einen Server, den ihr beide nutzt. Ist dieser Server offline, laufen Nachrichten zwischen zwei Personen über einen anderen gemeinsamen Server, weiterhin verschlüsselt, und erscheinen im selben Chat. Gibt es keinen anderen Server, oder ist es eine Gruppe, warten sie bis zu 7 Tage. Dateien, Bearbeitungen, Reaktionen und Anrufe brauchen den Server des Chats.
 
 Disappearing messages
 = Verschwindende Nachrichten
 
 Set <b>New messages disappear after</b> in the chat's header, from 1 hour to 4 weeks. Either side can change it. Veyra deletes its copies on every device, but not screenshots or copies that people made.
-= Stelle oben im Chat <b>Neue Nachrichten verschwinden nach</b> ein, von 1 Stunde bis 4 Wochen. Beide Seiten können das ändern. Veyra löscht seine Kopien auf jedem Gerät, aber keine Bildschirmfotos und keine Kopien, die jemand selbst gemacht hat.
+= Stelle oben im Chat <b>Neue Nachrichten verschwinden nach</b> ein, von 1 Stunde bis 4 Wochen. Beide Seiten können das ändern. Veyra löscht seine Kopien auf allen Geräten, aber keine Screenshots oder selbst gemachten Kopien.
 
 Check who you are talking to
-= Prüfen, mit wem du sprichst
+= Prüfen, mit wem du schreibst
 
 Open <b>Compare safety number</b> in the chat.
 = Öffne im Chat <b>Sicherheitsnummer vergleichen</b>.
@@ -1271,28 +1271,28 @@ If it matches, press <b>Mark as verified</b>.
 = Stimmt sie überein, drücke <b>Als verifiziert markieren</b>.
 
 If Veyra warns that someone's key changed or a new device appeared, ask them about it before you share anything important.
-= Warnt Veyra, dass sich ein Schlüssel geändert hat oder ein neues Gerät dazugekommen ist, frag die Person danach, bevor du etwas Wichtiges teilst.
+= Warnt Veyra vor einem geänderten Schlüssel oder einem neuen Gerät, frag die Person danach, bevor du etwas Wichtiges teilst.
 
 Leave a group
 = Eine Gruppe verlassen
 
 Use <b>Leave</b>, or <b>Leave quietly</b> if the others shouldn't get a notice.
-= Nimm <b>Verlassen</b>, oder <b>Still verlassen</b>, wenn die anderen keinen Hinweis bekommen sollen.
+= Wähle <b>Verlassen</b>, oder <b>Still verlassen</b>, wenn die anderen keinen Hinweis bekommen sollen.
 
 e2ee security privacy read operator owner mls lock secure
 = e2ee sicherheit privatsphäre lesen betreiber besitzer mls schloss sicher verschlüsselt
 
 End-to-end encrypted means that only the people in a chat or call can read or hear it. This page says exactly where that is true.
-= Ende-zu-Ende-verschlüsselt heißt, dass nur die Personen in einem Chat oder Anruf ihn lesen oder hören können. Diese Seite sagt genau, wo das gilt.
+= Ende-zu-Ende-verschlüsselt bedeutet, dass nur die Personen in einem Chat oder Anruf mitlesen oder mithören können. Hier steht genau, wo das gilt.
 
 Who can read what
 = Wer kann was lesen
 
 People in it
-= Wer dabei ist
+= Teilnehmende
 
 Whoever runs the server
-= Wer den Server betreibt
+= Serverbetreiber
 
 Private messages and groups
 = Private Nachrichten und Gruppen
@@ -1319,34 +1319,34 @@ Community text channels and their files
 = Textkanäle von Communitys und ihre Dateien
 
 There is no master key and no recovery key. The people who make Veyra can't open your messages either.
-= Es gibt keinen Generalschlüssel und keinen Wiederherstellungsschlüssel. Auch die Leute, die Veyra machen, können deine Nachrichten nicht öffnen.
+= Es gibt keinen Generalschlüssel und keinen Wiederherstellungsschlüssel. Auch die Entwickler von Veyra können deine Nachrichten nicht öffnen.
 
 What it doesn't hide
 = Was sie nicht verbirgt
 
 <b>That you talk.</b> The server that carries a chat sees who is in it, when, and how much is sent. For calls it also sees how long they last and the network addresses.
-= <b>Dass ihr miteinander sprecht.</b> Der Server, über den ein Chat läuft, sieht, wer dabei ist, wann geschrieben wird und wie viel. Bei Anrufen sieht er auch die Dauer und die Netzwerkadressen.
+= <b>Dass ihr miteinander schreibt.</b> Der Server, über den ein Chat läuft, sieht, wer dabei ist, wann geschrieben wird und wie viel. Bei Anrufen sieht er auch die Dauer und die Netzwerkadressen.
 
 <b>What is on your own computer.</b> Anyone who can use your unlocked account can read what you can read.
-= <b>Was auf deinem eigenen Computer liegt.</b> Wer dein entsperrtes Konto benutzen kann, kann lesen, was du lesen kannst.
+= <b>Was auf deinem eigenen Computer ist.</b> Wer Zugang zu deinem entsperrten Konto hat, kann alles lesen, was du lesen kannst.
 
 <b>What others do with it.</b> People can copy, save or photograph what you send them.
-= <b>Was andere damit machen.</b> Man kann kopieren, speichern oder abfotografieren, was du schickst.
+= <b>Was andere damit machen.</b> Was du schickst, kann kopiert, gespeichert oder abfotografiert werden.
 
 Pictures and videos
 = Bilder und Videos
 
 Location, camera and date details are removed from pictures and videos before they leave your computer. Other kinds of files are not cleaned.
-= Ort, Kamera und Datum werden aus Bildern und Videos entfernt, bevor sie deinen Computer verlassen. Andere Dateiarten werden nicht bereinigt.
+= Ort, Kamera und Datum werden aus Bildern und Videos entfernt, bevor sie deinen Computer verlassen. Andere Dateitypen werden nicht bereinigt.
 
 Veyra is experimental, and nobody outside the project has audited its security. Please don't rely on it for anything sensitive yet.
-= Veyra ist experimentell, und niemand außerhalb des Projekts hat die Sicherheit geprüft. Bitte verlass dich noch bei nichts Vertraulichem darauf.
+= Veyra ist experimentell, und niemand außerhalb des Projekts hat die Sicherheit geprüft. Bitte nutze es noch nicht für vertrauliche Dinge.
 
 block ignore report harassment spam privacy streamer
 = blockieren ignorieren melden belästigung spam privatsphäre streamer
 
 Decide who can reach you, and what to do when someone crosses a line.
-= Bestimme, wer dich erreicht, und was du tun kannst, wenn jemand zu weit geht.
+= Entscheide, wer dich erreichen kann und was du tust, wenn jemand zu weit geht.
 
 Block or ignore someone
 = Jemanden blockieren oder ignorieren
@@ -1355,34 +1355,34 @@ Right-click the person in a member list, a chat or your friends list.
 = Klicke in einer Mitgliederliste, einem Chat oder deiner Freundesliste mit der rechten Maustaste auf die Person.
 
 <b>Block:</b> they can't write to you privately or send friend requests on servers you share. Their community messages are folded away and you don't hear or see them in calls. A friendship ends.
-= <b>Blockieren:</b> Die Person kann dir auf gemeinsamen Servern weder privat schreiben noch Freundschaftsanfragen schicken. Ihre Nachrichten in Communitys werden eingeklappt, und in Anrufen hörst und siehst du sie nicht. Eine Freundschaft endet.
+= <b>Blockieren:</b> Die Person kann dir auf gemeinsamen Servern weder privat schreiben noch Freundschaftsanfragen schicken. Ihre Nachrichten in Communitys werden eingeklappt, und in Anrufen hörst und siehst du sie nicht. Eine Freundschaft wird beendet.
 
 <b>Ignore:</b> no sounds, notifications or calls from them. They aren't told.
-= <b>Ignorieren:</b> keine Töne, Benachrichtigungen oder Anrufe von der Person. Sie erfährt es nicht.
+= <b>Ignorieren:</b> Du bekommst keine Töne, Benachrichtigungen oder Anrufe mehr von der Person. Sie erfährt nichts davon.
 
 To undo a block, open <b>Privacy &amp; safety</b> in the settings, then <b>Blocked people</b>.
-= Um das Blockieren aufzuheben, öffne in den Einstellungen <b>Privatsphäre und Sicherheit</b>, dann <b>Blockierte Personen</b>.
+= Um eine Blockierung aufzuheben, öffne in den Einstellungen <b>Privatsphäre und Sicherheit</b> und dann <b>Blockierte Personen</b>.
 
 Report a message or a member
 = Eine Nachricht oder ein Mitglied melden
 
 Choose <b>Report message</b> on a message, or <b>Report</b> on a member, and add a note if you like. The moderators of that community see your name, the message and the note.
-= Wähle bei einer Nachricht <b>Nachricht melden</b> oder bei einem Mitglied <b>Melden</b>, und schreib auf Wunsch etwas dazu. Das Moderationsteam dieser Community sieht deinen Namen, die Nachricht und deine Anmerkung.
+= Wähle bei einer Nachricht <b>Nachricht melden</b> oder bei einem Mitglied <b>Melden</b> und füge auf Wunsch eine Notiz hinzu. Die Moderatoren der Community sehen deinen Namen, die Nachricht und deine Notiz.
 
 Private messages are end-to-end encrypted, so no server or moderator can check a report about them. Use <b>Block</b> or <b>Ignore</b> there.
-= Private Nachrichten sind Ende-zu-Ende-verschlüsselt, deshalb kann kein Server und kein Moderationsteam eine Meldung darüber prüfen. Nimm dort <b>Blockieren</b> oder <b>Ignorieren</b>.
+= Private Nachrichten sind Ende-zu-Ende-verschlüsselt, deshalb kann kein Server und kein Moderator eine Meldung darüber prüfen. Nutze dort <b>Blockieren</b> oder <b>Ignorieren</b>.
 
 Choose who can reach you
-= Bestimmen, wer dich erreicht
+= Festlegen, wer dich erreichen kann
 
 Under <b>Privacy &amp; safety</b> you decide who may send friend requests, start a conversation, add you to a group or call you. People who aren't friends still go to <b>Message requests</b> first.
-= Unter <b>Privatsphäre und Sicherheit</b> legst du fest, wer dir Freundschaftsanfragen schicken, ein Gespräch beginnen, dich in eine Gruppe holen oder anrufen darf. Wer nicht mit dir befreundet ist, landet trotzdem zuerst in den <b>Nachrichtenanfragen</b>.
+= Unter <b>Privatsphäre und Sicherheit</b> legst du fest, wer dir Freundschaftsanfragen schicken, dir schreiben, dich in eine Gruppe einladen oder dich anrufen darf. Wer nicht mit dir befreundet ist, landet trotzdem zuerst in den <b>Nachrichtenanfragen</b>.
 
 Links and pictures
 = Links und Bilder
 
 A link that leaves Veyra shows its real address first and warns about look-alike letters. A picture kept on someone's own computer waits for your click, because loading it can show them your network address.
-= Ein Link, der aus Veyra hinausführt, zeigt zuerst seine echte Adresse und warnt vor täuschend ähnlichen Buchstaben. Ein Bild, das auf dem Computer einer Person liegt, wartet auf deinen Klick, weil sie beim Laden deine Netzwerkadresse sehen kann.
+= Bei Links, die aus Veyra hinausführen, siehst du zuerst die echte Adresse und eine Warnung, falls täuschend ähnliche Buchstaben darin vorkommen. Bilder, die auf dem Computer einer anderen Person gespeichert sind, werden erst nach einem Klick geladen, weil sie dabei deine Netzwerkadresse sehen kann.
 
 While you stream
 = Während du streamst
@@ -1406,46 +1406,46 @@ Join a voice channel
 = <em>Stumm</em><em>Ton aus</em><em>Kamera</em><em>Teilen</em><em class="end">Verlassen</em>
 
 Click the channel to join. The panel at the bottom left has <b>Mute</b>, <b>Deafen</b>, camera, screen sharing and <b>Disconnect</b>. Right-click a person to change their volume or to mute them just for you.
-= Klicke auf den Kanal, um beizutreten. In der Leiste unten links findest du <b>Stummschalten</b>, <b>Ton aus</b>, Kamera, Bildschirm teilen und <b>Trennen</b>. Mit einem Rechtsklick auf eine Person änderst du ihre Lautstärke oder schaltest sie nur für dich stumm.
+= Klicke auf den Kanal, um beizutreten. Unten links findest du dann <b>Stummschalten</b>, <b>Ton aus</b>, Kamera, Bildschirmübertragung und <b>Trennen</b>. Per Rechtsklick auf eine Person änderst du ihre Lautstärke oder schaltest sie nur für dich stumm.
 
 <b>Invite to voice</b> sends someone a card with a <b>Join</b> button. Nobody is put into a call without pressing it.
-= <b>In den Sprachkanal einladen</b> schickt eine Karte mit dem Knopf <b>Beitreten</b>. Niemand kommt in einen Anruf, ohne ihn zu drücken.
+= Mit <b>In den Sprachkanal einladen</b> schickst du jemandem eine Karte mit dem Button <b>Beitreten</b>. Niemand landet in einem Anruf, ohne ihn zu drücken.
 
 Check the lock
 = Auf das Schloss achten
 
 A lock shows that the call is end-to-end encrypted. A call marked <b>Not encrypted</b> can be heard by the community's voice server. New communities start with encrypted calls.
-= Ein Schloss zeigt, dass der Anruf Ende-zu-Ende-verschlüsselt ist. Ein Anruf mit dem Hinweis <b>Nicht verschlüsselt</b> kann vom Sprachserver der Community mitgehört werden. Neue Communitys beginnen mit verschlüsselten Anrufen.
+= Ein Schloss zeigt, dass der Anruf Ende-zu-Ende-verschlüsselt ist. Steht dort <b>Nicht verschlüsselt</b>, kann der Sprachserver der Community mithören. In neuen Communitys sind Anrufe von Anfang an verschlüsselt.
 
 Call someone privately
 = Jemanden privat anrufen
 
 Use the call button in a private or group chat. A silent call doesn't ring. Private calls are always end-to-end encrypted. If that isn't possible, the call doesn't start.
-= Nimm den Anrufknopf in einem privaten Chat oder einer Gruppe. Ein stiller Anruf klingelt nicht. Private Anrufe sind immer Ende-zu-Ende-verschlüsselt. Ist das nicht möglich, kommt der Anruf nicht zustande.
+= Drücke in einem privaten Chat oder einer Gruppe auf den Anruf-Button. Ein stiller Anruf klingelt nicht. Private Anrufe sind immer Ende-zu-Ende-verschlüsselt. Ist das nicht möglich, startet der Anruf nicht.
 
 On a stage a few people speak and everyone else listens. Press <b>Raise hand</b> if you want to speak. When you are invited, choose <b>Speak</b> or <b>Stay in the audience</b>.
-= Auf einer Bühne sprechen wenige, und alle anderen hören zu. Drücke <b>Hand heben</b>, wenn du sprechen möchtest. Wirst du eingeladen, wähle <b>Sprechen</b> oder <b>Im Publikum bleiben</b>.
+= Auf einer Bühne sprechen nur wenige, und alle anderen hören zu. Drücke <b>Hand heben</b>, wenn du sprechen möchtest. Wirst du eingeladen, wähle <b>Sprechen</b> oder <b>Im Publikum bleiben</b>.
 
 People who may mute members there can start and end the stage, set the topic, invite speakers and move them back.
-= Wer dort Mitglieder stummschalten darf, kann die Bühne beginnen und beenden, das Thema setzen, Leute zum Sprechen einladen und wieder ins Publikum setzen.
+= Wer dort Mitglieder stummschalten darf, kann die Bühne starten und beenden, das Thema festlegen, Leute zum Sprechen einladen und sie zurück ins Publikum setzen.
 
 Soundboard
 = Soundboard
 
 If the community has added sounds, the <b>Soundboard</b> button plays them for everyone in the channel. Each listener can turn them down or off.
-= Hat die Community Sounds hinzugefügt, spielt der Knopf <b>Soundboard</b> sie für alle im Kanal ab. Wer zuhört, kann sie leiser stellen oder abschalten.
+= Wenn die Community Sounds hinzugefügt hat, spielst du sie über den Button <b>Soundboard</b> für alle im Kanal ab. Alle können sie für sich leiser stellen oder ausschalten.
 
 Calls between different home networks have not been fully tested yet. If a call doesn't connect, please see <a href='#fix-voice'>voice problems</a>.
-= Anrufe zwischen verschiedenen Heimnetzen sind noch nicht vollständig getestet. Kommt ein Anruf nicht zustande, sieh bei den <a href='#fix-voice'>Problemen mit Sprache</a> nach.
+= Anrufe zwischen verschiedenen Heimnetzen sind noch nicht vollständig getestet. Kommt ein Anruf nicht zustande, sieh bei <a href='#fix-voice'>Sprache und Anrufe</a> nach.
 
 stream live window monitor fps blurry lag zoom quality
 = stream live fenster monitor fps unscharf ruckeln verzögerung zoom qualität übertragung
 
 Show a window or a whole screen, and watch what others share.
-= Zeig ein Fenster oder den ganzen Bildschirm, und sieh dir an, was andere teilen.
+= Teile ein Fenster oder den ganzen Bildschirm und sieh dir an, was andere teilen.
 
 Start sharing
-= Mit dem Teilen beginnen
+= Übertragung starten
 
 In a call, press <b>Share your screen</b>.
 = Drücke in einem Anruf <b>Bildschirm teilen</b>.
@@ -1454,58 +1454,58 @@ Pick something from <b>Applications</b> or <b>Screens</b>.
 = Wähle etwas unter <b>Anwendungen</b> oder <b>Bildschirme</b>.
 
 Choose the settings below, then press <b>Go Live</b>.
-= Wähle die Einstellungen unten, dann drücke <b>Live gehen</b>.
+= Lege die folgenden Einstellungen fest und drücke <b>Live gehen</b>.
 
 What to pick
-= Was du wählen solltest
+= Empfehlung
 
 Best for
-= Am besten für
+= Optimieren für
 
 <b>Clear text</b> for documents and code, <b>Smooth motion</b> for games and video
-= <b>Klarer Text</b> für Dokumente und Code, <b>Flüssige Bewegung</b> für Spiele und Videos
+= <b>Scharfer Text</b> für Dokumente und Code, <b>Flüssige Bewegung</b> für Spiele und Videos
 
 Resolution
 = Auflösung
 
 Lower it if the picture stutters. <b>Source</b> sends the full size
-= Stell sie niedriger, wenn das Bild ruckelt. <b>Quelle</b> sendet die volle Größe
+= Stelle sie niedriger, wenn das Bild ruckelt. <b>Original</b> überträgt die volle Größe
 
 Frames per second
 = Bilder pro Sekunde
 
 60 looks smoothest and needs the most from both computers
-= 60 sieht am flüssigsten aus und verlangt beiden Computern am meisten ab
+= 60 sehen am flüssigsten aus, fordern aber beide Computer am meisten
 
 Share sound
 = Ton teilen
 
 Sends the sound of what you share, where your system allows it
-= Sendet den Ton von dem, was du teilst, wenn dein System es zulässt
+= Überträgt den Ton dessen, was du teilst, sofern dein System das unterstützt
 
 While you share you can change the quality, switch to another window or stop.
-= Während du teilst, kannst du die Qualität ändern, zu einem anderen Fenster wechseln oder aufhören.
+= Während der Übertragung kannst du die Qualität ändern, zu einem anderen Fenster wechseln oder sie beenden.
 
 Watch someone's screen
-= Jemandem zuschauen
+= Eine Übertragung ansehen
 
 Press <b>Watch Stream</b> to start and <b>Stop watching</b> to leave.
-= Drücke <b>Stream ansehen</b> zum Einschalten und <b>Nicht mehr ansehen</b> zum Beenden.
+= Mit <b>Stream ansehen</b> schaust du zu, mit <b>Nicht mehr ansehen</b> hörst du wieder auf.
 
 Turn the mouse wheel over the picture to zoom in, and drag to move around.
-= Dreh das Mausrad über dem Bild, um hineinzuzoomen, und zieh es, um dich zu bewegen.
+= Drehe das Mausrad über dem Bild, um hineinzuzoomen. Durch Ziehen verschiebst du den Ausschnitt.
 
 Use <b>Full screen</b> or <b>Open in its own window</b> for more room.
 = Mit <b>Vollbild</b> oder <b>In eigenem Fenster öffnen</b> hast du mehr Platz.
 
 If the picture isn't sharp or smooth
-= Wenn das Bild nicht scharf oder flüssig ist
+= Wenn das Bild unscharf ist oder ruckelt
 
 The numbers beside <b>LIVE</b> show what reaches you, for example 1080p and 58 frames per second. <b>Reduced: your connection</b> means that you get less than is being sent.
-= Die Zahlen neben <b>LIVE</b> zeigen, was bei dir ankommt, zum Beispiel 1080p und 58 Bilder pro Sekunde. <b>Reduziert: deine Verbindung</b> bedeutet, dass bei dir weniger ankommt, als gesendet wird.
+= Die Zahlen neben <b>LIVE</b> zeigen, was bei dir ankommt, zum Beispiel 1080p und 58 Bilder pro Sekunde. <b>Reduziert: deine Verbindung</b> bedeutet, dass du weniger empfängst, als gesendet wird.
 
 Right-click the picture and open <b>Stream quality</b>. <b>Data saver</b> asks for a smaller picture, up to 540p and 30 frames per second.
-= Klicke mit der rechten Maustaste auf das Bild und öffne <b>Stream-Qualität</b>. <b>Datensparen</b> fordert ein kleineres Bild an, bis 540p und 30 Bilder pro Sekunde.
+= Klicke mit der rechten Maustaste auf das Bild und öffne <b>Stream-Qualität</b>. Mit <b>Daten sparen</b> bekommst du ein kleineres Bild, bis 540p und 30 Bilder pro Sekunde.
 
 audio headset mic noise echo push to talk volume speakers
 = audio headset mikrofon mikro lärm rauschen echo push to talk lautstärke lautsprecher kopfhörer
@@ -1517,106 +1517,106 @@ Choose and test your devices
 = Geräte wählen und testen
 
 Open <b>Settings</b>, then <b>Voice &amp; video</b>.
-= Öffne <b>Einstellungen</b>, dann <b>Sprache und Video</b>.
+= Öffne die <b>Einstellungen</b> und dann <b>Sprache und Video</b>.
 
 Choose your <b>Microphone</b> and <b>Speakers</b>. If one is missing, press <b>Refresh devices</b>.
-= Wähle <b>Mikrofon</b> und <b>Lautsprecher</b>. Fehlt etwas, drücke <b>Geräte neu laden</b>.
+= Wähle <b>Mikrofon</b> und <b>Lautsprecher</b> aus. Fehlt ein Gerät, drücke <b>Geräte neu laden</b>.
 
 Press <b>Play test sound</b> for the speakers and <b>Let's check</b> to hear your microphone. Use headphones for that.
-= Drücke <b>Testton abspielen</b> für die Lautsprecher und <b>Mikrofon testen</b>, um dein Mikrofon zu hören. Nimm dafür Kopfhörer.
+= Mit <b>Testton abspielen</b> prüfst du die Lautsprecher, mit <b>Mikrofon testen</b> hörst du dein eigenes Mikrofon. Verwende dafür Kopfhörer.
 
 Remove background noise
 = Hintergrundgeräusche entfernen
 
 <b>Noise suppression</b> can be <b>Off</b>, <b>Standard</b>, <b>Strong</b> or <b>Strongest</b>. The strongest setting takes out typing, fans and street noise. It runs on your computer, and nothing is sent away for it.
-= Die <b>Rauschunterdrückung</b> kann <b>Aus</b>, <b>Standard</b>, <b>Stark</b> oder <b>Am stärksten</b> sein. Die stärkste Stufe entfernt Tippen, Lüfter und Straßenlärm. Sie läuft auf deinem Computer, und nichts wird dafür verschickt.
+= Für die <b>Rauschunterdrückung</b> gibt es <b>Aus</b>, <b>Standard</b>, <b>Stark</b> und <b>Am stärksten</b>. Die stärkste Stufe filtert Tastaturgeklapper, Lüfter und Straßenlärm heraus. Sie läuft auf deinem Computer, und nichts wird dafür verschickt.
 
 If you use a good microphone in a quiet room, try the preset <b>Studio</b>. It leaves your sound unchanged.
-= Mit einem guten Mikrofon in einem ruhigen Raum probiere die Voreinstellung <b>Studio</b>. Sie lässt deinen Klang unverändert.
+= Mit einem guten Mikrofon in einem ruhigen Raum lohnt sich die Voreinstellung <b>Studio</b>. Sie lässt deinen Klang unverändert.
 
 Push to talk
 = Push to talk
 
 Switch on <b>Push to talk</b> and choose a key. Push to mute and priority speaker have their own keys under <b>Shortcuts</b>. On Linux with Wayland these keys work only while Veyra is in front.
-= Schalte <b>Push-to-Talk</b> ein und wähle eine Taste. Stummschalten beim Drücken und bevorzugtes Sprechen haben eigene Tasten unter <b>Tastenkürzel</b>. Auf Linux mit Wayland wirken diese Tasten nur, solange Veyra im Vordergrund ist.
+= Schalte <b>Push-to-Talk</b> ein und wähle eine Taste. Push-to-Mute und „Vorrang beim Sprechen“ haben eigene Tasten unter <b>Tastenkürzel</b>. Unter Linux mit Wayland funktionieren diese Tasten nur, solange Veyra im Vordergrund ist.
 
 If your words are cut off
 = Wenn Wörter abgeschnitten werden
 
 Switch off <b>Automatically determine input sensitivity</b> and lower the level yourself until quiet speech comes through.
-= Schalte <b>Eingangsempfindlichkeit automatisch bestimmen</b> aus und stell den Pegel selbst niedriger, bis auch leises Sprechen durchkommt.
+= Schalte <b>Eingangsempfindlichkeit automatisch bestimmen</b> aus und stelle die Schwelle selbst niedriger, bis auch leises Sprechen durchkommt.
 
 storage nas s3 webdav upload share folder revoke relay ip address
 = speicher nas s3 webdav hochladen teilen ordner widerrufen relay ip adresse
 
 With your own storage, the files you send stay on your computer instead of the community's server.
-= Mit eigenem Speicher bleiben Dateien, die du sendest, auf deinem Computer statt auf dem Server der Community.
+= Mit eigenem Speicher bleiben die Dateien, die du sendest, auf deinem Computer statt auf dem Server der Community.
 
 Switch it on
 = Einschalten
 
 Open <b>Settings</b>, then <b>My storage</b>, and switch on <b>Store my files on this PC</b>.
-= Öffne <b>Einstellungen</b>, dann <b>Mein Speicher</b>, und schalte <b>Meine Dateien auf diesem PC speichern</b> ein.
+= Öffne die <b>Einstellungen</b>, dann <b>Mein Speicher</b>, und schalte <b>Meine Dateien auf diesem PC speichern</b> ein.
 
 Choose a folder and how much space you want to offer. A second disk, a USB drive or a network folder works too.
-= Wähle einen Ordner und wie viel Platz du anbieten möchtest. Eine zweite Festplatte, ein USB-Laufwerk oder ein Netzwerkordner geht auch.
+= Wähle einen Ordner und lege fest, wie viel Platz du bereitstellen möchtest. Eine zweite Festplatte, ein USB-Laufwerk oder ein Netzwerkordner funktionieren auch.
 
 Look at the check <b>Can other people open the files on this PC?</b> It tells you if something is missing.
-= Sieh dir die Prüfung <b>Können andere die Dateien auf diesem PC öffnen?</b> an. Sie sagt dir, ob etwas fehlt.
+= Achte auf die Prüfung <b>Können andere die Dateien auf diesem PC öffnen?</b>. Sie sagt dir, ob etwas fehlt.
 
 Leave <b>Use My storage for new uploads</b> on, and what you send from now on is kept there.
-= Lass <b>Meinen Speicher für neue Uploads verwenden</b> an, dann liegt dort, was du ab jetzt sendest.
+= Lass <b>Meinen Speicher für neue Uploads verwenden</b> eingeschaltet, dann wird alles, was du ab jetzt sendest, dort gespeichert.
 
 Who sees your address
 = Wer deine Adresse sieht
 
 <b>How others reach this PC</b> offers three ways:
-= <b>Wie andere diesen PC erreichen</b> bietet drei Wege:
+= <b>Wie andere diesen PC erreichen</b> bietet drei Möglichkeiten:
 
 <b>Automatic</b> uses a privacy relay when one of your communities offers one. Without one, people connect to your computer directly.
-= <b>Automatisch</b> verwendet ein Privatsphäre-Relay, wenn eine deiner Communitys eines anbietet. Ohne Relay verbinden sich andere direkt mit deinem Computer.
+= <b>Automatisch</b> nutzt ein Privatsphäre-Relay, wenn eine deiner Communitys eines anbietet. Ohne Relay verbinden sich andere direkt mit deinem Computer.
 
 <b>Privacy relay only</b> never shows anyone your computer's address.
-= <b>Nur Privatsphäre-Relay</b> zeigt niemandem die Adresse deines Computers.
+= Mit <b>Nur Privatsphäre-Relay</b> sieht niemand die Adresse deines Computers.
 
 <b>Direct only</b> lets people connect to your computer. They can see its internet address.
-= <b>Nur direkt</b> lässt andere sich mit deinem Computer verbinden. Sie können seine Internetadresse sehen.
+= Mit <b>Nur direkt</b> verbinden sich andere mit deinem Computer und können seine Internetadresse sehen.
 
 When your computer is off
 = Wenn dein Computer aus ist
 
 Others see <b>Storage node offline</b> instead of the file until your computer is back. For new files, <b>If my storage is off, send through the community instead</b> helps out.
-= Andere sehen statt der Datei <b>Speicherknoten offline</b>, bis dein Computer wieder da ist. Für neue Dateien hilft <b>Wenn mein Speicher aus ist, über die Community senden</b>.
+= Andere sehen dann <b>Speicherknoten offline</b> statt der Datei, bis dein Computer wieder an ist. Für neue Dateien hilft die Option <b>Über die Community senden, wenn mein Speicher aus ist</b>.
 
 Stop sharing a file
 = Eine Datei nicht mehr teilen
 
 <b>Revoke</b> ends the access for the places you shared a file with, and <b>Delete everywhere</b> also removes the original. People who already saved a copy keep it.
-= <b>Widerrufen</b> beendet den Zugriff dort, wo du eine Datei geteilt hast, und <b>Überall löschen</b> entfernt auch das Original. Wer schon eine Kopie gespeichert hat, behält sie.
+= Mit <b>Zugriff entziehen</b> beendest du das Teilen überall, wo du die Datei geteilt hast. <b>Überall löschen</b> entfernt auch das Original. Wer schon eine Kopie gespeichert hat, behält sie.
 
 Use a NAS or a server instead
-= Stattdessen ein NAS oder einen Server verwenden
+= Ein NAS oder einen Server verwenden
 
 If you run Veyra Server on another computer, turn on <b>Personal storage node</b> there and copy its pairing link. In <b>My storage</b>, open <b>Advanced</b> and paste it under <b>Use storage on another computer of mine</b>. The server can also keep the files in an S3 bucket or on WebDAV.
-= Betreibst du Veyra Server auf einem anderen Computer, schalte dort <b>Persönlicher Speicherknoten</b> ein und kopiere den Kopplungslink. Öffne in <b>Mein Speicher</b> den Bereich <b>Erweitert</b> und füge ihn unter <b>Speicher auf einem anderen Computer von mir verwenden</b> ein. Der Server kann die Dateien auch in einem S3-Bucket oder über WebDAV aufbewahren.
+= Wenn Veyra Server auf einem anderen Computer läuft, schalte dort <b>Persönlicher Speicherknoten</b> ein und kopiere den Kopplungslink. Öffne dann in <b>Mein Speicher</b> den Bereich <b>Erweitert</b> und füge ihn unter <b>Speicher auf einem anderen Computer verwenden</b> ein. Der Server kann die Dateien auch in einem S3-Bucket oder über WebDAV speichern.
 
 thread forum post tag poll vote topic archive
 = thread forum beitrag tag umfrage abstimmung thema archiv
 
 Give a topic its own place, or let everyone vote.
-= Gib einem Thema seinen eigenen Platz, oder lass alle abstimmen.
+= Gib einem Thema seinen eigenen Platz oder lass alle abstimmen.
 
 Start a thread
-= Einen Thread beginnen
+= Einen Thread starten
 
 Right-click a message and choose <b>Create thread</b>, or press <b>Threads</b> at the top of a channel. A <b>Private thread</b> is only for people you invite and for moderators.
-= Klicke mit der rechten Maustaste auf eine Nachricht und wähle <b>Thread erstellen</b>, oder drücke oben in einem Kanal <b>Threads</b>. Ein <b>Privater Thread</b> ist nur für Leute, die du einlädst, und für das Moderationsteam.
+= Klicke mit der rechten Maustaste auf eine Nachricht und wähle <b>Thread erstellen</b>, oder drücke oben im Kanal auf <b>Threads</b>. Ein <b>Privater Thread</b> ist nur für eingeladene Personen und Moderatoren sichtbar.
 
 <b>Follow thread</b> keeps it under its channel in the list and tells you about new messages. A quiet thread is archived after a while. Writing in it brings it back.
-= <b>Thread folgen</b> behält ihn in der Liste unter seinem Kanal und meldet dir neue Nachrichten. Ein stiller Thread wird nach einer Weile archiviert. Wenn jemand darin schreibt, ist er wieder da.
+= Mit <b>Thread folgen</b> bleibt er in der Liste unter seinem Kanal, und du wirst über neue Nachrichten benachrichtigt. Ein inaktiver Thread wird nach einer Weile archiviert. Sobald jemand darin schreibt, ist er wieder da.
 
 In a forum, every topic is a post of its own. Press <b>New post</b>, give it a title, write the first message and add tags if you like. You can search the posts, filter them by tag and change the order.
-= In einem Forum ist jedes Thema ein eigener Beitrag. Drücke <b>Neuer Beitrag</b>, gib ihm einen Titel, schreib die erste Nachricht und füge auf Wunsch Tags hinzu. Du kannst die Beiträge durchsuchen, nach Tags filtern und anders sortieren.
+= In einem Forum ist jedes Thema ein eigener Beitrag. Drücke <b>Neuer Beitrag</b>, gib einen Titel ein, schreib die erste Nachricht und füge auf Wunsch Tags hinzu. Du kannst die Beiträge durchsuchen, nach Tags filtern und sortieren.
 
 Open the <b>[+]</b> menu beside the message box and choose <b>Create a poll</b>.
 = Öffne das Menü <b>[+]</b> neben dem Nachrichtenfeld und wähle <b>Umfrage erstellen</b>.
@@ -1625,16 +1625,16 @@ Write the question and the answers.
 = Schreib die Frage und die Antworten.
 
 Choose how long it runs and whether people may pick more than one answer.
-= Wähle, wie lange sie läuft und ob mehrere Antworten erlaubt sind.
+= Lege fest, wie lange die Umfrage läuft und ob mehrere Antworten erlaubt sind.
 
 Votes are not anonymous. Anyone in the channel can see who voted for what. Polls work in private chats too.
-= Die Stimmen sind nicht anonym. Alle im Kanal können sehen, wer wofür gestimmt hat. Umfragen gehen auch in privaten Chats.
+= Die Abstimmung ist nicht anonym. Alle im Kanal können sehen, wer wofür gestimmt hat. Umfragen funktionieren auch in privaten Chats.
 
 calendar meeting date time remind schedule game night
 = kalender termin treffen datum uhrzeit erinnern planen spieleabend veranstaltung
 
 Plan a game night, a stream or a meeting, and see who is interested.
-= Plane einen Spieleabend, einen Stream oder ein Treffen, und sieh, wer Interesse hat.
+= Plane einen Spieleabend, einen Stream oder ein Treffen und sieh, wer Interesse hat.
 
 Create an event
 = Ein Event erstellen
@@ -1643,58 +1643,58 @@ Open <b>Events</b> in the community and press <b>Create event</b>. You need the 
 = Öffne in der Community <b>Events</b> und drücke <b>Event erstellen</b>. Du brauchst die Berechtigung <b>Events verwalten</b>.
 
 Give it a name, a start and an end.
-= Gib ihm einen Namen, einen Beginn und ein Ende.
+= Gib einen Namen, einen Beginn und ein Ende an.
 
 Choose a voice channel, or <b>Somewhere else</b> for a place or a link.
-= Wähle einen Sprachkanal, oder <b>Woanders</b> für einen Ort oder einen Link.
+= Wähle einen Sprachkanal oder <b>Woanders</b> für einen Ort oder einen Link.
 
 If you like, add a description, a cover picture and how often it repeats. Then save.
-= Ergänze auf Wunsch eine Beschreibung, ein Titelbild und wie oft es sich wiederholt. Dann speichere.
+= Füge auf Wunsch eine Beschreibung und ein Titelbild hinzu und lege fest, wie oft sich das Event wiederholt. Speichere es dann.
 
 Everyone sees the time in their own time zone. An event in a private channel is shown only to people who can see that channel.
-= Alle sehen die Uhrzeit in ihrer eigenen Zeitzone. Ein Event in einem privaten Kanal sehen nur Leute, die auch den Kanal sehen.
+= Alle sehen die Uhrzeit in ihrer eigenen Zeitzone. Ein Event in einem privaten Kanal ist nur für Leute sichtbar, die auch den Kanal sehen können.
 
 Say that you're interested
 = Interesse zeigen
 
 Press <b>Interested</b> on the event. Under <b>Remind me</b> you choose when your computer reminds you. Veyra has to be running for that.
-= Drücke beim Event <b>Interessiert</b>. Unter <b>Erinnere mich</b> wählst du, wann dein Computer dich erinnert. Veyra muss dafür laufen.
+= Drücke beim Event auf <b>Interessiert</b>. Unter <b>Erinnere mich</b> legst du fest, wann dich dein Computer erinnert. Veyra muss dafür laufen.
 
 Share or cancel it
 = Teilen oder absagen
 
 <b>Share event</b> posts it in a channel as a card. Whoever may manage events can edit it, end it early with <b>End now</b> or cancel it.
-= <b>Event teilen</b> stellt es als Karte in einen Kanal. Wer Events verwalten darf, kann es bearbeiten, mit <b>Jetzt beenden</b> vorzeitig beenden oder absagen.
+= Mit <b>Event teilen</b> erscheint es als Karte in einem Kanal. Wer Events verwalten darf, kann es bearbeiten, mit <b>Jetzt beenden</b> vorzeitig beenden oder absagen.
 
 export save lost recover password restore key
 = exportieren speichern verloren wiederherstellen passwort schlüssel sicherung sichern
 
 If you lose all your devices and have no backup, your account is gone. A backup takes a minute.
-= Verlierst du alle deine Geräte und hast kein Backup, ist dein Konto weg. Ein Backup dauert eine Minute.
+= Wenn du alle deine Geräte verlierst und kein Backup hast, ist dein Konto weg. Ein Backup dauert nur eine Minute.
 
 Save a backup
-= Ein Backup speichern
+= Ein Backup erstellen
 
 Open <b>Settings</b>, then <b>Devices &amp; account</b>.
-= Öffne <b>Einstellungen</b>, dann <b>Geräte und Konto</b>.
+= Öffne die <b>Einstellungen</b> und dann <b>Geräte und Konto</b>.
 
 Under <b>Account backup</b>, enter a password with 8 or more characters and repeat it.
 = Gib unter <b>Konto-Backup</b> ein Passwort mit mindestens 8 Zeichen ein und wiederhole es.
 
 Choose where to save the file and press <b>Export backup</b>.
-= Wähle, wo die Datei gespeichert wird, und drücke <b>Backup exportieren</b>.
+= Wähle einen Speicherort und drücke <b>Backup exportieren</b>.
 
 The file holds your account, friends and settings. It doesn't hold your messages. Keep it on another disk or a USB stick, away from this computer.
-= Die Datei enthält dein Konto, deine Freunde und deine Einstellungen, aber nicht deine Nachrichten. Bewahre sie auf einer anderen Festplatte oder einem USB-Stick auf, getrennt von diesem Computer.
+= Die Datei enthält dein Konto, deine Freunde und deine Einstellungen, aber nicht deine Nachrichten. Bewahre sie getrennt von diesem Computer auf, zum Beispiel auf einer anderen Festplatte oder einem USB-Stick.
 
 The file and its password together are enough to act as you, so keep both safe. A forgotten password can't be recovered.
-= Datei und Passwort zusammen reichen aus, um als du aufzutreten. Bewahre beides sicher auf. Ein vergessenes Passwort lässt sich nicht wiederherstellen.
+= Mit der Datei und dem Passwort kann sich jemand als du ausgeben. Bewahre beides sicher auf. Ein vergessenes Passwort lässt sich nicht wiederherstellen.
 
 Restore it
-= Wiederherstellen
+= Ein Backup wiederherstellen
 
 On the first screen of a new copy of Veyra, choose <b>Restore a backup file</b>.
-= Wähle auf dem ersten Bildschirm einer neuen Veyra-App <b>Backup-Datei wiederherstellen</b>.
+= Wähle auf dem Startbildschirm einer neu installierten App <b>Backup-Datei wiederherstellen</b>.
 
 Pick the file and enter its password.
 = Wähle die Datei aus und gib ihr Passwort ein.
@@ -1703,16 +1703,16 @@ Press <b>Restore</b>.
 = Drücke <b>Wiederherstellen</b>.
 
 What changes after a backup
-= Was sich nach einem Backup ändert
+= Was sich nach dem Backup ändert
 
 Once a backup is saved, Veyra locks your keys and message history on this computer. You can also ask for a passphrase at every start. After a reinstalled system or a reset Windows password the locked files may not open any more. That is when you need the backup.
-= Sobald ein Backup gespeichert ist, sperrt Veyra deine Schlüssel und deinen Nachrichtenverlauf auf diesem Computer. Auf Wunsch fragt es auch bei jedem Start nach einer Passphrase. Nach einer Neuinstallation des Systems oder einem zurückgesetzten Windows-Passwort lassen sich die gesperrten Dateien vielleicht nicht mehr öffnen. Dann brauchst du das Backup.
+= Sobald ein Backup gespeichert ist, sperrt Veyra deine Schlüssel und deinen Nachrichtenverlauf auf diesem Computer. Auf Wunsch fragt Veyra auch bei jedem Start nach einer Passphrase. Nach einer Neuinstallation des Systems oder einem zurückgesetzten Windows-Passwort lassen sich die gesperrten Dateien möglicherweise nicht mehr öffnen. Dann brauchst du das Backup.
 
 second computer move transfer sync history lost stolen link code pc laptop
 = zweiter neuer computer umzug umziehen übertragen synchronisieren verlauf verloren gestohlen verbinden code pc laptop
 
 Use the same account on several computers, and bring your message history along.
-= Verwende dasselbe Konto auf mehreren Computern, und nimm deinen Nachrichtenverlauf mit.
+= Nutze dasselbe Konto auf mehreren Computern und nimm deinen Nachrichtenverlauf mit.
 
 Link a second device
 = Ein zweites Gerät verbinden
@@ -1724,34 +1724,34 @@ Old computer
 = Alter Computer
 
 On the new computer, choose <b>Link to that PC</b> on the first screen. Enter the address of a server your other device uses and press <b>Show code</b>.
-= Wähle auf dem neuen Computer im ersten Bildschirm <b>Mit diesem PC verbinden</b>. Gib die Adresse eines Servers ein, den dein anderes Gerät verwendet, und drücke <b>Code anzeigen</b>.
+= Wähle auf dem neuen Computer im Startbildschirm <b>Mit diesem PC verbinden</b>. Gib die Adresse eines Servers ein, den dein anderes Gerät nutzt, und drücke <b>Code anzeigen</b>.
 
 On the old one, open <b>Settings</b>, <b>Devices &amp; account</b>, <b>Link a new device</b>. Type the code and press <b>Link</b>.
-= Öffne auf dem alten <b>Einstellungen</b>, <b>Geräte und Konto</b>, <b>Neues Gerät verbinden</b>. Tippe den Code ein und drücke <b>Verbinden</b>.
+= Öffne auf dem alten Computer <b>Einstellungen</b>, <b>Geräte und Konto</b>, <b>Neues Gerät verbinden</b>. Gib den Code ein und drücke <b>Verbinden</b>.
 
 Check that both screens show the same <b>Confirmation code</b>, then confirm.
-= Prüfe, ob beide Bildschirme denselben <b>Bestätigungscode</b> zeigen, und bestätige.
+= Prüfe, ob beide Bildschirme denselben <b>Bestätigungscode</b> anzeigen, und bestätige ihn dann.
 
 If the two codes differ, cancel. Someone else may have your code. A code works once and expires after 10 minutes.
-= Sind die Codes verschieden, brich ab. Jemand anderes könnte deinen Code haben. Ein Code gilt einmal und läuft nach 10 Minuten ab.
+= Wenn sich die Codes unterscheiden, brich ab. Jemand anderes könnte deinen Code haben. Ein Code funktioniert nur einmal und läuft nach 10 Minuten ab.
 
 Bring your messages
 = Deine Nachrichten mitnehmen
 
 A new device starts without your older private messages. The old device asks what to send when you link them. You can also do it later under <b>Message history</b>: press <b>Get history</b> on the new device, then type its code under <b>Send history</b> on the old one.
-= Ein neues Gerät beginnt ohne deine älteren privaten Nachrichten. Beim Verbinden fragt das alte Gerät, was es mitschicken soll. Das geht auch später unter <b>Nachrichtenverlauf</b>: Drücke auf dem neuen Gerät <b>Verlauf holen</b> und gib seinen Code auf dem alten unter <b>Verlauf senden</b> ein.
+= Auf einem neuen Gerät fehlen zunächst deine älteren privaten Nachrichten. Beim Verbinden fragt das alte Gerät, was es übertragen soll. Das geht auch später unter <b>Nachrichtenverlauf</b>: Drücke auf dem neuen Gerät <b>Verlauf holen</b> und gib den Code auf dem alten unter <b>Verlauf senden</b> ein.
 
 A device was lost or sold
-= Ein Gerät ist verloren oder verkauft
+= Ein Gerät wurde verloren oder verkauft
 
 Open <b>Your devices</b> and press <b>Remove</b>. The removed device stops syncing and can't read new private messages. It still holds your account key, so if a stranger has it, treat the account as taken and tell your friends.
-= Öffne <b>Deine Geräte</b> und drücke <b>Entfernen</b>. Das entfernte Gerät wird nicht mehr abgeglichen und kann neue private Nachrichten nicht lesen. Es enthält aber noch deinen Kontoschlüssel. Hat es eine fremde Person, betrachte das Konto als übernommen und sag es deinen Freunden.
+= Öffne <b>Deine Geräte</b> und drücke <b>Entfernen</b>. Das entfernte Gerät wird nicht mehr synchronisiert und kann keine neuen privaten Nachrichten lesen. Dein Kontoschlüssel ist aber noch darauf gespeichert. Ist das Gerät in fremden Händen, geh davon aus, dass dein Konto nicht mehr sicher ist, und warne deine Freunde.
 
 gdpr remove account erase export leave
 = dsgvo konto löschen entfernen exportieren verlassen
 
 Take a copy of what Veyra knows about you, or remove it.
-= Nimm dir eine Kopie von dem, was Veyra über dich weiß, oder lösche es.
+= Hol dir eine Kopie von allem, was Veyra über dich weiß, oder lösche es.
 
 Everything on this page is under <b>Settings</b>, <b>Your data</b>.
 = Alles auf dieser Seite findest du unter <b>Einstellungen</b>, <b>Deine Daten</b>.
@@ -1760,7 +1760,7 @@ Export
 = Exportieren
 
 <b>Export my data</b> saves your data as files you can open. The export is not encrypted, so store it somewhere safe.
-= <b>Meine Daten exportieren</b> speichert deine Daten als Dateien, die du öffnen kannst. Der Export ist nicht verschlüsselt, bewahre ihn also sicher auf.
+= Mit <b>Meine Daten exportieren</b> speicherst du deine Daten als Dateien, die du öffnen kannst. Der Export ist nicht verschlüsselt, bewahre ihn also sicher auf.
 
 Leave communities
 = Communitys verlassen
@@ -1772,25 +1772,25 @@ Delete your account
 = Dein Konto löschen
 
 <b>Delete my account</b> removes it from the servers you use. Hand over or delete communities you own first. If a server can't be reached, Veyra tells you and lets you try again.
-= <b>Mein Konto löschen</b> entfernt es von den Servern, die du verwendest. Communitys, die dir gehören, musst du vorher übergeben oder löschen. Ist ein Server nicht erreichbar, sagt Veyra es dir, und du kannst es noch einmal versuchen.
+= Mit <b>Mein Konto löschen</b> wird es von den Servern entfernt, die du nutzt. Communitys, die dir gehören, musst du vorher übergeben oder löschen. Ist ein Server nicht erreichbar, sagt Veyra dir Bescheid, und du kannst es noch einmal versuchen.
 
 Wipe this device
-= Dieses Gerät leeren
+= Dieses Gerät zurücksetzen
 
 <b>Wipe this device</b> removes Veyra's data from this computer. Without a backup or another device you can't get the account back.
-= <b>Dieses Gerät leeren</b> entfernt Veyras Daten von diesem Computer. Ohne Backup oder ein anderes Gerät bekommst du das Konto nicht zurück.
+= Mit <b>Dieses Gerät zurücksetzen</b> löschst du alle Veyra-Daten von diesem Computer. Ohne Backup oder ein anderes Gerät bekommst du dein Konto nicht zurück.
 
 new community make own server ownership transfer
 = neu community gründen eigener server besitz übertragen
 
 A community lives on your own server, and you can create as many as you like there.
-= Eine Community lebt auf deinem eigenen Server, und dort kannst du so viele erstellen, wie du möchtest.
+= Eine Community läuft auf deinem eigenen Server. Dort kannst du beliebig viele erstellen.
 
 Create one on your server
-= Auf deinem Server erstellen
+= Auf dem eigenen Server erstellen
 
 Set up a server first, on <a href="#host-windows">Windows</a> or <a href="#host-linux">Linux</a>. It is one program with a short setup page.
-= Richte zuerst einen Server ein, auf <a href="#host-windows">Windows</a> oder <a href="#host-linux">Linux</a>. Das ist ein einziges Programm mit einer kurzen Einrichtungsseite.
+= Richte zuerst einen Server ein, unter <a href="#host-windows">Windows</a> oder <a href="#host-linux">Linux</a>. Das ist ein einziges Programm mit einer kurzen Einrichtungsseite.
 
 In Veyra, press <b>+</b>, then <b>Create a community</b>.
 = Drücke in Veyra auf <b>+</b>, dann auf <b>Community erstellen</b>.
@@ -1802,19 +1802,19 @@ If you can't run a server
 = Wenn du keinen Server betreiben kannst
 
 Ask a friend who has one. They can create the community and hand it to you with <b>Transfer ownership</b>.
-= Frag Freunde, die einen haben. Sie können die Community erstellen und sie dir mit <b>Besitz übertragen</b> übergeben.
+= Frag jemanden, der einen Server hat. Diese Person kann die Community erstellen und sie dir mit <b>Eigentümerschaft übertragen</b> übergeben.
 
 A community is reachable while its server is running. If you turn that computer off, people can't open the community until it is back. Veyra reconnects by itself then. For a community that should always be there, use a computer that stays on or a small rented server.
-= Eine Community ist erreichbar, solange ihr Server läuft. Schaltest du den Computer aus, kann niemand die Community öffnen, bis er wieder da ist. Danach verbindet sich Veyra von selbst. Für eine Community, die immer da sein soll, nimm einen Computer, der anbleibt, oder einen kleinen gemieteten Server.
+= Eine Community ist erreichbar, solange ihr Server läuft. Schaltest du den Computer aus, kann niemand die Community öffnen, bis er wieder an ist. Dann verbindet sich Veyra automatisch neu. Soll eine Community immer erreichbar sein, nimm einen Computer, der anbleibt, oder einen kleinen Mietserver.
 
 Good first steps
 = Gute erste Schritte
 
 Create a few roles, and use <b>View as role</b> to check what they can see.
-= Erstelle ein paar Rollen, und prüfe mit <b>Als Rolle ansehen</b>, was sie sehen können.
+= Erstelle ein paar Rollen und prüfe mit <b>Als Rolle ansehen</b>, was sie sehen können.
 
 Write rules under <b>Rules screen</b>.
-= Schreib Regeln unter <b>Regelseite</b>.
+= Lege unter <b>Regeln</b> die Regeln fest.
 
 Prepare a welcome guide and questions under <b>Joining</b>.
 = Bereite unter <b>Beitritt</b> eine Begrüßung und Fragen vor.
@@ -1826,25 +1826,25 @@ permission admin rights colour private channel hierarchy
 = berechtigung admin rechte farbe privater kanal rangordnung
 
 Roles decide what people may do. Everyone has the role @everyone, and you can add as many as you need.
-= Rollen bestimmen, was Leute dürfen. Alle haben die Rolle @everyone, und du kannst so viele hinzufügen, wie du brauchst.
+= Rollen bestimmen, was jemand darf. Alle haben die Rolle @everyone, und du kannst beliebig viele weitere hinzufügen.
 
 Create and give a role
 = Eine Rolle erstellen und vergeben
 
 Open <b>Community settings</b>, then <b>Roles</b>, and create a role with a name and a colour.
-= Öffne <b>Community-Einstellungen</b>, dann <b>Rollen</b>, und erstelle eine Rolle mit Name und Farbe.
+= Öffne die <b>Community-Einstellungen</b>, dann <b>Rollen</b>, und erstelle eine Rolle mit Name und Farbe.
 
 Switch on what it may do.
-= Schalte ein, was sie darf.
+= Schalte ein, was die Rolle darf.
 
 Give it to people under <b>Members</b>, or right-click a person.
-= Vergib sie unter <b>Mitglieder</b>, oder mit einem Rechtsklick auf eine Person.
+= Weise sie unter <b>Mitglieder</b> oder per Rechtsklick auf eine Person zu.
 
 The order matters. You can only change roles and people below your own highest role, and you can't give a permission you don't have. Drag roles to reorder them.
-= Die Reihenfolge zählt. Du kannst nur Rollen und Personen ändern, die unter deiner eigenen höchsten Rolle stehen, und keine Berechtigung vergeben, die du nicht hast. Zieh Rollen, um sie umzuordnen.
+= Die Reihenfolge ist wichtig. Du kannst nur Rollen und Personen ändern, die unter deiner eigenen höchsten Rolle stehen, und keine Berechtigungen vergeben, die du selbst nicht hast. Die Reihenfolge der Rollen änderst du durch Ziehen.
 
 Permissions to think about
-= Berechtigungen, die gut überlegt sein wollen
+= Diese Berechtigungen solltest du mit Bedacht vergeben
 
 Permission
 = Berechtigung
@@ -1856,7 +1856,7 @@ Administrator
 = Administrator
 
 Everything, in every channel. Give it only to people you trust completely
-= Alles, in jedem Kanal. Nur für Leute, denen du völlig vertraust
+= Alles, in jedem Kanal. Nur für Leute, denen du voll vertraust
 
 Manage roles
 = Rollen verwalten
@@ -1868,7 +1868,7 @@ Manage messages
 = Nachrichten verwalten
 
 Delete and pin what others wrote
-= Löschen und anpinnen, was andere geschrieben haben
+= Nachrichten anderer löschen und anpinnen
 
 Manage channels
 = Kanäle verwalten
@@ -1877,10 +1877,10 @@ Create, change and delete channels
 = Kanäle erstellen, ändern und löschen
 
 <b>Kick members</b>, <b>Ban members</b>, <b>Timeout members</b>
-= <b>Mitglieder rauswerfen</b>, <b>Mitglieder bannen</b>, <b>Mitgliedern einen Timeout geben</b>
+= <b>Mitglieder kicken</b>, <b>Mitglieder bannen</b>, <b>Timeout für Mitglieder</b>
 
 Act on people below them
-= Gegen Personen unterhalb der eigenen Rolle vorgehen
+= Gegen Personen vorgehen, die unter der eigenen Rolle stehen
 
 Mention @everyone
 = @everyone erwähnen
@@ -1892,37 +1892,37 @@ Different rules for one channel
 = Andere Regeln für einen Kanal
 
 Under <b>Channels</b> you can allow or refuse a permission for a role in one channel. For a channel that only some people see, switch on <b>Private channel</b> when you create it.
-= Unter <b>Kanäle</b> kannst du einer Rolle eine Berechtigung in einem Kanal erlauben oder verweigern. Soll nur ein Teil der Leute einen Kanal sehen, schalte beim Erstellen <b>Privater Kanal</b> ein.
+= Unter <b>Kanäle</b> kannst du einer Rolle eine Berechtigung in einem einzelnen Kanal erlauben oder verweigern. Soll ein Kanal nur für bestimmte Leute sichtbar sein, schalte beim Erstellen <b>Privater Kanal</b> ein.
 
 Check your work
-= Prüfen, ob alles stimmt
+= Berechtigungen überprüfen
 
 <b>View as role</b> shows the community the way someone with that role sees it.
-= <b>Als Rolle ansehen</b> zeigt die Community so, wie jemand mit dieser Rolle sie sieht.
+= Mit <b>Als Rolle ansehen</b> siehst du die Community so, wie jemand mit dieser Rolle sie sieht.
 
 Let people pick their own
-= Rollen zum Selberwählen
+= Rollen zum Selbstauswählen
 
 Under <b>Joining</b> you choose roles that members can take themselves, for example for games or languages. They find them under <b>Channels &amp; roles</b>. A role with moderator powers can't be offered there.
-= Unter <b>Beitritt</b> bestimmst du Rollen, die sich Mitglieder selbst nehmen können, zum Beispiel für Spiele oder Sprachen. Sie finden sie unter <b>Kanäle und Rollen</b>. Rollen mit Moderationsrechten können dort nicht angeboten werden.
+= Unter <b>Beitritt</b> legst du fest, welche Rollen sich Mitglieder selbst geben können, zum Beispiel für Spiele oder Sprachen. Sie finden sie unter <b>Kanäle und Rollen</b>. Rollen mit Moderationsrechten können dort nicht angeboten werden.
 
 emoji sticker sound soundboard webhook github template entrance upload
 = emoji sticker sound soundboard webhook github vorlage auftrittssound hochladen
 
 Add your own emoji and sounds, and let other services post into a channel.
-= Füge eigene Emojis und Sounds hinzu, und lass andere Dienste in einen Kanal schreiben.
+= Füge eigene Emojis und Sounds hinzu und lass andere Dienste in einen Kanal schreiben.
 
 Emoji and stickers
 = Emojis und Sticker
 
 Open <b>Community settings</b>, then <b>Emoji</b>.
-= Öffne <b>Community-Einstellungen</b>, dann <b>Emojis</b>.
+= Öffne die <b>Community-Einstellungen</b> und dann <b>Emojis</b>.
 
 Press <b>Choose image</b> or drop a picture on the window. An emoji can have up to 256 KB and may be animated.
-= Drücke <b>Bild wählen</b>, oder zieh ein Bild auf das Fenster. Ein Emoji darf bis zu 256 KB groß und auch animiert sein.
+= Drücke <b>Bild auswählen</b> oder ziehe ein Bild auf das Fenster. Ein Emoji darf bis zu 256 KB groß und auch animiert sein.
 
 Give it a name and press <b>Upload emoji</b>.
-= Gib ihm einen Namen und drücke <b>Emoji hochladen</b>.
+= Gib einen Namen ein und drücke <b>Emoji hochladen</b>.
 
 Members can use it as <code>:name:</code>, also in other communities that allow it.
 = Mitglieder verwenden es mit <code>:name:</code>, auch in anderen Communitys, die das erlauben.
@@ -1931,13 +1931,13 @@ Sounds
 = Sounds
 
 Under <b>Soundboard</b>, press <b>Add a sound</b> and choose a file of up to 10 MB. Trim it to 5 seconds or less, and give it a name and an emoji. A community holds up to 48 sounds. <b>Add the starter sounds</b> gives you a few to begin with.
-= Drücke unter <b>Soundboard</b> auf <b>Sound hinzufügen</b> und wähle eine Datei bis 10 MB. Kürze sie auf höchstens 5 Sekunden, und gib ihr einen Namen und ein Emoji. Eine Community fasst bis zu 48 Sounds. <b>Startsounds hinzufügen</b> gibt dir ein paar für den Anfang.
+= Drücke unter <b>Soundboard</b> auf <b>Sound hinzufügen</b> und wähle eine Datei bis 10 MB. Kürze sie auf höchstens 5 Sekunden und gib ihr einen Namen und ein Emoji. Pro Community sind bis zu 48 Sounds möglich. Mit <b>Mitgelieferte Sounds hinzufügen</b> hast du gleich ein paar für den Anfang.
 
 <b>Let members have an entrance sound</b> allows people to be announced with a sound when they join a voice channel.
-= <b>Mitgliedern einen Auftrittssound erlauben</b> lässt einen Sound erklingen, wenn jemand einem Sprachkanal beitritt.
+= Mit <b>Auftrittssounds für Mitglieder erlauben</b> ertönt der Sound eines Mitglieds, wenn es einem Sprachkanal beitritt.
 
 A webhook is an address that lets another service, such as GitHub, post into a channel. Create one under <b>Webhooks</b> with <b>New webhook</b> and paste the address into the other service.
-= Ein Webhook ist eine Adresse, über die ein anderer Dienst, etwa GitHub, in einen Kanal schreiben kann. Erstelle ihn unter <b>Webhooks</b> mit <b>Neuer Webhook</b>, und füge die Adresse beim anderen Dienst ein.
+= Ein Webhook ist eine Adresse, über die ein anderer Dienst wie GitHub in einen Kanal schreiben kann. Erstelle ihn unter <b>Webhooks</b> mit <b>Neuer Webhook</b> und füge die Adresse beim anderen Dienst ein.
 
 Whoever knows the address can post in that channel. If it got out, press <b>New address</b>.
 = Wer die Adresse kennt, kann in diesen Kanal schreiben. Ist sie in falsche Hände geraten, drücke <b>Neue Adresse</b>.
@@ -1946,19 +1946,19 @@ Use a community as a template
 = Eine Community als Vorlage verwenden
 
 <b>Save as template</b> on the <b>Overview</b> page writes roles, channels and who may see them into a file. Members and messages are not included. To use it, choose <b>Create from a template</b> when you create a community.
-= <b>Als Vorlage speichern</b> auf der Seite <b>Übersicht</b> schreibt Rollen, Kanäle und wer sie sehen darf in eine Datei. Mitglieder und Nachrichten sind nicht dabei. Um sie zu verwenden, wähle beim Erstellen einer Community <b>Aus einer Vorlage erstellen</b>.
+= Mit <b>Als Vorlage speichern</b> auf der Seite <b>Übersicht</b> sicherst du Rollen, Kanäle und deren Sichtbarkeit in einer Datei. Mitglieder und Nachrichten sind nicht enthalten. Um die Vorlage zu nutzen, wähle beim Erstellen einer Community <b>Aus Vorlage erstellen</b>.
 
 ban kick timeout roles permissions automod raid lockdown admin audit
 = bannen rauswerfen kicken timeout rollen berechtigungen automod raid abriegelung admin audit
 
 Tools for keeping a community friendly. You see only what your roles allow.
-= Werkzeuge, damit es in einer Community freundlich bleibt. Du siehst nur, was deine Rollen erlauben.
+= Damit es in deiner Community freundlich bleibt. Du siehst nur, was deine Rollen erlauben.
 
 Act on a person
-= Gegen eine Person vorgehen
+= Maßnahmen gegen eine Person
 
 Right-click them in the member list. You can only act on people below your own highest role.
-= Klicke in der Mitgliederliste mit der rechten Maustaste auf sie. Das geht nur bei Personen unterhalb deiner eigenen höchsten Rolle.
+= Klicke in der Mitgliederliste mit der rechten Maustaste auf die Person. Das geht nur bei Leuten, die unter deiner eigenen höchsten Rolle stehen.
 
 Action
 = Aktion
@@ -1973,25 +1973,25 @@ They can read, but not write, react, join voice or speak for a while
 = Die Person kann eine Zeit lang lesen, aber nicht schreiben, reagieren, Sprachkanälen beitreten oder sprechen
 
 Kick
-= Rauswerfen
+= Kicken
 
 They leave, and can return with a new invite
-= Die Person ist draußen, kann aber mit einer neuen Einladung zurückkommen
+= Die Person wird entfernt, kann aber mit einer neuen Einladung zurückkommen
 
 Ban
 = Bannen
 
 They can't return until the ban ends. You can remove recent messages and give a reason
-= Die Person kann nicht zurück, bis der Bann endet. Du kannst neuere Nachrichten entfernen und einen Grund angeben
+= Die Person kann nicht zurückkommen, bis der Bann endet. Du kannst ihre letzten Nachrichten löschen und einen Grund angeben
 
 Moderator view
 = Moderationsansicht
 
 Shows what you need to know in one place, with notes your team shares
-= Zeigt an einem Ort, was du wissen musst, mit gemeinsamen Notizen eures Teams
+= Zeigt alles Wichtige an einem Ort, mit gemeinsamen Notizen eures Teams
 
 In a chat, <code>/timeout</code>, <code>/kick</code> and <code>/ban</code> do the same. <b>Select messages</b> deletes several at once.
-= Im Chat machen <code>/timeout</code>, <code>/kick</code> und <code>/ban</code> dasselbe. <b>Nachrichten auswählen</b> löscht mehrere auf einmal.
+= Im Chat geht das auch mit <code>/timeout</code>, <code>/kick</code> und <code>/ban</code>. Mit <b>Nachrichten auswählen</b> löschst du mehrere auf einmal.
 
 Community settings
 = Community-Einstellungen
@@ -2012,7 +2012,7 @@ Members
 = Mitglieder
 
 Search people, and give or take roles for many at once
-= Personen suchen, vielen auf einmal Rollen geben oder nehmen
+= Leute suchen und vielen auf einmal Rollen geben oder entziehen
 
 Channels
 = Kanäle
@@ -2030,25 +2030,25 @@ AutoMod
 = AutoMod
 
 Blocked words, links, mention spam and flooding
-= Gesperrte Wörter, Links, Massenerwähnungen und Nachrichtenfluten
+= Gesperrte Wörter, Links, Massenerwähnungen und Spam
 
 Joining
 = Beitritt
 
 Waiting time, roles people pick themselves, questions and a guide
-= Wartezeit, Rollen zum Selberwählen, Fragen und eine Begrüßung
+= Wartezeit, Rollen zum Selbstauswählen, Fragen und eine Begrüßung
 
 Join requests
 = Beitrittsanfragen
 
 Approve people before they come in
-= Leute freigeben, bevor sie hereinkommen
+= Neue Leute vor dem Beitritt freischalten
 
 Reports
 = Meldungen
 
 What members asked you to look at
-= Was Mitglieder euch zum Ansehen geschickt haben
+= Was Mitglieder gemeldet haben
 
 Audit log
 = Audit-Log
@@ -2060,10 +2060,10 @@ During a raid
 = Bei einem Raid
 
 Open <b>Community settings</b>, then <b>AutoMod</b>.
-= Öffne <b>Community-Einstellungen</b>, dann <b>AutoMod</b>.
+= Öffne die <b>Community-Einstellungen</b> und dann <b>AutoMod</b>.
 
 Start <b>Lockdown</b>. Until it ends, members without a role can read but not write, react or join voice.
-= Starte die <b>Abriegelung</b>. Bis sie endet, können Mitglieder ohne Rolle lesen, aber nicht schreiben, reagieren oder Sprachkanälen beitreten.
+= Starte den <b>Lockdown</b>. Bis er endet, können Mitglieder ohne Rolle lesen, aber nicht schreiben, reagieren oder Sprachkanälen beitreten.
 
 Pause the invites under <b>Invites</b>.
 = Pausiere die Einladungen unter <b>Einladungen</b>.
@@ -2072,7 +2072,7 @@ Announcements
 = Ankündigungen
 
 <b>Publish</b> sends a message from an announcement channel to everyone who follows it. <b>Followed channels</b> in a text channel's menu shows what arrives there and lets you stop it.
-= <b>Veröffentlichen</b> schickt eine Nachricht aus einem Ankündigungskanal an alle, die ihm folgen. <b>Gefolgte Kanäle</b> im Menü eines Textkanals zeigt, was dort ankommt, und lässt dich damit aufhören.
+= Mit <b>Veröffentlichen</b> schickst du eine Nachricht aus einem Ankündigungskanal an alle, die ihm folgen. Unter <b>Gefolgte Kanäle</b> im Menü eines Textkanals siehst du, was dort ankommt, und kannst das Folgen beenden.
 
 bot command slash token developer
 = bot befehl slash token entwickler programmieren
@@ -2084,82 +2084,82 @@ Use a bot
 = Einen Bot verwenden
 
 Type <code>/</code> in a channel, pick a command and fill in what it asks for. Some answers are visible only to you.
-= Tippe in einem Kanal <code>/</code>, wähle einen Befehl und fülle aus, wonach er fragt. Manche Antworten siehst nur du.
+= Tippe in einem Kanal <code>/</code>, wähle einen Befehl und fülle die Felder aus. Manche Antworten siehst nur du.
 
 A bot normally gets only its own commands, buttons and mentions. If it says <b>can read messages here</b>, it sees everything written in that channel. Bots can't read private chats.
-= Ein Bot bekommt normalerweise nur seine eigenen Befehle, Knöpfe und Erwähnungen. Steht bei ihm <b>kann hier Nachrichten lesen</b>, sieht er alles, was in diesem Kanal geschrieben wird. Private Chats können Bots nicht lesen.
+= Ein Bot bekommt normalerweise nur seine eigenen Befehle, Buttons und Erwähnungen. Steht bei ihm <b>kann hier Nachrichten lesen</b>, sieht er alles, was in diesem Kanal geschrieben wird. Private Chats können Bots nicht lesen.
 
 Never type a password into a bot's form.
-= Tippe nie ein Passwort in das Formular eines Bots.
+= Gib nie ein Passwort in das Formular eines Bots ein.
 
 Add a bot
 = Einen Bot hinzufügen
 
 Get the bot's ID from the person who made it. You need the <b>Manage bots</b> permission.
-= Lass dir die ID des Bots von der Person geben, die ihn gemacht hat. Du brauchst die Berechtigung <b>Bots verwalten</b>.
+= Lass dir die ID des Bots von der Person geben, die ihn erstellt hat. Du brauchst die Berechtigung <b>Bots verwalten</b>.
 
 Open <b>Community settings</b>, then <b>Bots</b>, and paste the ID.
-= Öffne <b>Community-Einstellungen</b>, dann <b>Bots</b>, und füge die ID ein.
+= Öffne die <b>Community-Einstellungen</b>, dann <b>Bots</b>, und füge die ID ein.
 
 Choose what it may do and press <b>Add bot</b>. Leave <b>Let it read messages</b> off unless it needs that.
-= Wähle, was er darf, und drücke <b>Bot hinzufügen</b>. Lass <b>Nachrichten lesen lassen</b> aus, außer er braucht es.
+= Lege fest, was er darf, und drücke <b>Bot hinzufügen</b>. Schalte <b>Darf Nachrichten lesen</b> nur ein, wenn er das wirklich braucht.
 
 You can only give a bot permissions you have yourself, and no bot can be an admin.
 = Du kannst einem Bot nur Berechtigungen geben, die du selbst hast, und kein Bot kann Admin sein.
 
 Make your own
-= Einen eigenen machen
+= Einen eigenen Bot erstellen
 
 Open <b>Settings</b>, <b>My bots</b>, <b>Make a bot</b>, then copy the token for your program. Whoever has the token controls the bot. <b>New token</b> replaces one that got out. <b>Anyone may add it</b> lets others add your bot to their communities.
-= Öffne <b>Einstellungen</b>, <b>Meine Bots</b>, <b>Bot erstellen</b>, dann kopiere das Token für dein Programm. Wer das Token hat, steuert den Bot. <b>Neues Token</b> ersetzt eines, das in falsche Hände geraten ist. Mit <b>Alle dürfen ihn hinzufügen</b> können andere deinen Bot in ihre Communitys holen.
+= Öffne <b>Einstellungen</b>, <b>Meine Bots</b>, <b>Bot erstellen</b> und kopiere das Token für dein Programm. Wer das Token hat, kontrolliert den Bot. Ist es in falsche Hände geraten, ersetzt du es mit <b>Neues Token</b>. Mit <b>Alle dürfen ihn hinzufügen</b> können andere deinen Bot in ihre Communitys einladen.
 
 server selfhost self-host install own pc owner link firewall
 = server selbst hosten betreiben installieren eigener pc besitzer link firewall
 
 One program runs your communities, voice and, if you like, your own file storage. No administrator rights are needed.
-= Ein Programm betreibt deine Communitys, Sprache und auf Wunsch deinen eigenen Dateispeicher. Administratorrechte sind nicht nötig.
+= Ein Programm für deine Communitys, Sprachkanäle und auf Wunsch deinen eigenen Dateispeicher. Du brauchst keine Administratorrechte.
 
 The server program has no public download yet. These steps are for people who already have a copy. Please use it for testing and small groups you trust.
-= Das Server-Programm hat noch keinen öffentlichen Download. Diese Schritte sind für alle, die es schon haben. Bitte verwende es zum Testen und für kleine Gruppen, denen du vertraust.
+= Für das Serverprogramm gibt es noch keinen öffentlichen Download. Diese Anleitung ist für alle, die es schon haben. Bitte verwende es nur zum Testen und für kleine Gruppen, denen du vertraust.
 
 Set it up
 = Einrichten
 
 <b>Voice and storage</b><span class="on">Voice channels</span><span>Personal storage node</span><em>Start my server</em>
-= <b>Sprache und Speicher</b><span class="on">Sprachkanäle</span><span>Persönlicher Speicherknoten</span><em>Meinen Server starten</em>
+= <b>Sprache und Speicher</b><span class="on">Sprachkanäle</span><span>Persönlicher Speicherknoten</span><em>Server starten</em>
 
 Put the program in a folder you keep and double-click it. If Windows Firewall asks, allow it.
-= Lege das Programm in einen Ordner, den du behältst, und doppelklicke darauf. Fragt die Windows-Firewall, erlaube es.
+= Speichere das Programm in einem festen Ordner und doppelklicke darauf. Wenn die Windows-Firewall nachfragt, erlaube den Zugriff.
 
 The setup page opens in your browser. If it doesn't, right-click the Veyra Server icon beside the clock and choose <b>Open Veyra Server</b>.
-= Die Einrichtungsseite öffnet sich im Browser. Wenn nicht, klicke mit der rechten Maustaste auf das Symbol von Veyra Server neben der Uhr und wähle <b>Veyra Server öffnen</b>.
+= Die Einrichtungsseite öffnet sich im Browser. Falls nicht, klicke mit der rechten Maustaste auf das Symbol von Veyra Server neben der Uhr und wähle <b>Veyra Server öffnen</b>.
 
 Enter a <b>Community name</b> and leave the network on <b>Automatic</b> unless you know you need something else.
-= Gib einen <b>Namen der Community</b> ein und lass das Netzwerk auf <b>Automatisch</b>, außer du weißt, dass du etwas anderes brauchst.
+= Gib unter <b>Name der Community</b> einen Namen ein und lass das Netzwerk auf <b>Automatisch</b>, es sei denn, du brauchst etwas anderes.
 
 Choose voice and storage, then press <b>Start my server</b>.
-= Wähle Sprache und Speicher, dann drücke <b>Meinen Server starten</b>.
+= Wähle Sprache und Speicher aus und drücke <b>Server starten</b>.
 
 Become the owner
-= Den Besitz übernehmen
+= Eigentümer werden
 
 Use the link under <b>Become the owner</b> in your Veyra app. It works once, and whoever opens it first owns the server, so don't share it.
-= Öffne den Link unter <b>Besitz übernehmen</b> in deiner Veyra-App. Er gilt einmal, und wer ihn zuerst öffnet, dem gehört der Server. Teile ihn also nicht.
+= Öffne den Link unter <b>Eigentümer werden</b> in deiner Veyra-App. Er funktioniert nur einmal, und wer ihn zuerst öffnet, dem gehört der Server. Teile ihn also nicht.
 
 Invite people
 = Leute einladen
 
 Press <b>Copy invite link</b> and send it to your friends. The card <b>Can a friend join?</b> shows what works from outside. If something doesn't, see <a href="#reach">Help friends reach your server</a>.
-= Drücke <b>Einladungslink kopieren</b> und schick ihn deinen Freunden. Die Karte <b>Können Freunde beitreten?</b> zeigt, was von außen funktioniert. Wenn etwas nicht geht, siehe <a href="#reach">Den Server erreichbar machen</a>.
+= Drücke <b>Einladungslink kopieren</b> und schick den Link deinen Freunden. Die Karte <b>Können Freunde beitreten?</b> zeigt, was von außen funktioniert. Wenn etwas nicht klappt, hilft <a href="#reach">Den Server erreichbar machen</a>.
 
 Keep it running
-= Am Laufen halten
+= Dauerhaft laufen lassen
 
 <b>Start with Windows</b> is in the menu of the icon beside the clock.
-= <b>Mit Windows starten</b> steht im Menü des Symbols neben der Uhr.
+= <b>Mit Windows starten</b> findest du im Menü des Symbols neben der Uhr.
 
 Under <b>Advanced</b>, <b>Install Veyra Server for me</b> puts it in your programs folder.
-= Unter <b>Erweitert</b> legt <b>Veyra Server für mich installieren</b> das Programm in deinen Programmordner.
+= Unter <b>Erweitert</b> kannst du das Programm mit <b>Veyra Server für mich installieren</b> fest installieren.
 
 Set up <a href="#server-care">automatic backups</a>.
 = Richte <a href="#server-care">automatische Backups</a> ein.
@@ -2168,22 +2168,22 @@ server selfhost self-host vps systemd ssh domain https raspberry
 = server selbst hosten vps systemd ssh domain https raspberry
 
 The server runs as a background service, on a computer at home or on a rented machine.
-= Der Server läuft als Hintergrunddienst, auf einem Computer zu Hause oder auf einer gemieteten Maschine.
+= Der Server läuft als Hintergrunddienst auf einem Computer zu Hause oder auf einem Mietserver.
 
 The server program has no public download yet. These steps are for people who already have it installed. Please use it for testing and small groups you trust.
-= Das Server-Programm hat noch keinen öffentlichen Download. Diese Schritte sind für alle, die es schon installiert haben. Bitte verwende es zum Testen und für kleine Gruppen, denen du vertraust.
+= Für das Serverprogramm gibt es noch keinen öffentlichen Download. Diese Anleitung ist für alle, die es schon installiert haben. Bitte verwende es nur zum Testen und für kleine Gruppen, denen du vertraust.
 
 Open the setup page
 = Die Einrichtungsseite öffnen
 
 The installer prints a setup link. For safety the page can only be opened on the server itself. If the server is somewhere else, run this on your own computer, then open the link there:
-= Das Installationsprogramm zeigt einen Einrichtungslink. Zur Sicherheit lässt sich die Seite nur auf dem Server selbst öffnen. Steht der Server woanders, führe das auf deinem eigenen Computer aus und öffne den Link dann dort:
+= Das Installationsprogramm zeigt einen Link zur Einrichtung an. Zur Sicherheit lässt sich die Seite nur auf dem Server selbst öffnen. Steht der Server woanders, führe diesen Befehl auf deinem eigenen Computer aus und öffne den Link dann dort:
 
 ssh -L 7100:127.0.0.1:7100 you@your-server
 = ssh -L 7100:127.0.0.1:7100 du@dein-server
 
 Enter the <b>Community name</b>, choose how people reach you and press <b>Start my server</b>. Become the owner with the link under <b>Become the owner</b>, which works once, then copy the invite.
-= Gib den <b>Namen der Community</b> ein, wähle, wie Leute dich erreichen, und drücke <b>Meinen Server starten</b>. Übernimm den Server mit dem Link unter <b>Besitz übernehmen</b>, der einmal gilt, und kopiere dann die Einladung.
+= Gib unter <b>Name der Community</b> einen Namen ein, wähle, wie dich andere erreichen, und drücke <b>Server starten</b>. Öffne den Link unter <b>Eigentümer werden</b>, der nur einmal funktioniert, und kopiere dann die Einladung.
 
 Set it up without a browser
 = Ohne Browser einrichten
@@ -2192,10 +2192,10 @@ sudo -u veyra veyra-server setup --data-dir /var/lib/veyra-server --name "Book C
 = sudo -u veyra veyra-server setup --data-dir /var/lib/veyra-server --name "Buchclub" --domain chat.example.org ⏎ sudo systemctl restart veyra-server ⏎ sudo veyra-server status --data-dir /var/lib/veyra-server
 
 <code>--domain</code> turns on HTTPS with a free certificate. The name has to point at your server, and port 443 has to reach it.
-= <code>--domain</code> schaltet HTTPS mit einem kostenlosen Zertifikat ein. Der Name muss auf deinen Server zeigen, und Port 443 muss ihn erreichen.
+= Mit <code>--domain</code> schaltest du HTTPS mit einem kostenlosen Zertifikat ein. Die Domain muss auf deinen Server zeigen, und er muss über Port 443 erreichbar sein.
 
 See what it is doing
-= Sehen, was er gerade macht
+= Nachsehen, was der Server macht
 
 journalctl -u veyra-server -f
 = journalctl -u veyra-server -f
@@ -2207,43 +2207,43 @@ port forwarding cgnat router upnp nat firewall connect outside network tailscale
 = portweiterleitung portfreigabe cgnat router upnp nat firewall verbinden netzwerk tailscale
 
 Your server is running, but friends can't get in? The Network page tells you why.
-= Dein Server läuft, aber deine Freunde kommen nicht hinein? Die Seite „Netzwerk“ sagt dir, warum.
+= Dein Server läuft, aber deine Freunde können nicht beitreten? Die Seite „Netzwerk“ zeigt dir, woran es liegt.
 
 What "Can people reach you?" means
-= Was „Kann man dich erreichen?“ bedeutet
+= Das bedeutet „Bist du erreichbar?“
 
 The server answers on its public address. Send the invite.
-= Der Server antwortet unter seiner öffentlichen Adresse. Verschicke die Einladung.
+= Der Server antwortet unter seiner öffentlichen Adresse. Du kannst die Einladung verschicken.
 
 Probably
 = Wahrscheinlich
 
 Your router forwards the ports but can't test itself. Ask a friend to try the invite, or press <b>Check from outside</b>. That check uses an outside service, which learns your address.
-= Dein Router leitet die Ports weiter, kann sich aber nicht selbst testen. Lass jemanden die Einladung ausprobieren, oder drücke <b>Von außen prüfen</b>. Diese Prüfung verwendet einen fremden Dienst, der deine Adresse erfährt.
+= Dein Router leitet die Ports weiter, kann das aber nicht selbst testen. Bitte jemanden, die Einladung auszuprobieren, oder drücke <b>Von außen prüfen</b>. Dabei erfährt ein externer Dienst deine Adresse.
 
 Local only
 = Nur lokal
 
 Your router didn't open the way by itself. Switch on UPnP in the router, or forward the ports below by hand. Routers often call this port forwarding or virtual server.
-= Dein Router hat den Weg nicht von selbst geöffnet. Schalte im Router UPnP ein, oder leite die Ports unten von Hand weiter. Router nennen das oft Portweiterleitung, Portfreigabe oder virtueller Server.
+= Dein Router hat die Ports nicht automatisch geöffnet. Schalte UPnP im Router ein oder leite die Ports unten von Hand weiter. Im Router heißt das oft Portweiterleitung, Portfreigabe oder virtueller Server.
 
 No (CGNAT)
 = Nein (CGNAT)
 
 Your internet provider shares one public address between many customers, so port forwarding can't work. You have three options:
-= Dein Internetanbieter teilt eine öffentliche Adresse auf viele Kunden auf, deshalb kann eine Portweiterleitung nicht funktionieren. Du hast drei Möglichkeiten:
+= Dein Internetanbieter teilt eine öffentliche Adresse auf viele Kunden auf, deshalb funktioniert keine Portweiterleitung. Du hast drei Möglichkeiten:
 
 Ask your provider for a public IPv4 address.
 = Bitte deinen Anbieter um eine öffentliche IPv4-Adresse.
 
 Use a VPN such as Tailscale that all of you join.
-= Nehmt alle dasselbe VPN, zum Beispiel Tailscale.
+= Nutzt gemeinsam ein VPN wie Tailscale.
 
 Run the server on a small rented machine.
-= Betreibe den Server auf einer kleinen gemieteten Maschine.
+= Betreibe den Server auf einem kleinen Mietserver.
 
 Ports to open
-= Diese Ports öffnen
+= Diese Ports müssen offen sein
 
 Port
 = Port
@@ -2273,109 +2273,109 @@ Voice
 = 7201 TCP
 
 Your own file storage
-= Deinen eigenen Dateispeicher
+= Dein eigener Dateispeicher
 
 Never open port 7100. It is the page you manage the server with.
-= Öffne nie Port 7100. Dort liegt die Seite, mit der du den Server verwaltest.
+= Öffne niemals Port 7100. Darüber wird der Server verwaltet.
 
 Common causes
 = Häufige Ursachen
 
 It works at home, but not from outside
-= Es geht zu Hause, aber nicht von außen
+= Zu Hause funktioniert es, von außen nicht
 
 Check the firewall. On Windows, allow Veyra Server on public networks if your network is marked as public. On Linux, allow the ports above.
-= Prüfe die Firewall. Erlaube Veyra Server auf Windows auch in öffentlichen Netzwerken, falls dein Netz als öffentlich eingestuft ist. Auf Linux erlaube die Ports oben.
+= Prüfe die Firewall. Erlaube Veyra Server unter Windows auch in öffentlichen Netzwerken, falls dein Netzwerk als öffentlich eingestuft ist. Unter Linux gib die Ports oben frei.
 
 I can't open my own public address from home
-= Ich kann meine eigene öffentliche Adresse zu Hause nicht öffnen
+= Ich kann meine eigene öffentliche Adresse von zu Hause aus nicht öffnen
 
 Many routers don't allow that. Use the local address yourself. Your friends outside aren't affected.
-= Viele Router lassen das nicht zu. Verwende selbst die lokale Adresse. Für deine Freunde draußen ändert das nichts.
+= Viele Router lassen das nicht zu. Verwende zu Hause die lokale Adresse. Deine Freunde sind davon nicht betroffen.
 
 Invites stopped working after a while
-= Einladungen funktionieren nach einer Weile nicht mehr
+= Einladungen funktionieren nach einiger Zeit nicht mehr
 
 Your public address probably changed. A free dynamic DNS name keeps working when it does. Enter it as the public address.
-= Wahrscheinlich hat sich deine öffentliche Adresse geändert. Ein kostenloser DynDNS-Name funktioniert auch dann weiter. Trag ihn als öffentliche Adresse ein.
+= Wahrscheinlich hat sich deine öffentliche Adresse geändert. Ein kostenloser DynDNS-Name funktioniert auch dann weiter. Trage ihn als öffentliche Adresse ein.
 
 HTTPS keeps "getting a certificate"
-= Bei HTTPS steht dauerhaft „Zertifikat wird geholt“
+= Bei HTTPS steht ständig „Zertifikat wird geholt“
 
 The domain has to point at your public address, and port 443 has to reach this computer.
-= Die Domain muss auf deine öffentliche Adresse zeigen, und Port 443 muss diesen Computer erreichen.
+= Die Domain muss auf deine öffentliche Adresse zeigen, und dieser Computer muss über Port 443 erreichbar sein.
 
 backup restore move migrate postgres health logs update
 = backup sicherung wiederherstellen umziehen umzug postgres zustand protokoll logs update
 
 A few minutes of setup protect your community from a broken disk.
-= Ein paar Minuten Einrichtung schützen deine Community vor einer kaputten Festplatte.
+= Mit ein paar Minuten Einrichtung ist deine Community vor einer defekten Festplatte geschützt.
 
 Automatic backups
 = Automatische Backups
 
 Open the server's <b>Backup</b> page and set a passphrase.
-= Öffne beim Server die Seite <b>Backup</b> und lege eine Passphrase fest.
+= Öffne im Server die Seite <b>Backup</b> und lege eine Passphrase fest.
 
 Under <b>Automatic backups</b>, choose every night or once a week, and how many to keep.
-= Wähle unter <b>Automatische Backups</b> jede Nacht oder einmal pro Woche, und wie viele behalten werden.
+= Wähle unter <b>Automatische Backups</b>, ob jede Nacht oder einmal pro Woche gesichert wird und wie viele Backups behalten werden.
 
 Choose a folder on another disk, a USB drive or a network share.
 = Wähle einen Ordner auf einer anderen Festplatte, einem USB-Laufwerk oder einer Netzwerkfreigabe.
 
 A backup is one encrypted file with everything: messages, files, members, settings and keys. It is made while the server runs, and checked afterwards.
-= Ein Backup ist eine verschlüsselte Datei mit allem: Nachrichten, Dateien, Mitglieder, Einstellungen und Schlüssel. Es entsteht im laufenden Betrieb und wird danach geprüft.
+= Ein Backup ist eine verschlüsselte Datei, die alles enthält: Nachrichten, Dateien, Mitglieder, Einstellungen und Schlüssel. Es wird im laufenden Betrieb erstellt und danach geprüft.
 
 Without the passphrase a backup can't be opened, and there is no way to reset it.
-= Ohne die Passphrase lässt sich ein Backup nicht öffnen, und sie kann nicht zurückgesetzt werden.
+= Ohne die Passphrase lässt sich ein Backup nicht öffnen, und sie lässt sich nicht zurücksetzen.
 
 Move to another computer
 = Auf einen anderen Computer umziehen
 
 Copy the newest backup to the new computer and start Veyra Server there.
-= Kopiere das neueste Backup auf den neuen Computer und starte Veyra Server dort.
+= Kopiere das neueste Backup auf den neuen Computer und starte dort Veyra Server.
 
 On the first page, choose <b>I have a backup from another computer</b>.
 = Wähle auf der ersten Seite <b>Ich habe ein Backup von einem anderen Computer</b>.
 
 Turn the old server off. Only one of the two may run.
-= Schalte den alten Server ab. Es darf nur einer von beiden laufen.
+= Schalte den alten Server aus. Es darf immer nur einer von beiden laufen.
 
 Members reconnect by themselves if the address they use now leads to the new computer.
-= Mitglieder verbinden sich von selbst wieder, wenn die bisherige Adresse zum neuen Computer führt.
+= Mitglieder verbinden sich automatisch wieder, wenn die bisherige Adresse zum neuen Computer führt.
 
 Health page
 = Die Seite „Zustand“
 
 <b>Health</b> warns you early about a filling disk, a backup that failed or is too old, and a newer version.
-= <b>Zustand</b> warnt dich früh, wenn die Festplatte voll wird, ein Backup fehlgeschlagen oder zu alt ist und wenn es eine neuere Version gibt.
+= <b>Zustand</b> warnt dich frühzeitig, wenn die Festplatte voll wird oder ein Backup fehlgeschlagen oder zu alt ist. Auch neue Versionen werden dort angezeigt.
 
 Large communities
 = Große Communitys
 
 A new server keeps everything in one local database. Under <b>Advanced</b>, <b>Database</b> you can move it to PostgreSQL. The server compares every row before it switches over.
-= Ein neuer Server bewahrt alles in einer lokalen Datenbank auf. Unter <b>Erweitert</b>, <b>Datenbank</b> kannst du sie nach PostgreSQL umziehen. Der Server vergleicht jede Zeile, bevor er umschaltet.
+= Ein neuer Server speichert alles in einer lokalen Datenbank. Unter <b>Erweitert</b>, <b>Datenbank</b> kannst du zu PostgreSQL wechseln. Der Server vergleicht jede Zeile, bevor er umschaltet.
 
 When something is wrong
 = Wenn etwas nicht stimmt
 
 The <b>Logs</b> page has <b>Download for support</b>. Read through the file before you give it to someone.
-= Die Seite <b>Protokolle</b> bietet <b>Für den Support herunterladen</b>. Lies die Datei durch, bevor du sie jemandem gibst.
+= Auf der Seite <b>Protokolle</b> findest du <b>Für den Support herunterladen</b>. Lies die Datei durch, bevor du sie jemandem gibst.
 
 keys hotkey keybind keyboard accessibility
 = tasten tastenkombination hotkey tastatur shortcut barrierefreiheit
 
 Most of Veyra can be used with the keyboard. You can change the keys under Settings, Shortcuts.
-= Das meiste in Veyra geht auch mit der Tastatur. Die Tasten änderst du in den Einstellungen unter „Tastenkürzel“.
+= Fast alles in Veyra lässt sich mit der Tastatur bedienen. Die Tasten änderst du in den Einstellungen unter „Tastenkürzel“.
 
 Get around
-= Zurechtfinden
+= Navigation
 
 Quick switcher. # finds channels, ! voice, * communities, @ people
 = Schnellwechsler. # findet Kanäle, ! Sprachkanäle, * Communitys, @ Personen
 
 Previous channel
-= Voriger Kanal
+= Vorheriger Kanal
 
 Next channel
 = Nächster Kanal
@@ -2390,7 +2390,7 @@ Back
 = Zurück
 
 Show or hide the member list
-= Mitgliederliste zeigen oder ausblenden
+= Mitgliederliste ein- oder ausblenden
 
 Settings
 = Einstellungen
@@ -2402,7 +2402,7 @@ Messages
 = Nachrichten
 
 Edit your last message, from an empty box
-= Letzte Nachricht bearbeiten, aus einem leeren Feld
+= Letzte Nachricht bearbeiten (bei leerem Feld)
 
 Search messages
 = Nachrichten durchsuchen
@@ -2414,10 +2414,10 @@ Jump to the first unread message
 = Zur ersten ungelesenen Nachricht springen
 
 Walk through the messages, from an empty box
-= Durch die Nachrichten gehen, aus einem leeren Feld
+= Nachrichten einzeln durchgehen (bei leerem Feld)
 
 Close, or cancel a reply or edit
-= Schließen, oder eine Antwort oder Bearbeitung abbrechen
+= Schließen oder Antwort oder Bearbeitung abbrechen
 
 Calls
 = Anrufe
@@ -2432,7 +2432,7 @@ Answer
 = Annehmen
 
 Decline, when the message box is empty
-= Ablehnen, wenn das Nachrichtenfeld leer ist
+= Ablehnen (bei leerem Nachrichtenfeld)
 
 Go to the current call
 = Zum laufenden Anruf
@@ -2453,46 +2453,46 @@ Screen readers
 = Screenreader
 
 On Windows and Linux, Veyra offers its lists, buttons and the newest messages of the open chat to screen readers. This is new, and it hasn't been confirmed with Narrator, NVDA or Orca yet.
-= Auf Windows und Linux stellt Veyra seine Listen, Knöpfe und die neuesten Nachrichten des offenen Chats für Screenreader bereit. Das ist neu und noch nicht mit der Sprachausgabe von Windows, NVDA oder Orca bestätigt.
+= Unter Windows und Linux stellt Veyra seine Listen, Buttons und die neuesten Nachrichten des offenen Chats für Screenreader bereit. Das ist neu und wurde noch nicht mit Narrator, NVDA oder Orca bestätigt.
 
 error problem broken not working help support crash log bug
 = fehler problem kaputt geht nicht funktioniert hilfe support absturz protokoll bug
 
 Pick what you see. If your problem isn't here, the last section says where to go next.
-= Wähle, was du siehst. Ist dein Problem nicht dabei, sagt der letzte Abschnitt, wie es weitergeht.
+= Wähle aus, was auf dich zutrifft. Wenn dein Problem nicht dabei ist, steht im letzten Abschnitt, wie es weitergeht.
 
 Connecting
 = Verbindung
 
 I can't connect to a server
-= Ich komme nicht auf einen Server
+= Ich kann mich nicht mit einem Server verbinden
 
 Veyra keeps trying by itself, and <b>Retry now</b> tries at once. What you write waits and is sent later. If nobody can connect, the server is probably off, or its owner should look at <a href="#reach">Help friends reach your server</a>.
-= Veyra versucht es von selbst weiter, und <b>Jetzt erneut versuchen</b> probiert es sofort. Was du schreibst, wartet und wird später gesendet. Wenn sich niemand verbinden kann, ist der Server wahrscheinlich aus, oder wer ihn betreibt, sollte <a href="#reach">Den Server erreichbar machen</a> lesen.
+= Veyra versucht es automatisch weiter, mit <b>Jetzt erneut versuchen</b> auch sofort. Was du schreibst, wartet und wird später gesendet. Wenn sich niemand verbinden kann, ist der Server wahrscheinlich aus. Wer ihn betreibt, findet Hilfe unter <a href="#reach">Den Server erreichbar machen</a>.
 
 An invite doesn't work
 = Eine Einladung funktioniert nicht
 
 It may have expired, been used up or been paused. Ask for a new one.
-= Sie ist vielleicht abgelaufen, aufgebraucht oder pausiert. Bitte um eine neue.
+= Vielleicht ist sie abgelaufen, schon zu oft benutzt oder pausiert. Bitte um eine neue.
 
 It says the server list was damaged
-= Es heißt, die Serverliste sei beschädigt gewesen
+= Veyra meldet, dass die Serverliste beschädigt war
 
 Veyra keeps the damaged file, brings back the last good list and tells you. Check that your communities are all there.
-= Veyra behält die beschädigte Datei, holt die letzte gute Liste zurück und sagt es dir. Prüfe, ob alle deine Communitys da sind.
+= Veyra behält die beschädigte Datei, stellt die letzte intakte Liste wieder her und sagt dir Bescheid. Prüfe, ob alle deine Communitys da sind.
 
 Writing
 = Schreiben
 
 I can't write or see something
-= Ich kann etwas nicht schreiben oder sehen
+= Ich kann nicht schreiben oder sehe etwas nicht
 
 You may still have to accept the rules, be in a waiting time, be timed out, or lack the permission. A moderator of the community can tell you.
-= Vielleicht musst du noch die Regeln akzeptieren, bist in der Wartezeit, hast einen Timeout oder dir fehlt die Berechtigung. Das Moderationsteam der Community kann es dir sagen.
+= Vielleicht musst du noch die Regeln akzeptieren, bist noch in der Wartezeit oder im Timeout, oder dir fehlt die Berechtigung. Die Moderatoren der Community können dir das sagen.
 
 Spell check does nothing on Linux
-= Die Rechtschreibprüfung tut auf Linux nichts
+= Die Rechtschreibprüfung funktioniert unter Linux nicht
 
 Install a Hunspell dictionary for your language, then restart Veyra.
 = Installiere ein Hunspell-Wörterbuch für deine Sprache und starte Veyra neu.
@@ -2501,28 +2501,28 @@ Voice and calls
 = Sprache und Anrufe
 
 People can't hear me, or I can't hear them
-= Man hört mich nicht, oder ich höre die anderen nicht
+= Andere hören mich nicht oder ich höre sie nicht
 
 Open <b>Settings</b>, <b>Voice &amp; video</b>. Check the chosen devices, press <b>Refresh devices</b>, then use <b>Let's check</b> and <b>Play test sound</b>. See <a href="#microphone">Microphone and sound</a>.
-= Öffne <b>Einstellungen</b>, <b>Sprache und Video</b>. Prüfe die gewählten Geräte, drücke <b>Geräte neu laden</b>, dann <b>Mikrofon testen</b> und <b>Testton abspielen</b>. Siehe <a href="#microphone">Mikrofon und Ton</a>.
+= Öffne <b>Einstellungen</b>, <b>Sprache und Video</b>. Prüfe die ausgewählten Geräte, drücke <b>Geräte neu laden</b> und dann <b>Mikrofon testen</b> und <b>Testton abspielen</b>. Mehr dazu unter <a href="#microphone">Mikrofon und Ton</a>.
 
 "Voice not set up here"
 = „Sprache ist hier nicht eingerichtet“
 
 This server runs without voice. Its owner can switch voice on.
-= Dieser Server läuft ohne Sprache. Wer ihn betreibt, kann sie einschalten.
+= Auf diesem Server ist die Sprachfunktion aus. Wer ihn betreibt, kann sie einschalten.
 
 "Voice is getting ready"
 = „Sprache wird vorbereitet“
 
 The server has just started. Wait a minute and try again.
-= Der Server ist gerade erst gestartet. Warte eine Minute und versuch es noch einmal.
+= Der Server wurde gerade erst gestartet. Warte eine Minute und versuche es noch einmal.
 
 "Calls aren't included"
 = „Anrufe sind nicht enthalten“
 
 Your copy of Veyra was made without calls. Ask for one that includes them.
-= Deine Veyra-App wurde ohne Anrufe gebaut. Bitte um eine, die sie enthält.
+= Deine Version von Veyra enthält keine Anrufe. Frag nach einer Version mit Anruffunktion.
 
 The app itself
 = Die App selbst
@@ -2531,10 +2531,10 @@ I get no notifications
 = Ich bekomme keine Benachrichtigungen
 
 Check that <b>Desktop notifications</b> is on, that you are not in <b>Do not disturb</b>, that the chat isn't muted, and that your system allows notifications from Veyra.
-= Prüfe, ob <b>Desktop-Benachrichtigungen</b> an ist, ob du nicht auf <b>Nicht stören</b> stehst, ob der Chat nicht stummgeschaltet ist und ob dein System Benachrichtigungen von Veyra erlaubt.
+= Prüfe, ob <b>Desktop-Benachrichtigungen</b> eingeschaltet sind und dein System Benachrichtigungen von Veyra erlaubt. Dein Status darf nicht <b>Nicht stören</b> sein, und der Chat darf nicht stummgeschaltet sein.
 
 The window is blank or looks wrong
-= Das Fenster ist leer oder sieht falsch aus
+= Das Fenster ist leer oder wird falsch dargestellt
 
 Open <b>Settings</b>, <b>App behaviour</b>, <b>Graphics</b>, choose <b>Software</b> and restart Veyra.
 = Öffne <b>Einstellungen</b>, <b>App-Verhalten</b>, <b>Grafik</b>, wähle <b>Software</b> und starte Veyra neu.
@@ -2543,22 +2543,22 @@ Open <b>Settings</b>, <b>App behaviour</b>, <b>Graphics</b>, choose <b>Software<
 = „Veyra ist gesperrt“
 
 Enter your passphrase. If Veyra says the files were locked on another computer or account, use <b>Restore from a backup file</b>. See <a href="#backup-restore">Restore a backup</a>.
-= Gib deine Passphrase ein. Sagt Veyra, die Dateien seien auf einem anderen Computer oder Konto gesperrt worden, nimm <b>Aus einer Backup-Datei wiederherstellen</b>. Siehe <a href="#backup-restore">Wiederherstellen</a>.
+= Gib deine Passphrase ein. Wenn Veyra meldet, dass die Dateien auf einem anderen Computer oder Konto gesperrt wurden, wähle <b>Aus Backup-Datei wiederherstellen</b>. Mehr dazu unter <a href="#backup-restore">Ein Backup wiederherstellen</a>.
 
 There is no tray icon on Linux
-= Auf Linux fehlt das Symbol in der Leiste
+= Unter Linux fehlt das Symbol im Infobereich
 
 GNOME needs the AppIndicator extension for it. Without a tray icon, the close button quits Veyra.
-= GNOME braucht dafür die Erweiterung AppIndicator. Ohne das Symbol beendet der Schließen-Knopf Veyra.
+= GNOME braucht dafür die Erweiterung AppIndicator. Ohne dieses Symbol wird Veyra beim Schließen des Fensters beendet.
 
 Still stuck?
-= Immer noch nicht gelöst?
+= Problem noch nicht gelöst?
 
 Ask the people who run your community. They can see the server's side of the problem.
-= Frag die Leute, die deine Community betreiben. Sie sehen das Problem von der Seite des Servers.
+= Frag die Leute, die deine Community betreiben. Sie können auf dem Server nachsehen.
 
 <b>Settings</b>, <b>About</b>, <b>Open log folder</b> shows what Veyra wrote down on your computer. Nothing there is sent anywhere by itself. Read through a log or crash report before you share it.
-= <b>Einstellungen</b>, <b>Über Veyra</b>, <b>Protokollordner öffnen</b> zeigt, was Veyra auf deinem Computer notiert hat. Von selbst wird davon nichts verschickt. Lies ein Protokoll oder einen Absturzbericht durch, bevor du ihn weitergibst.
+= Unter <b>Einstellungen</b>, <b>Über</b>, <b>Protokollordner öffnen</b> siehst du, was Veyra auf deinem Computer protokolliert hat. Davon wird nichts automatisch verschickt. Lies ein Protokoll oder einen Absturzbericht durch, bevor du ihn weitergibst.
 
 glossary meaning definition
 = glossar bedeutung definition begriff wort
@@ -2582,7 +2582,7 @@ Community
 = Community
 
 A group with its own channels, roles and members. It lives on someone's server.
-= Eine Gruppe mit eigenen Kanälen, Rollen und Mitgliedern. Sie lebt auf einem Server, den jemand betreibt.
+= Eine Gruppe mit eigenen Kanälen, Rollen und Mitgliedern. Sie läuft auf einem Server, den jemand betreibt.
 
 Direct message
 = Direktnachricht
@@ -2594,7 +2594,7 @@ End-to-end encrypted
 = Ende-zu-Ende-verschlüsselt
 
 Only the people in the chat or call can read or hear it. The server passes it on without being able to open it.
-= Nur die Personen im Chat oder Anruf können ihn lesen oder hören. Der Server reicht alles weiter, ohne es öffnen zu können.
+= Nur die Personen im Chat oder Anruf können mitlesen oder mithören. Der Server leitet alles weiter, ohne es öffnen zu können.
 
 Invite
 = Einladung
@@ -2612,25 +2612,25 @@ Port forwarding
 = Portweiterleitung
 
 A router setting that lets people outside your home reach a program on your computer.
-= Eine Einstellung im Router, mit der Leute von außerhalb ein Programm auf deinem Computer erreichen.
+= Eine Einstellung im Router, über die ein Programm auf deinem Computer von außerhalb erreichbar wird.
 
 Role
 = Rolle
 
 A label with permissions, given to members of a community.
-= Eine Bezeichnung mit Berechtigungen, die Mitglieder einer Community bekommen.
+= Ein Paket von Berechtigungen, das Mitglieder einer Community bekommen.
 
 Safety number
 = Sicherheitsnummer
 
 A number that two people compare to be sure nobody sits between them.
-= Eine Nummer, die zwei Personen vergleichen, um sicher zu sein, dass niemand dazwischensitzt.
+= Eine Nummer, die zwei Personen vergleichen, um sicherzugehen, dass sich niemand dazwischengeschaltet hat.
 
 Server
 = Server
 
 The program that runs one or more communities. Anyone can run one.
-= Das Programm, das eine oder mehrere Communitys betreibt. Jeder kann einen betreiben.
+= Das Programm, auf dem eine oder mehrere Communitys laufen. Jeder kann einen Server betreiben.
 
 Stage
 = Bühne
@@ -2657,7 +2657,7 @@ On this page
 = Auf dieser Seite
 
 Written for the development version of 23 December 2026. Veyra is experimental, and its security has not been audited.
-= Geschrieben für die Entwicklungsversion vom 23. Dezember 2026. Veyra ist experimentell, und die Sicherheit wurde nicht unabhängig geprüft.
+= Stand: Entwicklungsversion vom 23. Dezember 2026. Veyra ist experimentell, und die Sicherheit wurde nicht unabhängig geprüft.
 
 general
 = allgemein
@@ -2669,31 +2669,31 @@ patch-notes
 = patchnotes
 
 who had the clip of the bridge falling down
-= wer hatte den clip von der einstürzenden brücke
+= wer hat noch den clip mit der einstürzenden brücke
 
 which time
-= von welchem mal
+= welchen davon
 
 all of them, please
-= alle, bitte
+= alle bitte
 
 server is back up, I moved it to the PC in the hallway
-= server läuft wieder, er steht jetzt auf dem PC im flur
+= server läuft wieder, der steht jetzt auf dem PC im flur
 
 so if your mum vacuums we all lose
-= also wenn deine mutter staubsaugt, verlieren wir alle
+= heißt, wenn deine mutter staubsaugt, verlieren wir alle
 
 raid at nine?
 = raid um neun?
 
 I'm in, hop into voice
-= bin dabei, komm in den sprachkanal
+= bin dabei, kommt in den sprachkanal
 
 let me find my headset first
-= ich such erst mal mein headset
+= muss erst mein headset finden
 
 found it on your head again?
-= wieder auf deinem kopf gefunden?
+= hattest es wieder auf dem kopf?
 
 trip-reports
 = tourberichte
@@ -2705,25 +2705,25 @@ Boat two is back in the water
 = Boot zwei ist wieder im Wasser
 
 And it floats?
-= Und es schwimmt?
+= Und, schwimmt es?
 
 Mostly
-= Meistens
+= Größtenteils
 
 Low tide is at 06:40 on Saturday
-= Niedrigwasser ist am Samstag um 06:40
+= Am Samstag ist um 06:40 Niedrigwasser
 
 Who has the key for the small shed?
 = Wer hat den Schlüssel für den kleinen Schuppen?
 
 It's on the hook. The new hook.
-= Hängt am Haken. Am neuen Haken.
+= Der hängt am Haken. Am neuen Haken.
 
 We have a new hook?
 = Wir haben einen neuen Haken?
 
 Bringing biscuits to see the hook
-= Ich bringe Kekse mit und schau mir den Haken an
+= Ich bring Kekse mit und schau mir den Haken an
 
 photos
 = fotos
@@ -2738,13 +2738,13 @@ please not the one with the duck
 = bitte nicht das mit der ente
 
 especially the one with the duck
-= gerade das mit der ente
+= doch, genau das mit der ente
 
 Dinner on Thursday, everyone?
-= Am Donnerstag Abendessen, alle dabei?
+= Donnerstag Abendessen, seid ihr alle dabei?
 
 yes!! can Nina bring the cake
-= ja!! kann Nina den kuchen mitbringen
+= ja!! kann Nina den kuchen mitbringen?
 
 Nina can bring the cake
 = Nina kann den kuchen mitbringen
@@ -2773,8 +2773,8 @@ Online
 Leave voice
 = Verlassen
 
-Unmute
-= Stummschaltung aufheben
+Unmute|button
+= Mikro an
 
 Wave 👋
 = Winken 👋
@@ -2795,16 +2795,16 @@ ha, welcome aboard
 = ha, willkommen an Bord
 
 good point
-= guter Punkt
+= stimmt auch wieder
 
 writing that on the wall
-= das kommt an die Wand
+= das häng ich mir an die wand
 
 someone pin this
-= kann das jemand anpinnen
+= bitte anpinnen
 
 agreed!
-= stimmt!
+= seh ich auch so!
 
 rolled {0} and {1}
 = hat {0} und {1} gewürfelt
@@ -2816,7 +2816,7 @@ Switch on
 = Einschalten
 
 All three are off. The app waits and reconnects by itself.
-= Alle drei sind aus. Die App wartet und verbindet sich von selbst wieder.
+= Alle drei sind aus. Die App wartet und verbindet sich automatisch wieder.
 
 {0} and {1} are offline.
 = {0} und {1} sind offline.
@@ -2846,22 +2846,22 @@ What's your community called?
 = Wie heißt deine Community?
 
 The server is one program for Windows or Linux. The setup page asks four short things.
-= Der Server ist ein einziges Programm für Windows oder Linux. Die Einrichtungsseite fragt vier kurze Dinge.
+= Der Server ist ein einziges Programm für Windows oder Linux. Die Einrichtung besteht aus vier kurzen Schritten.
 
 How do people get in?
-= Wie kommen Leute hinein?
+= Wie kommen andere auf deinen Server?
 
 Automatic
 = Automatisch
 
 It asks your router to open the way.
-= Dein Router wird gebeten, den Weg zu öffnen.
+= Veyra bittet deinen Router, den Zugang zu öffnen.
 
 With a domain name
 = Mit einem Domainnamen
 
 It gets a free certificate by itself.
-= Ein kostenloses Zertifikat kommt von selbst.
+= Das kostenlose Zertifikat wird automatisch eingerichtet.
 
 I'll set it up myself
 = Ich richte es selbst ein
@@ -2876,13 +2876,13 @@ Voice channels
 = Sprachkanäle
 
 On from the start.
-= Von Anfang an eingeschaltet.
+= Von Anfang an dabei.
 
 Keep my own files here
-= Meine eigenen Dateien hier aufbewahren
+= Eigene Dateien hier speichern
 
 Share from this computer, take access back later.
-= Von diesem Computer aus teilen, Zugriff später zurücknehmen.
+= Von diesem Computer aus teilen und den Zugriff später wieder entziehen.
 
 Copy
 = Kopieren
@@ -2891,7 +2891,7 @@ Copied
 = Kopiert
 
 Select it
-= Bitte markieren
+= Bitte selbst kopieren
 
 {0} is online
 = {0} ist online
@@ -2915,13 +2915,13 @@ Personal file storage off
 = Eigener Dateispeicher aus
 
 An encrypted backup can run every night, and the same file moves the server to another computer.
-= Jede Nacht kann ein verschlüsseltes Backup laufen, und mit derselben Datei zieht der Server auf einen anderen Computer um.
+= Jede Nacht kann ein verschlüsseltes Backup erstellt werden. Mit derselben Datei zieht der Server auf einen anderen Computer um.
 
 Next
 = Weiter
 
 Start my server
-= Meinen Server starten
+= Server starten
 
 Build another
 = Noch eine bauen
@@ -2933,7 +2933,7 @@ Quack
 = Quak
 
 Horn
-= Nebelhorn
+= Horn
 
 Ba-dum tss
 = Ba-dumm tss
@@ -2966,10 +2966,10 @@ Quiz nights
 = Quizabende
 
 What are you here for?
-= Was führt dich her?
+= Was interessiert dich?
 
 You used {0}
-= Du hast {0} verwendet
+= Du hast {0} benutzt
 
 Tides on Saturday
 = Gezeiten am Samstag
@@ -3044,7 +3044,7 @@ Jonah may send messages here
 = Jonah darf hier Nachrichten senden
 
 Jonah is timed out
-= Jonah hat einen Timeout
+= Jonah ist im Timeout
 
 Jonah is an admin
 = Jonah ist Admin
@@ -3053,10 +3053,10 @@ Admins have every permission, and a timeout doesn't apply to them.
 = Admins haben jede Berechtigung, und ein Timeout gilt für sie nicht.
 
 Timed-out members can't write until the time is up.
-= Wer einen Timeout hat, kann erst schreiben, wenn die Zeit um ist.
+= Im Timeout kann man erst wieder schreiben, wenn die Zeit um ist.
 
 Jonah has the permission and isn't timed out.
-= Jonah hat die Berechtigung und keinen Timeout.
+= Jonah hat die Berechtigung und ist nicht im Timeout.
 
 Without the permission, the answer is no.
 = Ohne die Berechtigung lautet die Antwort Nein.
@@ -3077,7 +3077,7 @@ The bot also wants to be an admin
 = Der Bot möchte auch Admin sein
 
 No bot can be an admin. Not even the owner can allow it.
-= Kein Bot kann Admin sein. Auch wem die Community gehört, kann das nicht erlauben.
+= Kein Bot kann Admin sein. Das können nicht einmal die Eigentümer erlauben.
 
 Jo needs the permission to add bots.
 = Jo braucht die Berechtigung, Bots hinzuzufügen.
@@ -3086,7 +3086,7 @@ Jo can't give a bot something Jo doesn't have.
 = Jo kann einem Bot nichts geben, was Jo nicht hat.
 
 Jo may add bots, and gives this one nothing extra.
-= Jo darf Bots hinzufügen und gibt diesem nichts, was Jo nicht hat.
+= Jo darf Bots hinzufügen und gibt diesem keine zusätzlichen Rechte.
 
 Playing a sound
 = Einen Sound abspielen
@@ -3098,7 +3098,7 @@ Sam may talk and use the soundboard
 = Sam darf sprechen und das Soundboard verwenden
 
 A moderator muted Sam
-= Das Moderationsteam hat Sam stummgeschaltet
+= Sam wurde von der Moderation stummgeschaltet
 
 Sam played one a second ago
 = Sam hat vor einer Sekunde einen abgespielt
@@ -3107,16 +3107,16 @@ The soundboard needs both permissions.
 = Das Soundboard braucht beide Berechtigungen.
 
 Muted is muted, ducks included.
-= Stumm ist stumm, auch für Enten.
+= Stumm ist stumm, das gilt auch für Enten.
 
 There have to be two seconds between sounds.
-= Zwischen zwei Sounds müssen zwei Sekunden liegen.
+= Zwischen zwei Sounds müssen zwei Sekunden vergehen.
 
 Quack.
 = Quak.
 
 Play animations
-= Animationen abspielen
+= Animationen starten
 
 Link to "{0}"
 = Link zu „{0}“
@@ -3131,7 +3131,7 @@ a an the to of in on is are be i my me do does how can what why it and or for wi
 = der die das den dem des ein eine einen einem einer zu auf in im ist sind bin ich mein meine mir mich mach mache machen kann man wie was warum wo es und oder für mit du dein deine jemand etwas haben hat habe wenn von aus
 
 Nothing found for that. Try a shorter word, or look at
-= Dazu wurde nichts gefunden. Versuch ein kürzeres Wort, oder sieh nach unter
+= Dazu wurde nichts gefunden. Versuche es mit einem kürzeren Wort oder sieh hier nach:
 
 Mum
 = Mama
@@ -3144,3 +3144,6 @@ RC
 
 FA
 = FA
+
+Mute|button
+= Mikro aus

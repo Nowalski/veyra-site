@@ -130,3 +130,4 @@ td,th{padding-inline:14px}td:first-child{min-width:118px}#hits{position:fixed;le
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{.top,.side,.toc,.turn,.hash,.copy,footer{display:none!important}.book{display:block!important;padding:0}}
+input:placeholder-shown{text-overflow:ellipsis}

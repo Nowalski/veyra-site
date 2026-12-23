@@ -2,7 +2,8 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 // The German page brings its own words (de/words.js, written by tools/german.py). {0} is the first value.
-const t = (text, ...values) => (window.words?.[text] ?? text).replace(/\{(\d)\}/g, (_, i) => values[i]);
+// A text may end in |where, for a place that needs another German word. English doesn't show that part.
+const t = (text, ...values) => (window.words?.[text] ?? text.replace(/\|\w+$/, '')).replace(/\{(\d)\}/g, (_, i) => values[i]);
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 let paused = calm.matches;
 
@@ -86,7 +87,7 @@ function call(on) {
   $('#app').classList.toggle('incall', on); $('#join').textContent = on ? t('Leave voice') : t('Join voice'); room.hidden = !on;
   if (on) {
     const tiles = [...crew, 'You'].map(w => el('li', {}, face(w), t(w))); tiles[0].classList.add('talks');
-    const mic = el('button', { type: 'button', textContent: t('Mute'), onclick: () => { muted = !muted; mic.setAttribute('aria-pressed', muted); mic.textContent = muted ? t('Unmute') : t('Mute'); tiles[2].classList.remove('talks'); } });
+    const mic = el('button', { type: 'button', textContent: t('Mute|button'), onclick: () => { muted = !muted; mic.setAttribute('aria-pressed', muted); mic.textContent = muted ? t('Unmute|button') : t('Mute|button'); tiles[2].classList.remove('talks'); } });
     const wave = el('button', { type: 'button', textContent: t('Wave 👋'), onclick: () => { tiles[2].append(burst('👋')); setTimeout(() => tiles[0].append(burst('👋')), 700); } });
     room.replaceChildren(el('p', {}, lock(), t('Call encrypted end to end')), el('ul', {}, ...tiles), el('div', {}, mic, wave, el('button', { type: 'button', textContent: t('Leave'), onclick: () => { call(false); $('#join').focus(); } })));
   }
