@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<!-- Written by tools/german.py. Change the English page and tools/de.txt instead. -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veyra</title>
+<meta name="description" content="Veyra ist eine Chat-App für den Desktop, in der jede Community auf ihrem eigenen Server läuft, mit Ende-zu-Ende-verschlüsselten privaten Chats. In Entwicklung.">
+<meta property="og:title" content="Veyra">
+<meta property="og:description" content="Eine Chat-App für den Desktop, in der jede Community auf ihrem eigenen Server läuft. In Entwicklung.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nowalski.github.io/veyra-site/de/">
+<meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#8585ff">
+<link rel="alternate" hreflang="en" href="https://nowalski.github.io/veyra-site/">
+<link rel="alternate" hreflang="de" href="https://nowalski.github.io/veyra-site/de/">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<!-- Drawings used across the page. --lit is the colour of the windows. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="ground" viewBox="0 0 240 200">
+<ellipse cx="120" cy="166" rx="116" ry="12" fill="#fff" opacity=".22"/>
+<path d="M12 164C28 141 70 131 120 131s92 10 108 33Z" fill="#f6d3a0"/>
+<path d="M136 131.500c46 2 78 12 92 32.500h-66c2-14-8-26-26-32.500Z" fill="#dba978"/>
+<path d="M32 151c16-24 50-34 90-34s72 10 88 34c-44-8-134-8-178 0Z" fill="#4cc596"/>
+<path d="M140 118c36 3 58 13 70 33-14-2.500-32-4.500-50-5.500 0-10-6-20-20-27.500Z" fill="#2c9a78"/>
+</symbol>
+<symbol id="tree" viewBox="0 0 40 70">
+<path d="M18 40h5v28h-5z" fill="#7a4b52"/><circle cx="20" cy="25" r="18" fill="#37b083"/><path d="M24 7.500a18 18 0 0 1-4 35.500c10-8 12-24 4-35.500Z" fill="#23836a"/>
+</symbol>
+<symbol id="isle-owls" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="44" y="78" width="34" height="58"/>
+<path d="M92 34h58v92H92z" fill="#6f6ff0"/><path d="M128 34h22v92h-22z" fill="#4a4ac2"/>
+<path d="M86 26h70v12H86z" fill="#2f2f8f"/>
+<path d="M119 4h4v24h-4z" fill="#2f2f8f"/><circle cx="121" cy="5" r="5" class="beacon"/>
+<g fill="var(--lit,#ffd257)"><path d="M100 48h12v12h-12zM100 70h12v12h-12zM100 92h12v12h-12zM132 48h12v12h-12zM132 92h12v12h-12z"/></g>
+<path d="M132 70h12v12h-12z" fill="#38389c"/>
+<path d="M156 104h36v24h-36z" fill="#ff8fab"/><path d="M178 104h14v24h-14z" fill="#d9628a"/><path d="M151 98h46v8h-46z" fill="#fff"/><path d="M162 111h11v9h-11z" fill="var(--lit,#ffd257)"/>
+</symbol>
+<symbol id="isle-family" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="160" y="68" width="42" height="68"/><use href="#tree" x="48" y="90" width="26" height="44"/>
+<path d="M130 46h12v26h-12z" fill="#b84d6d"/>
+<path d="M82 80h68v48H82z" fill="#fff4e2"/><path d="M124 80h26v48h-26z" fill="#e6cfd9"/>
+<path d="M72 84l44-38 44 38Z" fill="#ff7d92"/><path d="M116 46l44 38h-30Z" fill="#d9566f"/>
+<path d="M92 90h16v15H92z" fill="var(--lit,#ffd257)"/><path d="M130 90h13v15h-13z" fill="var(--lit,#ffd257)"/><path d="M111 104h12v24h-12z" fill="#6f6ff0"/>
+</symbol>
+<symbol id="isle-club" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="36" y="84" width="30" height="50"/>
+<path d="M70 86h92v42H70z" fill="#ffb95e"/><path d="M136 86h26v42h-26z" fill="#dc8a3a"/>
+<path d="M62 88l14-24h82l14 24Z" fill="#fff"/><path d="M134 64h24l14 24h-28Z" fill="#cfcff5"/>
+<path d="M80 128v-18a11 11 0 0 1 22 0v18ZM108 128v-18a11 11 0 0 1 22 0v18Z" fill="var(--lit,#ffd257)"/>
+<path d="M176 40h3v84h-3z" fill="#7a4b52"/><path class="flag" d="M179 42c12-6 18 6 32 0v20c-14 6-20-6-32 0Z" fill="#ff7d92"/>
+<path d="M170 140h62v5h-62zM182 145h4v20h-4zM216 145h4v20h-4z" fill="#8c5a4e"/>
+</symbol>
+<symbol id="isle-light" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="156" y="74" width="36" height="60"/>
+<path d="M102 126l7-78h26l7 78Z" fill="#fff"/><path d="M124 48h11l7 78h-14Z" fill="#cfcff5"/>
+<path d="M106.500 76h31l1.800 20h-34.600ZM103 114h38l1 12h-40Z" fill="#ff7d92"/>
+<path d="M108 28h28v18h-28z" fill="var(--lit,#ffd257)"/><path d="M103 44h38v6h-38zM106 28h32l-16-18Z" fill="#ff7d92"/>
+</symbol>
+<symbol id="isle-wild" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="70" y="62" width="46" height="74"/><use href="#tree" x="112" y="76" width="36" height="58"/><use href="#tree" x="150" y="90" width="26" height="42"/>
+</symbol>
+<symbol id="isle-stage" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="34" y="82" width="32" height="54"/>
+<path d="M70 72c10-34 90-34 100 0v50H70Z" fill="#6f6ff0"/><path d="M82 78c10-24 66-24 76 0v44H82Z" fill="#2f2f8f"/>
+<path d="M92 84c8-16 48-16 56 0v38H92Z" fill="var(--lit,#ffd257)"/>
+<path d="M64 118h112v12H64z" fill="#fff4e2"/><path d="M140 118h36v12h-36z" fill="#e6cfd9"/>
+<path d="M119 92h3v28h-3z" fill="#2f2f8f"/><circle cx="120.500" cy="91" r="5" fill="#2f2f8f"/>
+<path d="M52 92h20v36H52zM168 92h20v36h-20z" fill="#25254f"/><g fill="#ff7d92"><circle cx="62" cy="102" r="4"/><circle cx="62" cy="117" r="7"/><circle cx="178" cy="102" r="4"/><circle cx="178" cy="117" r="7"/></g>
+</symbol>
+<symbol id="isle-harbour" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="40" y="86" width="28" height="48"/>
+<path d="M112 34h10v94h-10z" fill="#ffb95e"/><path d="M118 34h4v94h-4z" fill="#dc8a3a"/><path d="M84 38h112v8H84z" fill="#ffb95e"/><path d="M84 46h22v14H84z" fill="#dc8a3a"/><path d="M117 14l70 24h-6l-64-20-24 20h-5Z" fill="#dc8a3a"/>
+<path d="M104 50h24v18h-24z" fill="#fff"/><path d="M108 54h10v8h-10z" fill="var(--lit,#ffd257)"/>
+<path d="M179 46h2v30h-2z" fill="#25254f"/><path class="load" d="M168 76h24v16h-24z" fill="#ff7d92"/>
+<path d="M136 108h26v20h-26z" fill="#6f6ff0"/><path d="M162 108h26v20h-26z" fill="#ff7d92"/><path d="M148 90h26v18h-26z" fill="#fff4e2"/><path d="M148 97h26v4h-26z" fill="#e6cfd9"/>
+</symbol>
+<symbol id="isle-camp" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="38" y="66" width="42" height="68"/><use href="#tree" x="178" y="84" width="28" height="48"/>
+<path d="M84 128l38-66 38 66Z" fill="#ff7d92"/><path d="M122 62l38 66h-26Z" fill="#d9566f"/><path d="M108 128l14-32 14 32Z" fill="var(--lit,#ffd257)"/>
+<path d="M164 124l24 6-1 4-24-6zM187 124l-24 6 1 4 24-6z" fill="#7a4b52"/><path d="M176 102c10 10 10 14 8 20-2 4-14 4-16 0-2-5 2-7 3-12 2 2 3 3 3 5 3-3 3-8 2-13Z" fill="#ffc04a"/>
+</symbol>
+<symbol id="whale" viewBox="0 0 170 110">
+<path class="spout" d="M62 34c-2-14-12-18-20-16 4-8 18-8 22 2 4-10 18-10 22-2-8-2-18 2-20 16Z" fill="#dcdcff"/>
+<path d="M12 78c0-26 22-42 54-42 36 0 54 24 72 24 8 0 10-8 6-16-12 0-18-8-18-16 12 0 20 4 24 10 4-6 10-10 18-10 0 14-6 20-14 22 4 22-10 44-44 44H40C22 94 12 88 12 78Z" fill="#8c8cf6"/>
+<path d="M12 78c20 6 60 6 84 2-6 10-16 14-24 14H40C22 94 12 88 12 78Z" fill="#dcdcff"/><circle cx="38" cy="66" r="4" fill="#17174d"/>
+</symbol>
+<symbol id="gull" viewBox="0 0 60 26"><path d="M2 14C12 2 22 4 30 16 38 4 48 2 58 14c-10-4-20-2-28 10C22 12 12 10 2 14Z" fill="#fff"/></symbol>
+<symbol id="lock" viewBox="0 0 16 18"><path d="M3 8V5a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Zm2.200 0h5.600V5a2.800 2.800 0 0 0-5.600 0Z" fill="currentColor"/></symbol>
+<symbol id="boat" viewBox="0 0 120 120">
+<path d="M58 10h4v78h-4z" fill="#7a4b52"/>
+<path d="M64 14c24 12 36 36 38 62H64Z" fill="#fff"/><path d="M64 48c14 4 28 14 37 26l1 2H64Z" fill="#d9d9fb"/>
+<path d="M56 26C44 40 32 58 28 76h28Z" fill="#8585ff"/>
+<path d="M14 84h94c-4 16-14 24-26 24H38C26 108 18 98 14 84Z" fill="#ff7d92"/><path d="M70 84h38c-4 16-14 24-26 24H64c6-6 8-14 6-24Z" fill="#d9566f"/>
+</symbol>
+</defs>
+</svg>
+
+<nav class="bar" aria-label="Hauptmenü">
+<a class="brand" href="#top"><img src="../assets/icon.svg" alt="" width="36" height="36">Veyra</a>
+<ul>
+<li><a href="#servers">Server</a></li><li><a href="#private">Private Chats</a></li><li><a href="#features">Funktionen</a></li><li><a href="#code">Rattle</a></li><li><a href="help/">Hilfe</a></li><li><a class="go" href="#roadmap">Fahrplan</a></li>
+</ul>
+<div class="tongue" role="group" aria-label="Sprache"><a href="../" lang="en" hreflang="en" aria-label="English">EN</a><b aria-label="Deutsch, ausgewählt">DE</b></div>
+<button type="button" class="lamp" id="lamp" aria-pressed="false" aria-label="Nacht"><i></i></button>
+</nav>
+
+<header class="hero" id="top">
+<div class="night" aria-hidden="true"><i></i></div>
+<svg class="gull g1" aria-hidden="true"><use href="#gull"/></svg><svg class="gull g2" aria-hidden="true"><use href="#gull"/></svg>
+<div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div><div class="cloud c3" aria-hidden="true"></div>
+<div class="intro">
+<h1>Deine Gruppe, auf ihrer eigenen Insel</h1>
+<p>Veyra ist eine Chat-App für den Desktop mit Sprache, Video und Bildschirmübertragung. Jede Community läuft auf ihrem eigenen Server, und du besuchst sie alle in einem Fenster.</p>
+<p class="cta"><a class="btn dark" href="#roadmap">Zur Reise</a><a class="btn light" href="#servers">So funktioniert's</a></p>
+<p class="small">In Entwicklung. Es gibt noch keinen öffentlichen Download.</p>
+</div>
+<div class="scene">
+<div class="sun" aria-hidden="true"></div>
+<svg class="isle i1" aria-hidden="true"><use href="#isle-owls"/></svg>
+<svg class="isle i2" aria-hidden="true"><use href="#isle-club"/></svg>
+<svg class="isle i3" aria-hidden="true"><use href="#isle-light"/></svg>
+<div class="sea" aria-hidden="true"><i class="wave w1"></i><svg class="ferry"><use href="#boat"/></svg><i class="wave w2"></i><i class="wave w3"></i></div>
+<div class="stage">
+<div class="app" id="app" role="group" aria-label="Ein kleines Modell der Veyra-App zum Ausprobieren">
+<div class="rail" id="rail"></div>
+<div class="side"><strong id="cname">Nachteulen</strong><div id="chans"></div></div>
+<div class="chat">
+<div class="top"><span id="chan"># allgemein</span><button type="button" id="join">Sprachkanal beitreten</button></div>
+<div class="msgs" id="msgs"></div>
+<div class="typing" id="typing"></div>
+<div class="cmds" id="cmds" hidden></div>
+<form id="send"><label class="vh" for="msg">Nachricht</label><input id="msg" maxlength="140" autocomplete="off" placeholder="Schreib etwas, oder tippe /"><button aria-label="Senden">➤</button></form>
+</div>
+<div class="members" id="members"></div>
+<div class="room" id="room" hidden></div>
+</div>
+</div>
+<p class="under">Das ist ein kleines Modell der App. Klick dich durch, geh in den Anruf, schreib etwas. Nichts davon verlässt diese Seite.</p>
+</div>
+</header>
+
+<main id="main">
+<section class="ocean" id="servers">
+<div class="wrap">
+<div class="head mid">
+<h2>Einer fällt aus, die anderen laufen weiter</h2>
+<p>Deine App verbindet sich direkt mit jeder Community. Auch ein zentrales Konto gibt es nicht: Deine Identität ist ein Schlüssel, der auf deinem Gerät entsteht. Du brauchst also weder E-Mail-Adresse noch Telefonnummer. Schalte ruhig einmal einen Server aus.</p>
+</div>
+<div class="net">
+<div class="hub"><img src="../assets/icon.svg" alt="" width="64" height="64"><b>Deine App</b></div>
+<svg class="cables" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+<path d="M600 0C600 90 200 40 200 150"/><path d="M600 0V150"/><path d="M600 0C600 90 1000 40 1000 150"/>
+</svg>
+<ul class="isles" id="isles">
+<li><svg aria-hidden="true"><use href="#isle-owls"/></svg><h3>Nachteulen</h3><p>auf einem Windows-PC im Freundeskreis</p><button type="button" aria-pressed="true">Ausschalten</button></li>
+<li><svg aria-hidden="true"><use href="#isle-family"/></svg><h3>Familie</h3><p>auf einem kleinen Linux-Rechner zu Hause</p><button type="button" aria-pressed="true">Ausschalten</button></li>
+<li><svg aria-hidden="true"><use href="#isle-club"/></svg><h3>Ruderverein</h3><p>auf einem gemieteten Linux-Server</p><button type="button" aria-pressed="true">Ausschalten</button></li>
+</ul>
+<p class="say" id="say" aria-live="polite">Alle drei sind online.</p>
+</div>
+<div class="build">
+<div class="setup" id="setup">
+<h3>Bau deine eigene</h3>
+<p>Die Server-App ist ein einziges Programm mit einer Einrichtungsseite. Sie fragt vier kurze Dinge:</p>
+<ol><li>Gib deiner Community einen Namen.</li><li>Lass sie den Weg durch deinen Router öffnen, oder nimm deine eigene Domain.</li><li>Lass die Sprachkanäle an, und bewahre dort auf Wunsch auch deine eigenen Dateien auf.</li><li>Schick die Einladung an deine Freunde.</li></ol>
+</div>
+<div class="bay"><svg class="plot" id="plot" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Eine Insel bei Nacht mit einem Haus, einem Leuchtturm, Lautsprechern und einem Bootshaus, und zwei Boote, die ankommen.">
+<defs>
+<linearGradient id="n-sky" x2="0" y2="1"><stop stop-color="#141445"/><stop offset=".6" stop-color="#4b409e"/><stop offset="1" stop-color="#a07ac4"/></linearGradient>
+<linearGradient id="n-sea" x2="0" y2="1"><stop stop-color="#6a62d8"/><stop offset="1" stop-color="#3a3ab4"/></linearGradient>
+<linearGradient id="n-beam"><stop stop-color="#ffe9a8" stop-opacity=".75"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></linearGradient>
+<radialGradient id="n-glow"><stop stop-color="#ffd257" stop-opacity=".6"/><stop offset="1" stop-color="#ffd257" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M0 0h640v340H0z" fill="url(#n-sky)"/><g class="stars" fill="#fff"><circle cx="251" cy="89" r="1"/><circle cx="415" cy="134" r="1"/><circle cx="102" cy="29" r="1"/><circle cx="421" cy="152" r="1.3"/><circle cx="70" cy="68" r="1.8"/><circle cx="559" cy="104" r="1.3"/><circle cx="186" cy="223" r="1"/><circle cx="278" cy="66" r="1"/><circle cx="276" cy="216" r="1.3"/><circle cx="208" cy="54" r="1.3"/><circle cx="306" cy="172" r="1.8"/><circle cx="391" cy="34" r="1.8"/><circle cx="355" cy="183" r="1.3"/><circle cx="528" cy="75" r="1"/><circle cx="263" cy="133" r="1.3"/><circle cx="101" cy="221" r="1.8"/><circle cx="317" cy="13" r="1.3"/><circle cx="596" cy="192" r="1.3"/><circle cx="530" cy="61" r="1.3"/><circle cx="443" cy="165" r="1.3"/><circle cx="451" cy="127" r="1"/><circle cx="248" cy="90" r="1.3"/><circle cx="54" cy="32" r="1"/><circle cx="483" cy="172" r="1.3"/><circle cx="541" cy="148" r="1.8"/><circle cx="492" cy="191" r="1.3"/><circle cx="158" cy="184" r="1"/><circle cx="78" cy="117" r="1"/><circle cx="461" cy="82" r="1"/><circle cx="374" cy="123" r="1.8"/><circle cx="612" cy="94" r="1.8"/><circle cx="581" cy="62" r="1.3"/><circle cx="113" cy="226" r="1"/><circle cx="244" cy="83" r="1.8"/></g>
+<circle cx="104" cy="92" r="52" fill="#fff4d6" opacity=".12"/><circle cx="104" cy="92" r="32" fill="#fff4d6"/><g fill="#ecd9b4"><circle cx="94" cy="84" r="6"/><circle cx="115" cy="99" r="8"/><circle cx="103" cy="110" r="3.500"/></g>
+<path d="M0 332c30-22 70-26 104-10 20-10 44-6 62 10ZM474 332c24-14 52-16 76-6 26-18 64-14 90 6Z" fill="#6f5fb6"/>
+<path d="M0 330h640v190H0z" fill="url(#n-sea)"/><path d="M66 344h78v4H66zM80 358h54v4H80zM74 372h44v4H74zM92 386h30v4H92z" fill="#fff4d6" opacity=".3"/>
+<ellipse cx="320" cy="428" rx="276" ry="24" fill="#fff" opacity=".2"/>
+<g class="p-light"><g class="beam"><path d="M420 134L720 14V230Z" fill="url(#n-beam)" opacity=".45"/><path d="M420 134L720 66V172Z" fill="url(#n-beam)" opacity=".7"/></g></g>
+<use href="#tree" x="112" y="286" width="42" height="74"/><use href="#tree" x="352" y="252" width="38" height="66"/><use href="#tree" x="500" y="308" width="34" height="60"/>
+<path d="M64 424C110 384 200 366 320 366S530 384 576 424Q320 448 64 424Z" fill="#f6d3a0"/><path d="M400 371C478 379 544 396 576 424Q500 435 420 438C440 410 430 388 400 371Z" fill="#dba978"/>
+<path d="M112 398C150 320 230 296 320 296S490 320 528 398Q320 370 112 398Z" fill="#4cc596"/><path d="M372 299C450 307 506 336 528 398Q480 389 430 385C436 352 412 320 372 299Z" fill="#2c9a78"/>
+<path d="M258 320C262 344 224 350 226 372S250 396 246 416h24C276 392 250 384 252 370S288 344 280 320Z" fill="#f6d3a0"/>
+<g class="p-light"><path d="M396 328l9-174h30l9 174q-24 10-48 0Z" fill="#fff"/><path d="M424 154h11l9 174q-8 4-17 4.500Z" fill="#cfcff5"/><path d="M402.500 200h35l2 36h-39ZM398.500 276h43l2 36h-47Z" fill="#ff7d92"/><path d="M425 200h12.500l2 36h-13.400ZM427 276h14.500l2 36h-15.700Z" fill="#d9566f"/><path d="M413 330v-20a7 7 0 0 1 14 0v20Z" fill="#25254f"/><path class="glass" d="M415 170h10v14h-10z"/>
+<path d="M398 148h44v7h-44z" fill="#25254f"/><path d="M400 136h2v12h-2zM410 136h2v12h-2zM428 136h2v12h-2zM438 136h2v12h-2zM400 136h40v2h-40z" fill="#25254f"/><circle class="halo" cx="420" cy="133" r="46" fill="url(#n-glow)"/><path class="glass" d="M408 120h24v28h-24z"/><path d="M419 120h2v28h-2z" fill="#25254f"/><path d="M403 121h34l-17-24Z" fill="#ff7d92"/><path d="M420 97l17 24h-11Z" fill="#d9566f"/><circle cx="420" cy="95" r="3.500" fill="#fff"/></g>
+<g class="p-house"><g class="smoke" fill="#fff"><circle cx="313" cy="188" r="6"/><circle cx="313" cy="188" r="6"/><circle cx="313" cy="188" r="6"/></g><path d="M304 196h17v36h-17z" fill="#b84d6d"/><path d="M301 192h23v7h-23z" fill="#8f3753"/>
+<path d="M208 246h126v82q-63 10-126 0Z" fill="#fff4e2"/><path d="M290 246h44v82q-22 4-44 5Z" fill="#e3ccd8"/>
+<path d="M192 254l56-66h52l48 66Z" fill="#6f6ff0"/><path d="M300 188l48 66h-58l-24-66Z" fill="#4a4ac2"/><path d="M192 251h156v6H192z" fill="#38389c"/>
+<g class="glass"><path d="M220 270h28v30h-28zM300 270h24v28h-24z"/><circle cx="249" cy="226" r="9"/></g><path d="M233 270h2v30h-2zM220 284h28v2h-28zM311 270h2v28h-2zM300 283h24v2h-24zM217 300h34v4h-34zM297 298h30v4h-30zM248 217h2v18h-2zM240 225h18v2h-18z" fill="#fff"/><g fill="#ff7d92"><circle cx="223" cy="299" r="3"/><circle cx="231" cy="298" r="3"/><circle cx="239" cy="299" r="3"/><circle cx="246" cy="298" r="3"/></g>
+<path d="M258 331v-42a11 11 0 0 1 22 0v42Z" fill="#d9566f"/><circle cx="275" cy="310" r="2" fill="#fff4e2"/><path d="M253 329h32v6h-32z" fill="#cfcff5"/></g>
+<g class="p-lamps"><path d="M340 254Q374 282 403 232M437 236Q444 312 474 332" fill="none" stroke="#25254f" stroke-width="1.600"/><g class="glass"><circle cx="350" cy="261" r="3.400"/><circle cx="362" cy="266" r="3.400"/><circle cx="375" cy="265" r="3.400"/><circle cx="387" cy="256" r="3.400"/><circle cx="396" cy="244" r="3.400"/><circle cx="439" cy="256" r="3.400"/><circle cx="444" cy="278" r="3.400"/><circle cx="451" cy="299" r="3.400"/><circle cx="461" cy="318" r="3.400"/></g></g>
+<g class="p-voice"><path d="M150 358h4v12h-4zM204 356h4v12h-4z" fill="#5b3840"/><path d="M144 350h70v9h-70z" fill="#8c5a4e"/><path d="M150 296h30v54h-30z" fill="#25254f"/><path d="M174 296h6v54h-6z" fill="#17173a"/><path d="M184 312h24v38h-24z" fill="#25254f"/><path d="M203 312h5v38h-5z" fill="#17173a"/><g fill="#ff7d92"><circle cx="162" cy="309" r="5"/><circle class="cone" cx="162" cy="331" r="10"/><circle cx="193.500" cy="321" r="4"/><circle class="cone" cx="193.500" cy="336" r="7"/></g><g fill="#25254f"><circle cx="162" cy="331" r="3.500"/><circle cx="193.500" cy="336" r="2.500"/></g>
+<path class="note" d="M168 282v-24l18-5v23a6 5 0 1 1-4-5v-12l-10 3v20a6 5 0 1 1-4-5Z" fill="#ffd257"/><path class="note n2" d="M142 274v-22l9 6-1 4-5-3v17a5 4 0 1 1-3-4Z" fill="#ffd257"/></g>
+<g class="p-files"><path d="M456 340h56v40q-28 5-56 0Z" fill="#ffb95e"/><path d="M494 340h18v40l-18 3Z" fill="#dc8a3a"/><path d="M448 344l12-22h48l12 22Z" fill="#fff4e2"/><path d="M490 322h18l12 22h-22Z" fill="#e3ccd8"/><path d="M463 382v-26h24v27q-12 1-24-1Z" fill="#7a4b52"/><path d="M466 368h18v14h-18z" fill="#fff4e2"/><path d="M473 368h4v6h-4z" fill="#ff7d92"/><path class="glass" d="M499 352h8v9h-8z"/></g>
+<path d="M243 412h30l7 50h-44z" fill="#8c5a4e"/><path d="M242 420h32v2h-32zM241 430h34v2h-34zM239 440h37v2h-37zM238 450h40v2h-40z" fill="#5b3840"/>
+<g class="p-sign" id="post"><path d="M-46-6h5v34h-5zM41-6h5v34h-5z" fill="#5b3840"/><rect x="-80" y="-19" width="160" height="32" rx="7" fill="#7a4b52"/><rect x="-76" y="-15" width="152" height="24" rx="4" fill="#fff4e2"/><text y="3" text-anchor="middle" id="sign">Nachtschwimmer</text></g>
+<g class="p-boats"><g class="b1"><g class="rock"><circle cx="122" cy="420" r="7" fill="#ffd0ad"/><path d="M115 419a7 7 0 0 1 14 0Z" fill="#17174d"/><use href="#boat" x="84" y="352" width="100" height="100"/></g></g><g class="b2"><g class="rock"><circle cx="584" cy="437" r="6.500" fill="#8c5a4e"/><path d="M577.500 436a6.500 6.500 0 0 1 13 0Z" fill="#ffc04a"/><use href="#boat" x="514" y="374" width="92" height="92"/></g></g></g>
+<path class="swell" d="M-160 446q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V540H-160Z" fill="#3d3dbc"/><path class="swell back" d="M-160 478q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V540H-160Z" fill="#2c2c94"/>
+</svg></div>
+</div>
+</div>
+</section>
+
+<section class="deep" id="private">
+<div class="wrap">
+<div class="head">
+<h2>Der Server überbringt deine Nachricht. Lesen kann er sie nicht.</h2>
+<p>Direktnachrichten, private Gruppen, ihre Dateien und ihre Anrufe sind Ende-zu-Ende-verschlüsselt, mit dem offenen Internetstandard MLS. Einen Generalschlüssel gibt es nicht. Fällt ein Server aus, nehmen Nachrichten zwischen zwei Personen den Weg über einen anderen gemeinsamen Server.</p>
+</div>
+<div class="post">
+<div class="desk"><b>Du schreibst</b><label class="vh" for="secret">Deine Nachricht</label><input id="secret" maxlength="60" autocomplete="off" value="Um 6 am Schuppen?"></div>
+<div class="lane" aria-hidden="true"><i></i></div>
+<div class="desk mid"><b>Der Server sieht</b><span class="who">Ava an Ben, gerade eben</span><code id="cipher">9f2c71e0a4d85b16c3e7</code></div>
+<div class="lane" aria-hidden="true"><i></i></div>
+<div class="desk"><b>Ben liest</b><span id="plain">Um 6 am Schuppen?</span></div>
+</div>
+<p class="foot">Eine Darstellung der Idee, keine echte Verschlüsselung.</p>
+<div class="hush">
+<article>
+<div class="pic vanish" aria-hidden="true"><p>Der Türcode ist 4471<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg></p><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<h3>Nachrichten, die verschwinden</h3><p>Ein privater Chat kann nach einer Stunde bis vier Wochen vergessen. Jedes Gerät löscht dann seine Kopie.</p>
+</article>
+<article>
+<div class="pic strip" aria-hidden="true"><div><svg viewBox="0 0 240 200"><use href="#isle-camp"/></svg></div><span>📍 Ort</span><span>📷 Kamera</span><span>🕑 Datum</span></div>
+<h3>Fotos, die nichts verraten</h3><p>Ort, Kamera und Datum werden aus Bildern und Videos entfernt, bevor sie deinen Computer verlassen. Das Bild selbst bleibt so scharf, wie es war.</p>
+</article>
+<article>
+<div class="pic seal on" id="seal"><b>🔊 Lagerfeuer</b><span id="sealed"><svg aria-hidden="true"><use href="#lock"/></svg>Ende-zu-Ende-verschlüsselt</span><label><input type="checkbox" id="r-seal" checked><i></i>Anrufe verschlüsseln</label></div>
+<h3>Community-Anrufe mit Schloss</h3><p>Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. Neue Communitys beginnen so. Textkanäle sind es noch nicht, wer den Server betreibt, kann sie also lesen. <a href="help/#encryption">Wer kann was lesen</a></p>
+</article>
+</div>
+</div>
+</section>
+
+<section class="white" id="features">
+<div class="wrap">
+<div class="head"><h2>Alles, was Spaß macht, und nichts davon kostet extra</h2></div>
+<div class="bento">
+<article class="t-call">
+<div><h3>Zusammen im Sprachkanal</h3><p>Mit Kamera, Push-to-Talk, eigener Lautstärke für jede Person und dem Chat gleich neben dem Anruf. Der Anruf kann in ein eigenes Fenster umziehen, oder eine kleine Liste zeigt über deinem Spiel, wer gerade spricht.</p></div>
+<div class="talkers" id="talkers" aria-hidden="true">
+<div class="tile on" style="--c:#4b3f8f"><svg viewBox="0 0 100 100"><path d="M22 34L18 12l20 12h24l20-12-4 22v34c0 16-12 24-28 24S22 84 22 68Z" fill="#a9a2ff"/><path d="M34 62c0-8 32-8 32 0v14c0 8-8 12-16 12s-16-4-16-12Z" fill="#e4e1ff"/><circle cx="37" cy="44" r="13" fill="#fff"/><circle cx="63" cy="44" r="13" fill="#fff"/><g class="eyes" fill="#17174d"><circle cx="39" cy="45" r="6"/><circle cx="61" cy="45" r="6"/></g><path class="beak" d="M44 54h12l-6 10Z" fill="#ffc04a"/></svg><b>Jo</b></div>
+<div class="tile" style="--c:#1f6a62"><svg viewBox="0 0 100 100"><path d="M18 92c-4-22 8-36 26-36h16c20 0 26 16 22 36Z" fill="#ffd257"/><circle cx="50" cy="38" r="26" fill="#ffd257"/><path d="M44 14c0-10 12-10 10 0Z" fill="#ffd257"/><g class="eyes" fill="#17174d"><circle cx="41" cy="33" r="4"/><circle cx="59" cy="33" r="4"/></g><path d="M34 44c8-6 24-6 32 0l-4 5H38Z" fill="#ff9a3d"/><path class="beak" d="M38 48h24l-6 6H44Z" fill="#dc7420"/></svg><b>Sam</b></div>
+<div class="tile" style="--c:#8a3550"><svg viewBox="0 0 100 100"><g class="claws" fill="#ff7d92"><path d="M20 52C4 46 2 26 14 20l4 12 10-8c6 12 2 22-8 28Z"/><path d="M80 52c16-6 18-26 6-32l-4 12-10-8c-6 12-2 22 8 28Z"/></g><ellipse cx="50" cy="68" rx="36" ry="24" fill="#ff7d92"/><path d="M38 48V32h4v16zM58 48V32h4v16z" fill="#ff7d92"/><circle cx="40" cy="29" r="9" fill="#fff"/><circle cx="60" cy="29" r="9" fill="#fff"/><g class="eyes" fill="#17174d"><circle cx="41" cy="30" r="4.500"/><circle cx="59" cy="30" r="4.500"/></g><path class="beak" d="M38 68c6 8 18 8 24 0Z" fill="#8a2440"/></svg><b>Mika</b></div>
+<div class="tile you" style="--c:#33346e"><img src="../assets/icon.svg" alt="" width="80" height="80"><b>Du</b></div>
+</div>
+</article>
+<article class="t-board">
+<h3>Ein Soundboard</h3><p>Communitys fügen eigene kurze Sounds hinzu, und einen davon kannst du zu deinem Auftritt machen. Diese sechs klingen wirklich.</p>
+<div class="pads" id="pads"></div>
+</article>
+<article class="t-noise">
+<h3>Nur deine Stimme</h3><p>Die stärkste Stufe entfernt Tippen, Lüfter und Straßenlärm. Sie läuft auf deinem eigenen Computer.</p>
+<div class="bars" id="bars" aria-hidden="true"></div>
+<label class="flip"><input type="checkbox" id="r-noise"><i></i>Geräusche entfernen</label>
+</article>
+<article class="t-share">
+<div><h3>Bildschirm teilen, genauer hinsehen</h3><p>Ein Fenster oder der ganze Bildschirm, mit Ton, in bis zu voller Auflösung und 60 Bildern pro Sekunde. Wer zuschaut, kann bis zu achtfach hineinzoomen.</p>
+<label class="zoom" for="zoom">Zoom <output id="times" for="zoom">1×</output><input type="range" id="zoom" min="1" max="8" step="0.1" value="1"></label></div>
+<div class="screen" id="screen"><svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ein geteilter Bildschirm mit Inseln im Sonnenuntergang und einem winzigen Zettel an der Tür des Leuchtturms.">
+<linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#8585ff"/><stop offset=".65" stop-color="#ffc9a8"/></linearGradient><path d="M0 0h640v400H0z" fill="url(#dusk)"/><circle cx="450" cy="230" r="96" fill="#ffe9c4"/>
+<path d="M0 262h640v138H0z" fill="#7272f2"/><use href="#isle-stage" x="390" y="120" width="216" height="180"/><use href="#boat" class="sway" x="306" y="206" width="70" height="70"/>
+<path d="M0 306h640v94H0z" fill="#4a4ad4"/><use href="#isle-light" x="24" y="68" width="324" height="270"/>
+<path d="M180 219h17v22h-17z" fill="#17174d"/><path d="M181.200 222h14.600v11h-14.600z" fill="#fff"/><g font-size="2.500" font-family="Inter,sans-serif" font-weight="700" fill="#17174d" text-anchor="middle"><text x="188.500" y="225.600">Gleich zurück.</text><text x="188.500" y="228.600">Füttere</text><text x="188.500" y="231.600">den Wal.</text></g>
+<path d="M0 362h640v38H0z" fill="#26267f"/></svg><span>Live</span></div>
+</article>
+<article class="t-look">
+<div><h3>So, wie du es magst</h3><p>Fünf Designs, neun Akzentfarben und ein Editor für deine eigenen.</p></div>
+<div class="mini" id="mini" data-t="dark"><i></i><div><b>Ada</b><span>Sieht auch um Mitternacht gut aus.</span><b>Linus</b><span>Rosé oder Mint?</span><em>Senden</em></div></div>
+<div class="pick" id="themes"></div><div class="pick dots" id="accents"></div>
+</article>
+<article class="t-emoji">
+<h3>Deine eigenen Emojis, überall</h3><p>Communitys fügen Emojis, Sticker und GIFs hinzu, auch animierte. Eigene Emojis funktionieren kostenlos in jedem Chat. Die GIF-Suche kommt von KLIPY, und du kannst sie abschalten.</p>
+<div class="react" id="react"></div>
+</article>
+<article class="t-event">
+<h3>Plant etwas zusammen</h3><p>Events erscheinen für alle in ihrer eigenen Zeitzone, und dein Computer erinnert dich, wenn es so weit ist.</p>
+<div class="ticket" id="ticket"><div class="leaf"><small>Fr</small><b>20:00</b></div><div><b>Nachtschwimmen</b><span id="going">4 Personen haben Interesse</span></div><button type="button" id="keen" aria-pressed="false">Interessiert mich</button></div>
+<svg class="dip" viewBox="0 0 360 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0h360v150H0z" fill="#17174d"/><circle cx="276" cy="44" r="24" fill="#fff4d6"/><g fill="#fff"><circle cx="40" cy="26" r="2"/><circle cx="104" cy="50" r="1.500"/><circle cx="176" cy="22" r="2"/><circle cx="222" cy="60" r="1.500"/><circle cx="330" cy="22" r="1.500"/></g><g class="swim"><circle cx="92" cy="86" r="13" fill="#ffd0ad"/><path d="M79 84a13 13 0 0 1 26 0Z" fill="#ff7d92"/></g><g class="swim s2"><circle cx="150" cy="90" r="11" fill="#8c5a4e"/><path d="M139 88a11 11 0 0 1 22 0Z" fill="#ffc04a"/></g><path d="M0 92c30-9 60-9 90 0s60 9 90 0 60-9 90 0 60 9 90 0v58H0Z" fill="#4a4ad4" opacity=".92"/><path d="M0 118c30-9 60-9 90 0s60 9 90 0 60-9 90 0 60 9 90 0v32H0Z" fill="#3636ac"/><path d="M250 100h52v4h-52zM258 112h36v4h-36zM266 124h20v4h-20z" fill="#fff4d6" opacity=".35"/></svg>
+</article>
+<article class="t-files">
+<img loading="lazy" src="../assets/files.webp" width="800" height="518" alt="Das Nachrichtenfeld in Veyra mit einem Bild, einem PDF, einem Archiv, einem Lied und einem Video, bereit zum Senden.">
+<div><h3>Dateien auf dem eigenen PC behalten</h3><p>Ein Schalter genügt, und was du teilst, liegt auf deinem Computer statt auf dem Server der Community. Ein NAS, ein S3-Bucket oder WebDAV geht auch.</p><p>Du kannst den Zugriff später zurücknehmen. Wer schon eine Kopie gespeichert hat, behält sie.</p></div>
+</article>
+<article class="t-bots">
+<h3>Bots zum Selberschreiben</h3><p>Sie beantworten Slash-Befehle mit Karten, Knöpfen und Formularen. Ein Bot hört nur, was für ihn bestimmt ist, außer jemand lässt ihn mitlesen.</p>
+<div class="pick" id="tricks"></div>
+<div class="bot" id="bot" aria-live="polite"></div>
+</article>
+<article class="t-run">
+<h3>Deine Community, deine Regeln</h3><p>Rollen und Berechtigungen für jeden Kanal, Wortfilter, Timeouts und Bans, Meldungen, ein Audit-Log und eine Abriegelung für schlechte Tage. Neue Mitglieder können ein paar Fragen beantworten und ihre Rollen selbst wählen.</p>
+<ul class="roles"><li style="--c:#f0b232">Kapitän</li><li style="--c:#43b581">Crew</li><li style="--c:#5ca8f0">Gast</li></ul>
+<div class="self" id="self"></div>
+</article>
+<article class="t-more"><h3>Und die alltäglichen Dinge</h3>
+<ul class="wall"><li>Antworten</li><li>Reaktionen</li><li>Umfragen</li><li>Threads</li><li>Forenkanäle</li><li>Sprachnachrichten</li><li>Ankündigungskanäle</li><li>Bühnenkanäle</li><li>Suche</li><li>Posteingang für Erwähnungen</li><li>Geplante Nachrichten</li><li>Erinnerungen an jede Nachricht</li><li>Entwürfe</li><li>Rückgängig in jedem Textfeld</li><li>Gespeicherte Nachrichten</li><li>Weiterleiten</li><li>Angepinnte Nachrichten</li><li>Profile und Abzeichen</li><li>Sehen, welche Freunde im Sprachkanal sind</li><li>Nachrichtenanfragen</li><li>Gruppenbilder</li><li>Rechtschreibprüfung</li><li>Vorlesen</li><li>Hoher Kontrast</li><li>Größerer Text</li><li>Ganz mit der Tastatur bedienbar</li><li>Streamer-Modus</li><li>Webhooks</li><li>Community-Vorlagen</li><li>Neue Mitglieder freigeben</li><li>Ordner für Communitys</li><li>Deine Chats auf einem neuen Gerät</li><li>Daten exportieren oder löschen</li></ul></article>
+</div>
+</div>
+</section>
+
+<section class="amber" id="code">
+<div class="wrap">
+<div class="head">
+<h2>Rattle entscheidet, Rust erledigt die Arbeit</h2>
+<p>Veyra ist auch ein Experiment mit Rattle, einer neuen Forschungssprache von Anthropic. Sie sieht Rust sehr ähnlich, aber ihr Compiler kann einen mathematischen Beweis dafür prüfen, dass eine Funktion hält, was sie verspricht.</p>
+</div>
+<div class="pick asks" id="asks"></div>
+<div class="judge">
+<form id="rule">
+<h3 id="ask">Darf Jonah in #allgemein schreiben?</h3>
+<label><input type="checkbox" id="r-send" checked><i></i>Jonah darf hier Nachrichten senden</label>
+<label><input type="checkbox" id="r-time"><i></i>Jonah hat einen Timeout</label>
+<label><input type="checkbox" id="r-admin"><i></i>Jonah ist Admin</label>
+</form>
+<div class="verdict" id="verdict" aria-live="polite"><b>Ja</b><span>Jonah hat die Berechtigung und keinen Timeout.</span></div>
+</div>
+<p class="foot">In Veyra ist der Server in Rust geschrieben und stellt Rattle Fragen wie diese. Diese Demo bildet die Regel in JavaScript nach.</p>
+<div class="langs">
+<div>
+<h3>Rattle</h3>
+<p class="size">Rund 3.900 Zeilen, dazu 3.600 Zeilen Verträge und Beweise</p>
+<p>Vierzehn Regelwerke decken Berechtigungen, Rollen, Moderation, Sicherheit, Wortfilter, Nachrichten, Threads, Reaktionen, private Chats, Events, Bots, Sprache, Dateien und das Relay ab. Einiges von dem, was darüber bewiesen ist:</p>
+<ul>
+<li>Niemand kann eine Berechtigung vergeben, die er selbst nicht hat.</li>
+<li>Kein Bot kann jemals Admin werden.</li>
+<li>Eine Rolle, die man sich selbst nimmt, kann keine Moderationsrechte enthalten.</li>
+<li>Niemand prüft eine Meldung über sich selbst.</li>
+<li>Nur wer eine Nachricht geschrieben hat, kann sie bearbeiten.</li>
+<li>Niemand kann gegen Personen vorgehen, die gleich hoch oder höher stehen.</li>
+<li>Eine gelöschte Datei wird nie wieder verfügbar.</li>
+<li>Uploads können den Speicher nie über seine Grenze füllen.</li>
+</ul>
+</div>
+<div>
+<h3>Rust</h3>
+<p class="size">Rund 310.000 Zeilen</p>
+<p>Rust macht alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.</p>
+<p>Die Beweise gelten für die Regeln, nicht für diesen Teil. Der Rust-Code wird mit gewöhnlichen Tests geprüft.</p>
+<p>Rattle läuft vorerst nur auf Linux mit 64-Bit-Prozessoren von Intel und AMD. Server auf Windows verwenden eine Rust-Kopie derselben Regeln, und Tests vergleichen beide in Tausenden zufälliger Fälle.</p>
+<p><a href="https://github.com/anthropics/rattle">Rattle auf GitHub</a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="voyage" id="roadmap">
+<div class="sky" aria-hidden="true"><i></i><i></i><b></b></div>
+<div class="wrap">
+<div class="head mid">
+<h2>Die Reise bis hierher</h2>
+<p>Die Entwicklung begann am 20. Dezember 2026. Scrolle, um von der ersten Version bis heute zu segeln, und weiter zu dem, was kommt.</p>
+</div>
+<div class="route" id="route">
+<svg class="path" aria-hidden="true"><path class="plan"/><path class="done"/></svg>
+<svg class="ship" id="ship" aria-hidden="true"><use href="#boat"/></svg>
+<ol>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time datetime="2026-12-20">20. Dezember</time><h3>Land in Sicht</h3><p>Die erste lauffähige Version: Communitys, Kanäle und Textchat, mit in Rattle bewiesenen Regeln. Verschlüsselte private Chats folgten noch in derselben Nacht.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-21">21. Dezember, morgens</time><h3>Eine echte Desktop-App</h3><p>Eine native App in Rust mit Sprache, Video und Bildschirmübertragung, dann Threads, Foren, Umfragen, eigene Emojis und Moderation. Der Server wurde zu einem einzigen Programm mit Einrichtungsseite.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-21">21. Dezember, abends</time><h3>Deine Dateien, dein PC</h3><p>Speicher auf dem eigenen Computer, ein Relay, das deine IP-Adresse vor Leuten verbirgt, die deine Dateien öffnen, und bessere Sprachqualität.</p></div><svg class="extra whale" aria-hidden="true"><use href="#whale"/></svg></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-22">22. Dezember, morgens</time><h3>Verschlüsselte Anrufe und viel Feinschliff</h3><p>Ende-zu-Ende-verschlüsselte Anrufe in privaten Chats und Gruppen. Danach animierte Emojis, Sticker, ein Design-Editor, Sounds und eine Auswahl mit Vorschau beim Teilen des Bildschirms.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-22">22. Dezember, mittags</time><h3>GIFs, ein Posteingang und vieles mehr</h3><p>GIF-Suche mit KLIPY, Antworten und Reaktionen in privaten Chats, ein Posteingang für Erwähnungen, Weiterleiten, gespeicherte Nachrichten, Wortfilter und Bedienung mit der Tastatur.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-22">22. Dezember, nachmittags</time><h3>Eine neue Anrufansicht</h3><p>Anrufe bekamen ein neues Aussehen mit dem Chat daneben. Dazu Textformatierung, Nachrichtenanfragen, Code und Dokumente direkt in der App, größerer Text und hoher Kontrast und eine aufgeräumtere Server-App.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-stage"/></svg><div class="card"><time datetime="2026-12-22">22. Dezember, abends</time><h3>Profile, Events und besserer Klang</h3><p>Profile mit Abzeichen, Events mit Erinnerung, Geräuschentfernung auf dem eigenen Computer, flüssigere Bildschirmübertragung, Meldungen und Abriegelung, Rollen zum Selberwählen und zwei neue Designs.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, nachts</time><h3>Schlösser, Bots und ein Soundboard</h3><p>Ende-zu-Ende-verschlüsselte Anrufe in Communitys, verschwindende Nachrichten, Fotos ohne versteckte Angaben, Bots mit Slash-Befehlen, ein Soundboard, verschlüsselte Server-Backups und ein Installationsprogramm.</p></div><svg class="extra whale" aria-hidden="true"><use href="#whale"/></svg></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, morgens</time><h3>Bühnen, zuverlässigere Chats und Hilfe</h3><p>Bühnenkanäle, Ankündigungen zum Folgen, Beitrittsanfragen, private Nachrichten, die bei einem Serverausfall einen anderen Weg finden, mehr Werkzeuge für Serverbetreiber und ein Hilfebereich auf Englisch und Deutsch.</p></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Tests und Feinschliff</h3><ul><li>Neueste Funktionen auf Windows und Linux testen</li><li>Anrufe, Bots und Server-Backups verfeinern</li><li>Verschlüsselte Textkanäle für Communitys entwerfen</li><li>Die App ins Deutsche übersetzen</li></ul></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Als Nächstes in Sicht</time><h3>Anrufe über Netzgrenzen hinweg</h3><p>Zuverlässige Anrufe zwischen verschiedenen Heimnetzen und weniger Speicherverbrauch unter Windows.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Weiter draußen</time><h3>Verschlüsselte Textkanäle</h3><p>Ende-zu-Ende-Verschlüsselung für die Textkanäle von Communitys und eine Oberfläche in weiteren Sprachen.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>Der Hafen</time><h3>Ein erster öffentlicher Download</h3><p>Das Installationsprogramm und signierte Updates sind fertig gebaut. Ein Termin steht noch nicht fest.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Jenseits der Karte</time><h3>Mac und Handys</h3><p>macOS ist noch nicht getestet. Apps fürs Handy sind in Überlegung.</p></div></li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="shore">
+<div class="wrap">
+<h2>Noch ganz am Anfang</h2>
+<p>Veyra ist experimentell. Niemand außerhalb des Projekts hat die Sicherheit geprüft, verlass dich also noch bei nichts Vertraulichem darauf. App und Server laufen auf Windows und Linux, und der Quellcode ist noch nicht öffentlich.</p>
+</div>
+<div class="sea" aria-hidden="true"><i class="wave w1"></i><i class="wave w2"></i><i class="wave w3"></i></div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p>Veyra ist ein unabhängiges Projekt von <a href="https://github.com/Nowalski">Nowalski</a>.</p>
+<ul><li><a href="#servers">Server</a></li><li><a href="#private">Private Chats</a></li><li><a href="#features">Funktionen</a></li><li><a href="#code">Rattle und Rust</a></li><li><a href="#roadmap">Fahrplan</a></li><li><a href="help/">Hilfe</a></li></ul>
+<button type="button" id="still" aria-pressed="false">Animationen anhalten</button>
+<p>Hier gibt es keine Cookies und keine Tracker. Gehostet auf GitHub Pages. Die gezeigten Personen und Communitys sind erfunden.</p>
+</div>
+</footer>
+<script src="words.js"></script>
+<script src="../site.js"></script>
+</body>
+</html>

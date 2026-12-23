@@ -11,6 +11,8 @@
 <meta property="og:url" content="https://nowalski.github.io/veyra-site/help/">
 <meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share.png">
 <meta name="theme-color" content="#17174d">
+<link rel="alternate" hreflang="en" href="https://nowalski.github.io/veyra-site/help/">
+<link rel="alternate" hreflang="de" href="https://nowalski.github.io/veyra-site/de/help/">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="help.css">
@@ -58,6 +60,10 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <path d="M176 40h3v84h-3z" fill="#7a4b52"/><path class="flag" d="M179 42c12-6 18 6 32 0v20c-14 6-20-6-32 0Z" fill="#ff7d92"/>
 <path d="M170 140h62v5h-62zM182 145h4v20h-4zM216 145h4v20h-4z" fill="#8c5a4e"/>
 </symbol>
+<symbol id="isle-wild" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="70" y="62" width="46" height="74"/><use href="#tree" x="112" y="76" width="36" height="58"/><use href="#tree" x="150" y="90" width="26" height="42"/>
+</symbol>
+
 <symbol id="isle-light" viewBox="0 0 240 200">
 <use href="#ground"/><use href="#tree" x="156" y="74" width="36" height="60"/>
 <path d="M102 126l7-78h26l7 78Z" fill="#fff"/><path d="M124 48h11l7 78h-14Z" fill="#cfcff5"/>
@@ -102,6 +108,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <input id="q" type="search" autocomplete="off" placeholder="Search the help" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><kbd>/</kbd>
 <div id="hits" role="listbox" aria-label="Results" hidden></div>
 </form>
+<div class="tongue" role="group" aria-label="Language"><b aria-label="English, selected">EN</b><a href="../de/help/" lang="de" hreflang="de" aria-label="Deutsch">DE</a></div>
 <button type="button" class="lamp" id="lamp" aria-pressed="false" aria-label="Night"><i></i></button>
 </header>
 
@@ -110,7 +117,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <svg class="view" viewBox="0 0 1440 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
 <g class="stars" fill="#fff"><circle cx="958" cy="164" r="1.4"/><circle cx="557" cy="43" r="1"/><circle cx="1395" cy="9" r="1.4"/><circle cx="1039" cy="126" r="2"/><circle cx="175" cy="93" r="2"/><circle cx="1272" cy="187" r="1"/><circle cx="786" cy="51" r="2"/><circle cx="935" cy="193" r="1.4"/><circle cx="331" cy="51" r="1"/><circle cx="115" cy="36" r="1"/><circle cx="1046" cy="231" r="2"/><circle cx="139" cy="206" r="2"/><circle cx="795" cy="210" r="2"/><circle cx="218" cy="243" r="1.4"/><circle cx="429" cy="180" r="1"/><circle cx="873" cy="235" r="1"/><circle cx="556" cy="241" r="1"/><circle cx="822" cy="79" r="1.4"/><circle cx="98" cy="59" r="2"/><circle cx="20" cy="233" r="1.4"/><circle cx="122" cy="237" r="1.4"/><circle cx="1017" cy="43" r="1"/><circle cx="494" cy="116" r="2"/><circle cx="239" cy="160" r="1"/><circle cx="258" cy="203" r="2"/><circle cx="414" cy="237" r="1"/><circle cx="686" cy="10" r="1"/><circle cx="282" cy="146" r="1"/><circle cx="1035" cy="29" r="2"/><circle cx="1027" cy="145" r="1"/><circle cx="870" cy="25" r="1.4"/><circle cx="403" cy="171" r="1"/><circle cx="1197" cy="45" r="1"/><circle cx="1257" cy="192" r="1"/><circle cx="120" cy="77" r="2"/><circle cx="1409" cy="163" r="1"/><circle cx="559" cy="196" r="2"/><circle cx="80" cy="39" r="2"/><circle cx="834" cy="239" r="1"/><circle cx="341" cy="164" r="2"/><circle cx="98" cy="196" r="1.4"/><circle cx="1390" cy="141" r="2"/><circle cx="1167" cy="206" r="2"/><circle cx="187" cy="230" r="1.4"/><circle cx="235" cy="229" r="2"/><circle cx="758" cy="123" r="1"/><circle cx="833" cy="58" r="2"/><circle cx="47" cy="105" r="2"/><circle cx="683" cy="8" r="1.4"/><circle cx="238" cy="62" r="1"/><circle cx="919" cy="77" r="1.4"/><circle cx="191" cy="86" r="2"/><circle cx="593" cy="34" r="2"/><circle cx="122" cy="14" r="1.4"/><circle cx="1157" cy="214" r="1.4"/><circle cx="1028" cy="96" r="2"/><circle cx="518" cy="152" r="2"/><circle cx="145" cy="116" r="2"/><circle cx="482" cy="32" r="1.4"/><circle cx="1054" cy="103" r="2"/></g>
 <g class="beam"><path d="M1202 156L300 20V300Z" fill="url(#b-left)" opacity=".5"/><path d="M1202 156L300 100V236Z" fill="url(#b-left)" opacity=".6"/></g>
-<use href="#isle-light" x="1010" y="92" width="386" height="322"/><use href="#boat" class="sway" x="806" y="300" width="86" height="86"/>
+<use href="#isle-light" x="1010" y="92" width="386" height="322"/><use href="#boat" class="sway" x="884" y="300" width="86" height="86"/>
 <path class="swell" d="M-160 366q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V460H-160Z" fill="#4a4ad4"/><path class="swell back" d="M-160 398q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V460H-160Z" fill="var(--page)"/>
 </svg>
 <div class="ask"><h1>How can we help?</h1><p>Short guides for using Veyra and for running your own server.</p><div id="slot"></div>
@@ -118,11 +125,13 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 </div>
 <div class="wrap">
 <div class="cards">
-<section><svg aria-hidden="true"><use href="#isle-camp"/></svg><h2>First steps</h2><p>Set up Veyra and find your way around</p><ul><li><a href="#start">Get started</a></li><li><a href="#join">Join a community</a></li><li><a href="#messages">Write and find messages</a></li><li><a href="#notifications">Notifications</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-camp"/></svg><h2>First steps</h2><p>Set up Veyra and find your way around</p><ul><li><a href="#start">Get started</a></li><li><a href="#join">Join a community</a></li><li><a href="#messages">Write and find messages</a></li><li><a href="#inbox">Inbox, saved messages and favourites</a></li><li><a href="#notifications">Notifications</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-wild"/></svg><h2>Make it yours</h2><p>Your profile, colours and text size</p><ul><li><a href="#profile">Your profile and status</a></li><li><a href="#look">Appearance and accessibility</a></li></ul></section>
 <section><svg aria-hidden="true"><use href="#isle-family"/></svg><h2>Private chats and safety</h2><p>Who can read what, and who can reach you</p><ul><li><a href="#private-chats">Private chats and friends</a></li><li><a href="#encryption">What encryption covers</a></li><li><a href="#safety">Blocking and reporting</a></li></ul></section>
-<section><svg aria-hidden="true"><use href="#isle-stage"/></svg><h2>Calls and sharing</h2><p>Voice, camera, screen and sound</p><ul><li><a href="#calls">Voice and video calls</a></li><li><a href="#screen-share">Share your screen</a></li><li><a href="#microphone">Microphone and sound</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-stage"/></svg><h2>Calls and sharing</h2><p>Voice, camera, screen and files</p><ul><li><a href="#calls">Voice and video calls</a></li><li><a href="#screen-share">Share your screen</a></li><li><a href="#microphone">Microphone and sound</a></li><li><a href="#own-files">Keep files on your own PC</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-club"/></svg><h2>Do things together</h2><p>Topics, votes and plans</p><ul><li><a href="#threads">Threads, forums and polls</a></li><li><a href="#events">Plan an event</a></li></ul></section>
 <section><svg aria-hidden="true"><use href="#isle-light"/></svg><h2>Your account</h2><p>Keep it safe and take it with you</p><ul><li><a href="#backup">Back up your account</a></li><li><a href="#new-device">Use Veyra on another device</a></li><li><a href="#your-data">Export or delete your data</a></li></ul></section>
-<section><svg aria-hidden="true"><use href="#isle-owls"/></svg><h2>Run a community</h2><p>Roles, rules, bots and moderation</p><ul><li><a href="#create">Create a community</a></li><li><a href="#moderate">Moderate a community</a></li><li><a href="#bots">Bots and slash commands</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-owls"/></svg><h2>Run a community</h2><p>Roles, rules, bots and moderation</p><ul><li><a href="#create">Create a community</a></li><li><a href="#roles">Roles and permissions</a></li><li><a href="#customise">Emoji, sounds and webhooks</a></li><li><a href="#moderate">Moderate a community</a></li><li><a href="#bots">Bots and slash commands</a></li></ul></section>
 <section><svg aria-hidden="true"><use href="#isle-harbour"/></svg><h2>Host a server</h2><p>Your own server, on Windows or Linux</p><ul><li><a href="#host-windows">Host on Windows</a></li><li><a href="#host-linux">Host on Linux</a></li><li><a href="#reach">Help friends reach your server</a></li><li><a href="#server-care">Back up and look after a server</a></li></ul></section>
 </div>
 <ul class="quick"><li><a href="#shortcuts"><b>Keyboard shortcuts</b><span>Every key on one page</span></a></li><li><a href="#fix"><b>Solve a problem</b><span>Common messages and what to do</span></a></li><li><a href="#words"><b>Words explained</b><span>From CGNAT to storage node</span></a></li></ul>
@@ -130,7 +139,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 </div>
 
 <div class="book" id="book">
-<nav class="side" id="side" aria-label="Help topics"><button type="button" id="menu" aria-expanded="false" aria-controls="topics">All topics</button><div id="topics"><h2>First steps</h2><ul><li><a href="#start">Get started</a></li><li><a href="#join">Join a community</a></li><li><a href="#messages">Write and find messages</a></li><li><a href="#notifications">Notifications</a></li></ul><h2>Private chats and safety</h2><ul><li><a href="#private-chats">Private chats and friends</a></li><li><a href="#encryption">What encryption covers</a></li><li><a href="#safety">Blocking and reporting</a></li></ul><h2>Calls and sharing</h2><ul><li><a href="#calls">Voice and video calls</a></li><li><a href="#screen-share">Share your screen</a></li><li><a href="#microphone">Microphone and sound</a></li></ul><h2>Your account</h2><ul><li><a href="#backup">Back up your account</a></li><li><a href="#new-device">Use Veyra on another device</a></li><li><a href="#your-data">Export or delete your data</a></li></ul><h2>Run a community</h2><ul><li><a href="#create">Create a community</a></li><li><a href="#moderate">Moderate a community</a></li><li><a href="#bots">Bots and slash commands</a></li></ul><h2>Host a server</h2><ul><li><a href="#host-windows">Host on Windows</a></li><li><a href="#host-linux">Host on Linux</a></li><li><a href="#reach">Help friends reach your server</a></li><li><a href="#server-care">Back up and look after a server</a></li></ul><h2>Look it up</h2><ul><li><a href="#shortcuts">Keyboard shortcuts</a></li><li><a href="#fix">Solve a problem</a></li><li><a href="#words">Words explained</a></li></ul></div></nav>
+<nav class="side" id="side" aria-label="Help topics"><button type="button" id="menu" aria-expanded="false" aria-controls="topics">All topics</button><div id="topics"><h2>First steps</h2><ul><li><a href="#start">Get started</a></li><li><a href="#join">Join a community</a></li><li><a href="#messages">Write and find messages</a></li><li><a href="#inbox">Inbox, saved messages and favourites</a></li><li><a href="#notifications">Notifications</a></li></ul><h2>Make it yours</h2><ul><li><a href="#profile">Your profile and status</a></li><li><a href="#look">Appearance and accessibility</a></li></ul><h2>Private chats and safety</h2><ul><li><a href="#private-chats">Private chats and friends</a></li><li><a href="#encryption">What encryption covers</a></li><li><a href="#safety">Blocking and reporting</a></li></ul><h2>Calls and sharing</h2><ul><li><a href="#calls">Voice and video calls</a></li><li><a href="#screen-share">Share your screen</a></li><li><a href="#microphone">Microphone and sound</a></li><li><a href="#own-files">Keep files on your own PC</a></li></ul><h2>Do things together</h2><ul><li><a href="#threads">Threads, forums and polls</a></li><li><a href="#events">Plan an event</a></li></ul><h2>Your account</h2><ul><li><a href="#backup">Back up your account</a></li><li><a href="#new-device">Use Veyra on another device</a></li><li><a href="#your-data">Export or delete your data</a></li></ul><h2>Run a community</h2><ul><li><a href="#create">Create a community</a></li><li><a href="#roles">Roles and permissions</a></li><li><a href="#customise">Emoji, sounds and webhooks</a></li><li><a href="#moderate">Moderate a community</a></li><li><a href="#bots">Bots and slash commands</a></li></ul><h2>Host a server</h2><ul><li><a href="#host-windows">Host on Windows</a></li><li><a href="#host-linux">Host on Linux</a></li><li><a href="#reach">Help friends reach your server</a></li><li><a href="#server-care">Back up and look after a server</a></li></ul><h2>Look it up</h2><ul><li><a href="#shortcuts">Keyboard shortcuts</a></li><li><a href="#fix">Solve a problem</a></li><li><a href="#words">Words explained</a></li></ul></div></nav>
 <main id="content" tabindex="-1">
 <p class="crumbs" id="crumbs"></p>
 <article id="start" data-keys="install download setup begin new smartscreen windows linux update">
@@ -176,6 +185,22 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <h2 id="messages-search">Search</h2>
 <p><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>F</kbd></span> searches the messages. In private chats the search looks only at what is stored on your device.</p>
 </article>
+<article id="inbox" data-keys="mentions unread saved bookmark later folder pin favorite">
+<h1>Inbox, saved messages and favourites</h1>
+<p class="lead">Find what you missed, and keep what you want to see again.</p>
+<h2 id="inbox-open">The inbox</h2>
+<p>Open <b>Inbox</b> at the top of the window. It has four parts:</p>
+<ul><li><b>Mentions</b> lists messages that mention or answer you, from all your communities.</li><li><b>Unread</b> shows channels and private chats with new messages. You can mark one or all of them as read.</li><li><b>Saved</b> holds the messages you kept.</li><li><b>Later</b> holds your scheduled messages and reminders.</li></ul>
+<h2 id="inbox-save">Save a message</h2>
+<p>Right-click a message and choose <b>Save message</b>. Only you see your list, and it follows you to your other devices, encrypted.</p>
+<p>To keep a picture, video or sound, choose <b>Keep in Saved media</b>. You find it next to the emoji when you write.</p>
+<h2 id="inbox-favourites">Favourites</h2>
+<p>Right-click a channel, thread or private chat and choose <b>Add to favourites</b>. Favourites from all your communities stand together above the channel list. Drag them to change the order, or sort them into groups.</p>
+<h2 id="inbox-folders">Folders for communities</h2>
+<p>Drag one community onto another in the bar on the left to make a folder. Right-click the folder for its name and settings.</p>
+<h2 id="inbox-pins">Pinned messages</h2>
+<p>Pins are for everyone in a channel or chat. Choose <b>Pin message</b> in a message's menu. In a community you need the permission for it.</p>
+</article>
 <article id="notifications" data-keys="mute quiet sound silent ping mention dnd">
 <h1>Notifications</h1>
 <p class="lead">Choose what may interrupt you, everywhere or for a single channel.</p>
@@ -190,6 +215,37 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>Switch off <b>Show message text in notifications</b> under <b>Privacy &amp; safety</b>. A notification then shows only who wrote. <b>Streamer mode</b> does this for you while you share your screen.</p>
 <h2 id="notifications-words">Be told about more</h2>
 <p>Under <b>App behaviour</b> you can add <b>Words that notify me</b> and switch on <b>Tell me when a friend comes online</b>.</p>
+</article>
+<article id="profile" data-keys="avatar picture photo banner bio nickname pronouns badge online idle invisible">
+<h1>Your profile and status</h1>
+<p class="lead">Choose how others see you, everywhere or in a single community.</p>
+<h2 id="profile-edit">Edit your profile</h2>
+<p>Open <b>Settings</b>, then <b>Profile</b>. You can change your <b>Display name</b>, picture and banner, your pronouns and <b>About me</b>.</p>
+<h2 id="profile-community">Look different in one community</h2>
+<p>Under <b>Profile per community</b> you can use another picture, banner, text and pronouns in one place. Anything you leave empty follows your main profile. Your nickname there is in the community's menu.</p>
+<h2 id="profile-status">Set your status</h2>
+<p>Choose <b>Online</b>, <b>Idle</b>, <b>Do not disturb</b> or <b>Invisible</b>, and add a few words of your own with <b>Set custom status</b>. It can clear itself after a time you pick.</p>
+<h2 id="profile-connections">Add a website or GitHub account</h2>
+<ol class="steps"><li>Under <b>Connections</b>, choose <b>Website</b> or <b>GitHub</b>.</li><li>Put the line that Veyra shows you on your page or in your GitHub bio.</li><li>Press <b>Check and add</b>.</li></ol>
+<p>A tick on your profile then shows that the page is really yours. Checking asks that site, which sees your network address.</p>
+<h2 id="profile-badges">Badges and mutual friends</h2>
+<p>Badges show things such as how long you have been in a community, or that you run a server. You can hide them under <b>Privacy &amp; safety</b>. Mutual friends appear only when both of you switched that on.</p>
+</article>
+<article id="look" data-keys="theme dark light color font zoom contrast accessibility motion spelling">
+<h1>Appearance and accessibility</h1>
+<p class="lead">Change colours, text size and motion until Veyra is comfortable for you.</p>
+<h2 id="look-theme">Themes and colours</h2>
+<p>Open <b>Settings</b>, then <b>Appearance</b>. Pick a <b>Theme</b> and an <b>Accent colour</b>. <b>Match my computer</b> switches between light and dark together with your system.</p>
+<p><b>New theme</b> opens an editor for your own colours. A theme is a small file that you can export and give to friends.</p>
+<h2 id="look-space">More or fewer messages on the screen</h2>
+<p><b>Density</b> moves rows closer together or further apart. Under <b>Message display</b>, <b>Compact</b> shows one line per message, without pictures.</p>
+<h2 id="look-read">Easier to read</h2>
+<p>These settings are under <b>Accessibility</b>:</p>
+<div class="table"><table><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody><tr><td><b>Zoom</b></td><td>Makes everything in the window larger or smaller</td></tr><tr><td><b>Chat font size</b></td><td>Changes only the text of messages</td></tr><tr><td><b>High contrast</b></td><td>Brighter text and clearer lines</td></tr><tr><td><b>Colour strength</b></td><td>Softens strong colours</td></tr><tr><td><b>Underline links</b></td><td>Shows links without relying on colour</td></tr><tr><td><b>Motion</b></td><td><b>Reduce motion</b> stops things from sliding and fading</td></tr><tr><td><b>Clock</b> and <b>Dates</b></td><td>12 or 24 hours, and the order of day and month</td></tr></tbody></table></div>
+<h2 id="look-aloud">Have a message read aloud</h2>
+<p>Choose <b>Read aloud</b> in a message's menu. Veyra uses the voices of your system. For screen readers, see <a href="#shortcuts-readers">Screen readers</a>.</p>
+<h2 id="look-spell">Spell check</h2>
+<p>Veyra underlines misspelled words in the message box. Right-click one for suggestions or to add it to your own words. The check runs on your computer.</p>
 </article>
 <article id="private-chats" data-keys="dm direct message friend group request safety number verify disappearing">
 <h1>Private chats and friends</h1>
@@ -285,6 +341,45 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <h2 id="microphone-level">If your words are cut off</h2>
 <p>Switch off <b>Automatically determine input sensitivity</b> and lower the level yourself until quiet speech comes through.</p>
 </article>
+<article id="own-files" data-keys="storage nas s3 webdav upload share folder revoke relay ip address">
+<h1>Keep files on your own PC</h1>
+<p class="lead">With your own storage, the files you send stay on your computer instead of the community's server.</p>
+<h2 id="own-files-on">Switch it on</h2>
+<ol class="steps"><li>Open <b>Settings</b>, then <b>My storage</b>, and switch on <b>Store my files on this PC</b>.</li><li>Choose a folder and how much space you want to offer. A second disk, a USB drive or a network folder works too.</li><li>Look at the check <b>Can other people open the files on this PC?</b> It tells you if something is missing.</li></ol>
+<p>Leave <b>Use My storage for new uploads</b> on, and what you send from now on is kept there.</p>
+<h2 id="own-files-way">Who sees your address</h2>
+<p><b>How others reach this PC</b> offers three ways:</p>
+<ul><li><b>Automatic</b> uses a privacy relay when one of your communities offers one. Without one, people connect to your computer directly.</li><li><b>Privacy relay only</b> never shows anyone your computer's address.</li><li><b>Direct only</b> lets people connect to your computer. They can see its internet address.</li></ul>
+<h2 id="own-files-off">When your computer is off</h2>
+<p>Others see <b>Storage node offline</b> instead of the file until your computer is back. For new files, <b>If my storage is off, send through the community instead</b> helps out.</p>
+<h2 id="own-files-stop">Stop sharing a file</h2>
+<p><b>Revoke</b> ends the access for the places you shared a file with, and <b>Delete everywhere</b> also removes the original. People who already saved a copy keep it.</p>
+<h2 id="own-files-other">Use a NAS or a server instead</h2>
+<p>If you run Veyra Server on another computer, turn on <b>Personal storage node</b> there and copy its pairing link. In <b>My storage</b>, open <b>Advanced</b> and paste it under <b>Use storage on another computer of mine</b>. The server can also keep the files in an S3 bucket or on WebDAV.</p>
+</article>
+<article id="threads" data-keys="thread forum post tag poll vote topic archive">
+<h1>Threads, forums and polls</h1>
+<p class="lead">Give a topic its own place, or let everyone vote.</p>
+<h2 id="threads-start">Start a thread</h2>
+<p>Right-click a message and choose <b>Create thread</b>, or press <b>Threads</b> at the top of a channel. A <b>Private thread</b> is only for people you invite and for moderators.</p>
+<p><b>Follow thread</b> keeps it under its channel in the list and tells you about new messages. A quiet thread is archived after a while. Writing in it brings it back.</p>
+<h2 id="threads-forum">Forum channels</h2>
+<p>In a forum, every topic is a post of its own. Press <b>New post</b>, give it a title, write the first message and add tags if you like. You can search the posts, filter them by tag and change the order.</p>
+<h2 id="threads-poll">Polls</h2>
+<ol class="steps"><li>Open the <b>[+]</b> menu beside the message box and choose <b>Create a poll</b>.</li><li>Write the question and the answers.</li><li>Choose how long it runs and whether people may pick more than one answer.</li></ol>
+<p>Votes are not anonymous. Anyone in the channel can see who voted for what. Polls work in private chats too.</p>
+</article>
+<article id="events" data-keys="calendar meeting date time remind schedule game night">
+<h1>Plan an event</h1>
+<p class="lead">Plan a game night, a stream or a meeting, and see who is interested.</p>
+<h2 id="events-create">Create an event</h2>
+<ol class="steps"><li>Open <b>Events</b> in the community and press <b>Create event</b>. You need the <b>Manage events</b> permission.</li><li>Give it a name, a start and an end.</li><li>Choose a voice channel, or <b>Somewhere else</b> for a place or a link.</li><li>If you like, add a description, a cover picture and how often it repeats. Then save.</li></ol>
+<p>Everyone sees the time in their own time zone. An event in a private channel is shown only to people who can see that channel.</p>
+<h2 id="events-join">Say that you're interested</h2>
+<p>Press <b>Interested</b> on the event. Under <b>Remind me</b> you choose when your computer reminds you. Veyra has to be running for that.</p>
+<h2 id="events-share">Share or cancel it</h2>
+<p><b>Share event</b> posts it in a channel as a card. Whoever may manage events can edit it, end it early with <b>End now</b> or cancel it.</p>
+</article>
 <article id="backup" data-keys="export save lost recover password restore key">
 <h1>Back up your account</h1>
 <p class="lead">If you lose all your devices and have no backup, your account is gone. A backup takes a minute.</p>
@@ -333,6 +428,36 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>A community is reachable while its server is running. If you turn that computer off, people can't open the community until it is back. Veyra reconnects by itself then. For a community that should always be there, use a computer that stays on or a small rented server.</p>
 <h2 id="create-first">Good first steps</h2>
 <ul><li>Create a few roles, and use <b>View as role</b> to check what they can see.</li><li>Write rules under <b>Rules screen</b>.</li><li>Prepare a welcome guide and questions under <b>Joining</b>.</li><li>Set up <a href="#server-care">automatic backups</a> for the server.</li></ul>
+</article>
+<article id="roles" data-keys="permission admin rights colour private channel hierarchy">
+<h1>Roles and permissions</h1>
+<p class="lead">Roles decide what people may do. Everyone has the role @everyone, and you can add as many as you need.</p>
+<h2 id="roles-create">Create and give a role</h2>
+<ol class="steps"><li>Open <b>Community settings</b>, then <b>Roles</b>, and create a role with a name and a colour.</li><li>Switch on what it may do.</li><li>Give it to people under <b>Members</b>, or right-click a person.</li></ol>
+<p>The order matters. You can only change roles and people below your own highest role, and you can't give a permission you don't have. Drag roles to reorder them.</p>
+<h2 id="roles-important">Permissions to think about</h2>
+<div class="table"><table><thead><tr><th>Permission</th><th>What it allows</th></tr></thead><tbody><tr><td><b>Administrator</b></td><td>Everything, in every channel. Give it only to people you trust completely</td></tr><tr><td><b>Manage roles</b></td><td>Create and change roles below their own</td></tr><tr><td><b>Manage messages</b></td><td>Delete and pin what others wrote</td></tr><tr><td><b>Manage channels</b></td><td>Create, change and delete channels</td></tr><tr><td><b>Kick members</b>, <b>Ban members</b>, <b>Timeout members</b></td><td>Act on people below them</td></tr><tr><td><b>Mention @everyone</b></td><td>Notify every member at once</td></tr></tbody></table></div>
+<h2 id="roles-channel">Different rules for one channel</h2>
+<p>Under <b>Channels</b> you can allow or refuse a permission for a role in one channel. For a channel that only some people see, switch on <b>Private channel</b> when you create it.</p>
+<h2 id="roles-check">Check your work</h2>
+<p><b>View as role</b> shows the community the way someone with that role sees it.</p>
+<h2 id="roles-pick">Let people pick their own</h2>
+<p>Under <b>Joining</b> you choose roles that members can take themselves, for example for games or languages. They find them under <b>Channels &amp; roles</b>. A role with moderator powers can't be offered there.</p>
+</article>
+<article id="customise" data-keys="emoji sticker sound soundboard webhook github template entrance upload">
+<h1>Emoji, sounds and webhooks</h1>
+<p class="lead">Add your own emoji and sounds, and let other services post into a channel.</p>
+<h2 id="customise-emoji">Emoji and stickers</h2>
+<ol class="steps"><li>Open <b>Community settings</b>, then <b>Emoji</b>.</li><li>Press <b>Choose image</b> or drop a picture on the window. An emoji can have up to 256 KB and may be animated.</li><li>Give it a name and press <b>Upload emoji</b>.</li></ol>
+<p>Members can use it as <code>:name:</code>, also in other communities that allow it.</p>
+<h2 id="customise-sounds">Sounds</h2>
+<p>Under <b>Soundboard</b>, press <b>Add a sound</b> and choose a file of up to 10 MB. Trim it to 5 seconds or less, and give it a name and an emoji. A community holds up to 48 sounds. <b>Add the starter sounds</b> gives you a few to begin with.</p>
+<p><b>Let members have an entrance sound</b> allows people to be announced with a sound when they join a voice channel.</p>
+<h2 id="customise-webhooks">Webhooks</h2>
+<p>A webhook is an address that lets another service, such as GitHub, post into a channel. Create one under <b>Webhooks</b> with <b>New webhook</b> and paste the address into the other service.</p>
+<p class="note care">Whoever knows the address can post in that channel. If it got out, press <b>New address</b>.</p>
+<h2 id="customise-template">Use a community as a template</h2>
+<p><b>Save as template</b> on the <b>Overview</b> page writes roles, channels and who may see them into a file. Members and messages are not included. To use it, choose <b>Create from a template</b> when you create a community.</p>
 </article>
 <article id="moderate" data-keys="ban kick timeout roles permissions automod raid lockdown admin audit">
 <h1>Moderate a community</h1>

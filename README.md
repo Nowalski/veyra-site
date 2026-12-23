@@ -1,6 +1,14 @@
 # Veyra website
 
-The public page for Veyra, a chat app in development. One static page without a build step: `index.html`, `style.css` and `site.js`. Pushing to `main` updates the site.
+The public page for Veyra, a chat app in development. Static pages without a build step: `index.html`, `style.css` and `site.js`, and the same in German under `de/`. Pushing to `main` updates the site.
+
+## German
+
+The pages in `de/` are written by a script from the English ones and the texts in `tools/de.txt`. Never change them by hand. After any change to the English pages or to a text in a script:
+
+    python3 tools/german.py
+
+It lists every text that has no German version yet and writes nothing until `tools/de.txt` has them all. In the scripts, a text people see goes through `t('…')`.
 
 ## Moving the roadmap along
 
@@ -22,6 +30,6 @@ Everything that moves has to stop with the pause button and with reduced motion,
 - To add an article, write an `<article id="...">` and link it in `#topics` (the list at the side, which also sets the order) and in one of the front page's cards.
 - Every `<h2>`, `<details>` and glossary entry needs its own `id`. Search and links use it.
 - `data-keys` holds other words people may search for.
-- The names in bold are the labels in the app. Check them when the app changes, and update the version date in the footer.
+- The names in bold are the labels in the app, in both languages. Check them when the app changes, and update the version date in the footer.
 
 Fonts: Gabarito and Inter, both under the SIL Open Font License (see `assets/`).
