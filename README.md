@@ -15,4 +15,13 @@ The stops are the list items in `#route` in `index.html`. When something ships, 
 
 Everything that moves has to stop with the pause button and with reduced motion, and the text has to be readable without scripts.
 
+## Help section
+
+`help/` is one page with every article in it: `index.html` has the text, `help.js` shows one article at a time and searches all of them. The Veyra app opens `help/`, so that address and the `id` of each article have to stay the same.
+
+- To add an article, write an `<article id="...">` and link it in `#topics` (the list at the side, which also sets the order) and in one of the front page's cards.
+- Every `<h2>`, `<details>` and glossary entry needs its own `id`. Search and links use it.
+- `data-keys` holds other words people may search for.
+- The names in bold are the labels in the app. Check them when the app changes, and update the version date in the footer.
+
 Fonts: Gabarito and Inter, both under the SIL Open Font License (see `assets/`).

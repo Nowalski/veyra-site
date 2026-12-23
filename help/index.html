@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veyra Help</title>
+<meta name="description" content="Help for Veyra: joining a community, private chats, calls, backups, and running your own server.">
+<meta property="og:title" content="Veyra Help">
+<meta property="og:description" content="Short guides for using Veyra and running your own server.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nowalski.github.io/veyra-site/help/">
+<meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share.png">
+<meta name="theme-color" content="#17174d">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="help.css">
+<script>
+// Set before the first paint, so the page doesn't flash.
+document.documentElement.classList.add('js');
+if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('night');
+if (location.hash.length > 1) document.documentElement.classList.add('reading');
+</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="ground" viewBox="0 0 240 200">
+<ellipse cx="120" cy="166" rx="116" ry="12" fill="#fff" opacity=".22"/>
+<path d="M12 164C28 141 70 131 120 131s92 10 108 33Z" fill="#f6d3a0"/>
+<path d="M136 131.500c46 2 78 12 92 32.500h-66c2-14-8-26-26-32.500Z" fill="#dba978"/>
+<path d="M32 151c16-24 50-34 90-34s72 10 88 34c-44-8-134-8-178 0Z" fill="#4cc596"/>
+<path d="M140 118c36 3 58 13 70 33-14-2.500-32-4.500-50-5.500 0-10-6-20-20-27.500Z" fill="#2c9a78"/>
+</symbol>
+<symbol id="tree" viewBox="0 0 40 70">
+<path d="M18 40h5v28h-5z" fill="#7a4b52"/><circle cx="20" cy="25" r="18" fill="#37b083"/><path d="M24 7.500a18 18 0 0 1-4 35.500c10-8 12-24 4-35.500Z" fill="#23836a"/>
+</symbol>
+<symbol id="isle-owls" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="44" y="78" width="34" height="58"/>
+<path d="M92 34h58v92H92z" fill="#6f6ff0"/><path d="M128 34h22v92h-22z" fill="#4a4ac2"/>
+<path d="M86 26h70v12H86z" fill="#2f2f8f"/>
+<path d="M119 4h4v24h-4z" fill="#2f2f8f"/><circle cx="121" cy="5" r="5" class="beacon"/>
+<g fill="var(--lit,#ffd257)"><path d="M100 48h12v12h-12zM100 70h12v12h-12zM100 92h12v12h-12zM132 48h12v12h-12zM132 92h12v12h-12z"/></g>
+<path d="M132 70h12v12h-12z" fill="#38389c"/>
+<path d="M156 104h36v24h-36z" fill="#ff8fab"/><path d="M178 104h14v24h-14z" fill="#d9628a"/><path d="M151 98h46v8h-46z" fill="#fff"/><path d="M162 111h11v9h-11z" fill="var(--lit,#ffd257)"/>
+</symbol>
+<symbol id="isle-family" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="160" y="68" width="42" height="68"/><use href="#tree" x="48" y="90" width="26" height="44"/>
+<path d="M130 46h12v26h-12z" fill="#b84d6d"/>
+<path d="M82 80h68v48H82z" fill="#fff4e2"/><path d="M124 80h26v48h-26z" fill="#e6cfd9"/>
+<path d="M72 84l44-38 44 38Z" fill="#ff7d92"/><path d="M116 46l44 38h-30Z" fill="#d9566f"/>
+<path d="M92 90h16v15H92z" fill="var(--lit,#ffd257)"/><path d="M130 90h13v15h-13z" fill="var(--lit,#ffd257)"/><path d="M111 104h12v24h-12z" fill="#6f6ff0"/>
+</symbol>
+<symbol id="isle-club" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="36" y="84" width="30" height="50"/>
+<path d="M70 86h92v42H70z" fill="#ffb95e"/><path d="M136 86h26v42h-26z" fill="#dc8a3a"/>
+<path d="M62 88l14-24h82l14 24Z" fill="#fff"/><path d="M134 64h24l14 24h-28Z" fill="#cfcff5"/>
+<path d="M80 128v-18a11 11 0 0 1 22 0v18ZM108 128v-18a11 11 0 0 1 22 0v18Z" fill="var(--lit,#ffd257)"/>
+<path d="M176 40h3v84h-3z" fill="#7a4b52"/><path class="flag" d="M179 42c12-6 18 6 32 0v20c-14 6-20-6-32 0Z" fill="#ff7d92"/>
+<path d="M170 140h62v5h-62zM182 145h4v20h-4zM216 145h4v20h-4z" fill="#8c5a4e"/>
+</symbol>
+<symbol id="isle-light" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="156" y="74" width="36" height="60"/>
+<path d="M102 126l7-78h26l7 78Z" fill="#fff"/><path d="M124 48h11l7 78h-14Z" fill="#cfcff5"/>
+<path d="M106.500 76h31l1.800 20h-34.600ZM103 114h38l1 12h-40Z" fill="#ff7d92"/>
+<path d="M108 28h28v18h-28z" fill="var(--lit,#ffd257)"/><path d="M103 44h38v6h-38zM106 28h32l-16-18Z" fill="#ff7d92"/>
+</symbol>
+<symbol id="isle-stage" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="34" y="82" width="32" height="54"/>
+<path d="M70 72c10-34 90-34 100 0v50H70Z" fill="#6f6ff0"/><path d="M82 78c10-24 66-24 76 0v44H82Z" fill="#2f2f8f"/>
+<path d="M92 84c8-16 48-16 56 0v38H92Z" fill="var(--lit,#ffd257)"/>
+<path d="M64 118h112v12H64z" fill="#fff4e2"/><path d="M140 118h36v12h-36z" fill="#e6cfd9"/>
+<path d="M119 92h3v28h-3z" fill="#2f2f8f"/><circle cx="120.500" cy="91" r="5" fill="#2f2f8f"/>
+<path d="M52 92h20v36H52zM168 92h20v36h-20z" fill="#25254f"/><g fill="#ff7d92"><circle cx="62" cy="102" r="4"/><circle cx="62" cy="117" r="7"/><circle cx="178" cy="102" r="4"/><circle cx="178" cy="117" r="7"/></g>
+</symbol>
+<symbol id="isle-harbour" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="40" y="86" width="28" height="48"/>
+<path d="M112 34h10v94h-10z" fill="#ffb95e"/><path d="M118 34h4v94h-4z" fill="#dc8a3a"/><path d="M84 38h112v8H84z" fill="#ffb95e"/><path d="M84 46h22v14H84z" fill="#dc8a3a"/><path d="M117 14l70 24h-6l-64-20-24 20h-5Z" fill="#dc8a3a"/>
+<path d="M104 50h24v18h-24z" fill="#fff"/><path d="M108 54h10v8h-10z" fill="var(--lit,#ffd257)"/>
+<path d="M179 46h2v30h-2z" fill="#25254f"/><path class="load" d="M168 76h24v16h-24z" fill="#ff7d92"/>
+<path d="M136 108h26v20h-26z" fill="#6f6ff0"/><path d="M162 108h26v20h-26z" fill="#ff7d92"/><path d="M148 90h26v18h-26z" fill="#fff4e2"/><path d="M148 97h26v4h-26z" fill="#e6cfd9"/>
+</symbol>
+<symbol id="isle-camp" viewBox="0 0 240 200">
+<use href="#ground"/><use href="#tree" x="38" y="66" width="42" height="68"/><use href="#tree" x="178" y="84" width="28" height="48"/>
+<path d="M84 128l38-66 38 66Z" fill="#ff7d92"/><path d="M122 62l38 66h-26Z" fill="#d9566f"/><path d="M108 128l14-32 14 32Z" fill="var(--lit,#ffd257)"/>
+<path d="M164 124l24 6-1 4-24-6zM187 124l-24 6 1 4 24-6z" fill="#7a4b52"/><path d="M176 102c10 10 10 14 8 20-2 4-14 4-16 0-2-5 2-7 3-12 2 2 3 3 3 5 3-3 3-8 2-13Z" fill="#ffc04a"/>
+</symbol>
+<symbol id="boat" viewBox="0 0 120 120">
+<path d="M58 10h4v78h-4z" fill="#7a4b52"/>
+<path d="M64 14c24 12 36 36 38 62H64Z" fill="#fff"/><path d="M64 48c14 4 28 14 37 26l1 2H64Z" fill="#d9d9fb"/>
+<path d="M56 26C44 40 32 58 28 76h28Z" fill="#8585ff"/>
+<path d="M14 84h94c-4 16-14 24-26 24H38C26 108 18 98 14 84Z" fill="#ff7d92"/><path d="M70 84h38c-4 16-14 24-26 24H64c6-6 8-14 6-24Z" fill="#d9566f"/>
+</symbol>
+<symbol id="lock" viewBox="0 0 16 18"><path d="M3 8V5a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Zm2.200 0h5.600V5a2.800 2.800 0 0 0-5.600 0Z" fill="currentColor"/></symbol>
+<linearGradient id="b-left" x1="1" x2="0"><stop stop-color="#ffe9a8" stop-opacity=".75"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></linearGradient></defs></svg>
+
+<header class="top">
+<a class="brand" href="../"><img src="../assets/icon.svg" alt="" width="36" height="36">Veyra</a><a class="home" href="./">Help</a>
+<a class="back" href="../">Back to the website</a>
+<form class="find" id="find" role="search">
+<label class="vh" for="q">Search the help</label>
+<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.500" cy="8.500" r="5.500"/><path d="M13 13l5 5"/></svg>
+<input id="q" type="search" autocomplete="off" placeholder="Search the help" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><kbd>/</kbd>
+<div id="hits" role="listbox" aria-label="Results" hidden></div>
+</form>
+<button type="button" class="lamp" id="lamp" aria-pressed="false" aria-label="Night"><i></i></button>
+</header>
+
+<div class="front" id="front">
+<div class="hero">
+<svg class="view" viewBox="0 0 1440 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<g class="stars" fill="#fff"><circle cx="958" cy="164" r="1.4"/><circle cx="557" cy="43" r="1"/><circle cx="1395" cy="9" r="1.4"/><circle cx="1039" cy="126" r="2"/><circle cx="175" cy="93" r="2"/><circle cx="1272" cy="187" r="1"/><circle cx="786" cy="51" r="2"/><circle cx="935" cy="193" r="1.4"/><circle cx="331" cy="51" r="1"/><circle cx="115" cy="36" r="1"/><circle cx="1046" cy="231" r="2"/><circle cx="139" cy="206" r="2"/><circle cx="795" cy="210" r="2"/><circle cx="218" cy="243" r="1.4"/><circle cx="429" cy="180" r="1"/><circle cx="873" cy="235" r="1"/><circle cx="556" cy="241" r="1"/><circle cx="822" cy="79" r="1.4"/><circle cx="98" cy="59" r="2"/><circle cx="20" cy="233" r="1.4"/><circle cx="122" cy="237" r="1.4"/><circle cx="1017" cy="43" r="1"/><circle cx="494" cy="116" r="2"/><circle cx="239" cy="160" r="1"/><circle cx="258" cy="203" r="2"/><circle cx="414" cy="237" r="1"/><circle cx="686" cy="10" r="1"/><circle cx="282" cy="146" r="1"/><circle cx="1035" cy="29" r="2"/><circle cx="1027" cy="145" r="1"/><circle cx="870" cy="25" r="1.4"/><circle cx="403" cy="171" r="1"/><circle cx="1197" cy="45" r="1"/><circle cx="1257" cy="192" r="1"/><circle cx="120" cy="77" r="2"/><circle cx="1409" cy="163" r="1"/><circle cx="559" cy="196" r="2"/><circle cx="80" cy="39" r="2"/><circle cx="834" cy="239" r="1"/><circle cx="341" cy="164" r="2"/><circle cx="98" cy="196" r="1.4"/><circle cx="1390" cy="141" r="2"/><circle cx="1167" cy="206" r="2"/><circle cx="187" cy="230" r="1.4"/><circle cx="235" cy="229" r="2"/><circle cx="758" cy="123" r="1"/><circle cx="833" cy="58" r="2"/><circle cx="47" cy="105" r="2"/><circle cx="683" cy="8" r="1.4"/><circle cx="238" cy="62" r="1"/><circle cx="919" cy="77" r="1.4"/><circle cx="191" cy="86" r="2"/><circle cx="593" cy="34" r="2"/><circle cx="122" cy="14" r="1.4"/><circle cx="1157" cy="214" r="1.4"/><circle cx="1028" cy="96" r="2"/><circle cx="518" cy="152" r="2"/><circle cx="145" cy="116" r="2"/><circle cx="482" cy="32" r="1.4"/><circle cx="1054" cy="103" r="2"/></g>
+<g class="beam"><path d="M1202 156L300 20V300Z" fill="url(#b-left)" opacity=".5"/><path d="M1202 156L300 100V236Z" fill="url(#b-left)" opacity=".6"/></g>
+<use href="#isle-light" x="1010" y="92" width="386" height="322"/><use href="#boat" class="sway" x="806" y="300" width="86" height="86"/>
+<path class="swell" d="M-160 366q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V460H-160Z" fill="#4a4ad4"/><path class="swell back" d="M-160 398q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V460H-160Z" fill="var(--page)"/>
+</svg>
+<div class="ask"><h1>How can we help?</h1><p>Short guides for using Veyra and for running your own server.</p><div id="slot"></div>
+<p class="often"><a href="#join">Join a community</a><a href="#encryption">Who can read what</a><a href="#backup">Back up your account</a><a href="#fix">Solve a problem</a></p></div>
+</div>
+<div class="wrap">
+<div class="cards">
+<section><svg aria-hidden="true"><use href="#isle-camp"/></svg><h2>First steps</h2><p>Set up Veyra and find your way around</p><ul><li><a href="#start">Get started</a></li><li><a href="#join">Join a community</a></li><li><a href="#messages">Write and find messages</a></li><li><a href="#notifications">Notifications</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-family"/></svg><h2>Private chats and safety</h2><p>Who can read what, and who can reach you</p><ul><li><a href="#private-chats">Private chats and friends</a></li><li><a href="#encryption">What encryption covers</a></li><li><a href="#safety">Blocking and reporting</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-stage"/></svg><h2>Calls and sharing</h2><p>Voice, camera, screen and sound</p><ul><li><a href="#calls">Voice and video calls</a></li><li><a href="#screen-share">Share your screen</a></li><li><a href="#microphone">Microphone and sound</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-light"/></svg><h2>Your account</h2><p>Keep it safe and take it with you</p><ul><li><a href="#backup">Back up your account</a></li><li><a href="#new-device">Use Veyra on another device</a></li><li><a href="#your-data">Export or delete your data</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-owls"/></svg><h2>Run a community</h2><p>Roles, rules, bots and moderation</p><ul><li><a href="#create">Create a community</a></li><li><a href="#moderate">Moderate a community</a></li><li><a href="#bots">Bots and slash commands</a></li></ul></section>
+<section><svg aria-hidden="true"><use href="#isle-harbour"/></svg><h2>Host a server</h2><p>Your own server, on Windows or Linux</p><ul><li><a href="#host-windows">Host on Windows</a></li><li><a href="#host-linux">Host on Linux</a></li><li><a href="#reach">Help friends reach your server</a></li><li><a href="#server-care">Back up and look after a server</a></li></ul></section>
+</div>
+<ul class="quick"><li><a href="#shortcuts"><b>Keyboard shortcuts</b><span>Every key on one page</span></a></li><li><a href="#fix"><b>Solve a problem</b><span>Common messages and what to do</span></a></li><li><a href="#words"><b>Words explained</b><span>From CGNAT to storage node</span></a></li></ul>
+</div>
+</div>
+
+<div class="book" id="book">
+<nav class="side" id="side" aria-label="Help topics"><button type="button" id="menu" aria-expanded="false" aria-controls="topics">All topics</button><div id="topics"><h2>First steps</h2><ul><li><a href="#start">Get started</a></li><li><a href="#join">Join a community</a></li><li><a href="#messages">Write and find messages</a></li><li><a href="#notifications">Notifications</a></li></ul><h2>Private chats and safety</h2><ul><li><a href="#private-chats">Private chats and friends</a></li><li><a href="#encryption">What encryption covers</a></li><li><a href="#safety">Blocking and reporting</a></li></ul><h2>Calls and sharing</h2><ul><li><a href="#calls">Voice and video calls</a></li><li><a href="#screen-share">Share your screen</a></li><li><a href="#microphone">Microphone and sound</a></li></ul><h2>Your account</h2><ul><li><a href="#backup">Back up your account</a></li><li><a href="#new-device">Use Veyra on another device</a></li><li><a href="#your-data">Export or delete your data</a></li></ul><h2>Run a community</h2><ul><li><a href="#create">Create a community</a></li><li><a href="#moderate">Moderate a community</a></li><li><a href="#bots">Bots and slash commands</a></li></ul><h2>Host a server</h2><ul><li><a href="#host-windows">Host on Windows</a></li><li><a href="#host-linux">Host on Linux</a></li><li><a href="#reach">Help friends reach your server</a></li><li><a href="#server-care">Back up and look after a server</a></li></ul><h2>Look it up</h2><ul><li><a href="#shortcuts">Keyboard shortcuts</a></li><li><a href="#fix">Solve a problem</a></li><li><a href="#words">Words explained</a></li></ul></div></nav>
+<main id="content" tabindex="-1">
+<p class="crumbs" id="crumbs"></p>
+<article id="start" data-keys="install download setup begin new smartscreen windows linux update">
+<h1>Get started</h1>
+<p class="lead">Your account is made on your own computer. You need no email address, no phone number and no password.</p>
+<h2 id="start-app">Get the app</h2>
+<p>Veyra is in development and there is no public download yet. For now you need a copy from the person who runs your community. The app runs on Windows and Linux.</p>
+<p class="note">Copies are not signed yet, so Windows may show a SmartScreen warning. Only continue if you trust the person who gave you the file.</p>
+<h2 id="start-first">The first start</h2>
+<ol class="steps"><li>On <b>Welcome to Veyra</b>, type <b>Your name</b> and press <b>Continue</b>.</li><li>Go through the short setup: picture, look, microphone, notifications, a community and a backup. You can skip any step, or all of them with <b>Skip setup</b>.</li><li>Join a community with an invite, or create your own.</li></ol>
+<p>Already using Veyra on another computer? Choose <b>Link to that PC</b> or <b>Restore a backup file</b> instead. See <a href="#new-device">Use Veyra on another device</a>.</p>
+<h2 id="start-around">Find your way around</h2>
+<ul><li>The bar on the far left holds your private messages and your communities.</li><li>The <b>+</b> in that bar creates a community, joins one, or connects to a server by its address.</li><li><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>K</kbd></span> jumps to any channel, community or person.</li><li><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>,</kbd></span> opens the settings, and <span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>/</kbd></span> lists every keyboard shortcut.</li></ul>
+<p class="note care">Save a backup early. Your account exists only on your devices, and nobody can give it back to you. <a href='#backup'>How to back up</a></p>
+</article>
+<article id="join" data-keys="invite link enter code approval request rules">
+<h1>Join a community</h1>
+<p class="lead">You join with an invite from someone who is already there.</p>
+<h2 id="join-invite">Join with an invite</h2>
+<div class="mock join" aria-hidden="true"><span class="plus">+</span><div><b>Join a community</b><small>Invite link</small><i>veyra://join/night-owls.example/invite/k7Qm2</i><em>Join</em></div></div>
+<ol class="steps"><li>Press <b>+</b> on the left, then <b>Join a community</b>.</li><li>Paste the link into <b>Invite link</b>. The dialog shows which server the community lives on.</li><li>Press <b>Join</b>.</li></ol>
+<p>You can also paste an invite into the quick switcher (<span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>K</kbd></span>). An invite in a chat appears as a card with a <b>Join</b> button. If you have never used that server, the card may first offer <b>Show invite</b>, because asking the server for details shows it your network address.</p>
+<h2 id="join-wait">If you can't talk right away</h2>
+<ul><li><b>Approval:</b> some communities review people first. You answer their questions and wait. A request without an answer ends after 14 days, and <b>Take back request</b> withdraws it.</li><li><b>Rules:</b> press <b>Read the rules</b>, then <b>I accept</b>.</li><li><b>Waiting time:</b> some communities ask new members to wait before writing.</li></ul>
+<h2 id="join-menu">The community menu</h2>
+<p>Click the community's name above the channel list. There you can invite people, pick roles under <b>Channels &amp; roles</b>, change your nickname, set notifications or leave.</p>
+<h2 id="join-follow">Follow an announcement channel</h2>
+<p><b>Follow</b> brings an announcement channel's published messages into a channel of another community on the same server. You need the <b>Manage webhooks</b> permission there. Files are not copied.</p>
+</article>
+<article id="messages" data-keys="bold italic edit reply reaction schedule reminder draft gif emoji sticker search find">
+<h1>Write and find messages</h1>
+<p class="lead">Everything you can do in a channel or a private chat, from formatting to scheduled messages.</p>
+<h2 id="messages-write">Write and format</h2>
+<div class="table"><table><thead><tr><th>Keys</th><th>Result</th></tr></thead><tbody><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>B</kbd></span></td><td><b>Bold</b></td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>I</kbd></span></td><td><em>Italic</em></td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>U</kbd></span></td><td><u>Underlined</u></td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>X</kbd></span></td><td><s>Struck through</s></td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>S</kbd></span></td><td>Spoiler, hidden until someone clicks it</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>C</kbd></span></td><td><code>Code</code></td></tr><tr><td><span class="keys"><kbd>Shift</kbd><i>+</i><kbd>Enter</kbd></span></td><td>New line</td></tr></tbody></table></div>
+<p><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Z</kbd></span> undoes your typing in every text box. A half-written message stays in its chat as a draft.</p>
+<h2 id="messages-edit">Edit, reply and react</h2>
+<ul><li>Double-click the empty part of a message to edit your own or reply to someone else's.</li><li><span class="keys"><kbd>Up</kbd></span> in an empty message box edits your last message.</li><li>Right-click a message for reply, forward, pin and more. Hold <span class="keys"><kbd>Shift</kbd></span> while pointing at one to see more actions at once.</li><li>Type <code>+:name:</code> to react to the last message with an emoji.</li></ul>
+<h2 id="messages-later">Send later, or be reminded</h2>
+<p>Schedule a message from the <b>[+]</b> menu beside the message box. It can carry files, up to 200 MB in total. It is kept encrypted on your computer until it is sent, so Veyra has to be running at that time. If it couldn't be sent, you find it under <b>Inbox</b>, <b>Later</b>.</p>
+<p><b>Remind me</b> on any message brings it back to you when you choose.</p>
+<h2 id="messages-emoji">Emoji, GIFs and stickers</h2>
+<p><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>E</kbd></span> opens the picker. <b>My stickers</b> holds up to 30 small pictures of your own and follows you to your other devices. GIF search uses KLIPY, an outside service that sees your searches and your address. You can switch it off under <b>Privacy &amp; safety</b> in the settings.</p>
+<h2 id="messages-search">Search</h2>
+<p><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>F</kbd></span> searches the messages. In private chats the search looks only at what is stored on your device.</p>
+</article>
+<article id="notifications" data-keys="mute quiet sound silent ping mention dnd">
+<h1>Notifications</h1>
+<p class="lead">Choose what may interrupt you, everywhere or for a single channel.</p>
+<h2 id="notifications-all">For everything</h2>
+<p>Open <b>Settings</b>, then <b>Notifications</b>:</p>
+<ul><li><b>Desktop notifications</b> shows new messages and calls while Veyra is in the background.</li><li><b>Do not disturb hours</b> keeps things quiet between two times each day.</li><li><b>Quiet while a full-screen program runs</b> is made for games and films.</li><li><b>Sounds</b> has the volume, the sound set and each single sound. You can use your own files.</li></ul>
+<p>The status <b>Do not disturb</b> in your profile also silences messages and calls.</p>
+<h2 id="notifications-one">For one community or channel</h2>
+<p>Right-click it and choose <b>Notification settings</b>: <b>All messages</b>, <b>Only @mentions</b> or <b>Nothing</b>. You can ignore @everyone and role mentions there too.</p>
+<p><b>Mute</b> lasts 15 minutes, 1 hour, 8 hours, 24 hours or <b>Until I turn it off</b>. Right-click a private chat to mute it.</p>
+<h2 id="notifications-private">Hide what a message says</h2>
+<p>Switch off <b>Show message text in notifications</b> under <b>Privacy &amp; safety</b>. A notification then shows only who wrote. <b>Streamer mode</b> does this for you while you share your screen.</p>
+<h2 id="notifications-words">Be told about more</h2>
+<p>Under <b>App behaviour</b> you can add <b>Words that notify me</b> and switch on <b>Tell me when a friend comes online</b>.</p>
+</article>
+<article id="private-chats" data-keys="dm direct message friend group request safety number verify disappearing">
+<h1>Private chats and friends</h1>
+<p class="lead">Private messages, groups and private calls are always end-to-end encrypted.</p>
+<h2 id="private-chats-friend">Add a friend</h2>
+<ol class="steps"><li>Open <b>Direct messages</b> at the top left, then <b>Friends</b> and <b>Add friend</b>.</li><li>Paste their friend link or Veyra ID.</li><li>Press <b>Send request</b>.</li></ol>
+<p><b>Your friend link</b> on the same page is what you give to others. If no server on the way answers, the request waits up to 30 days and goes out by itself.</p>
+<h2 id="private-chats-start">Start a chat or a group</h2>
+<p>Choose <b>Message</b> in someone's profile, or <b>New group</b> under <b>Direct messages</b>. A group can have you and up to nine people you share a community with.</p>
+<p>Someone who isn't your friend lands in <b>Message requests</b>. You can <b>Accept</b>, <b>Ignore</b> or <b>Block</b>, and they aren't told whether you have seen it.</p>
+<h2 id="private-chats-off">When a server is off</h2>
+<p>A private chat is carried by a server you both use. If that server is off, messages between two people take another server you share, still encrypted, and appear in the same chat. Without another server, and in groups, they wait up to 7 days. Files, edits, reactions and calls need the chat's own server.</p>
+<h2 id="private-chats-vanish">Disappearing messages</h2>
+<p>Set <b>New messages disappear after</b> in the chat's header, from 1 hour to 4 weeks. Either side can change it. Veyra deletes its copies on every device, but not screenshots or copies that people made.</p>
+<h2 id="private-chats-verify">Check who you are talking to</h2>
+<ol class="steps"><li>Open <b>Compare safety number</b> in the chat.</li><li>Compare the number with the other person in another way, best in person.</li><li>If it matches, press <b>Mark as verified</b>.</li></ol>
+<p>If Veyra warns that someone's key changed or a new device appeared, ask them about it before you share anything important.</p>
+<h2 id="private-chats-leave">Leave a group</h2>
+<p>Use <b>Leave</b>, or <b>Leave quietly</b> if the others shouldn't get a notice.</p>
+</article>
+<article id="encryption" data-keys="e2ee security privacy read operator owner mls lock secure">
+<h1>What encryption covers</h1>
+<p class="lead">End-to-end encrypted means that only the people in a chat or call can read or hear it. This page says exactly where that is true.</p>
+<h2 id="encryption-who">Who can read what</h2>
+<div class="table who"><table><thead><tr><th></th><th>People in it</th><th>Whoever runs the server</th></tr></thead><tbody>
+<tr><td>Private messages and groups</td><td><span class="yes">Yes</span></td><td><span class="no">No</span></td></tr><tr><td>Files and voice messages in them</td><td><span class="yes">Yes</span></td><td><span class="no">No</span></td></tr><tr><td>Private calls</td><td><span class="yes">Yes</span></td><td><span class="no">No</span></td></tr><tr><td>Voice channels with a lock</td><td><span class="yes">Yes</span></td><td><span class="no">No</span></td></tr><tr><td>Voice channels marked <b>Not encrypted</b></td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr><tr><td>Community text channels and their files</td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
+</tbody></table></div>
+<p>There is no master key and no recovery key. The people who make Veyra can't open your messages either.</p>
+<h2 id="encryption-not">What it doesn't hide</h2>
+<ul><li><b>That you talk.</b> The server that carries a chat sees who is in it, when, and how much is sent. For calls it also sees how long they last and the network addresses.</li><li><b>What is on your own computer.</b> Anyone who can use your unlocked account can read what you can read.</li><li><b>What others do with it.</b> People can copy, save or photograph what you send them.</li></ul>
+<h2 id="encryption-photos">Pictures and videos</h2>
+<p>Location, camera and date details are removed from pictures and videos before they leave your computer. Other kinds of files are not cleaned.</p>
+<p class="note care">Veyra is experimental, and nobody outside the project has audited its security. Please don't rely on it for anything sensitive yet.</p>
+</article>
+<article id="safety" data-keys="block ignore report harassment spam privacy streamer">
+<h1>Blocking and reporting</h1>
+<p class="lead">Decide who can reach you, and what to do when someone crosses a line.</p>
+<h2 id="safety-block">Block or ignore someone</h2>
+<p>Right-click the person in a member list, a chat or your friends list.</p>
+<ul><li><b>Block:</b> they can't write to you privately or send friend requests on servers you share. Their community messages are folded away and you don't hear or see them in calls. A friendship ends.</li><li><b>Ignore:</b> no sounds, notifications or calls from them. They aren't told.</li></ul>
+<p>To undo a block, open <b>Privacy &amp; safety</b> in the settings, then <b>Blocked people</b>.</p>
+<h2 id="safety-report">Report a message or a member</h2>
+<p>Choose <b>Report message</b> on a message, or <b>Report</b> on a member, and add a note if you like. The moderators of that community see your name, the message and the note.</p>
+<p>Private messages are end-to-end encrypted, so no server or moderator can check a report about them. Use <b>Block</b> or <b>Ignore</b> there.</p>
+<h2 id="safety-reach">Choose who can reach you</h2>
+<p>Under <b>Privacy &amp; safety</b> you decide who may send friend requests, start a conversation, add you to a group or call you. People who aren't friends still go to <b>Message requests</b> first.</p>
+<h2 id="safety-links">Links and pictures</h2>
+<p>A link that leaves Veyra shows its real address first and warns about look-alike letters. A picture kept on someone's own computer waits for your click, because loading it can show them your network address.</p>
+<h2 id="safety-stream">While you stream</h2>
+<p><b>Streamer mode</b> hides addresses, invites, email addresses and the text in notifications.</p>
+</article>
+<article id="calls" data-keys="voice video camera ring stage raise hand soundboard channel">
+<h1>Voice and video calls</h1>
+<p class="lead">Talk in a community's voice channel or call someone privately, with or without a camera.</p>
+<h2 id="calls-voice">Join a voice channel</h2>
+<div class="mock call" aria-hidden="true"><span class="lk"><svg><use href="#lock"/></svg>End-to-end encrypted</span><div><i style="--c:#ec6a8c">JO</i><i style="--c:#e8a33d">SA</i><i style="--c:#8585ff">YO</i></div><p><em>Mute</em><em>Deafen</em><em>Camera</em><em>Share</em><em class="end">Leave</em></p></div>
+<p>Click the channel to join. The panel at the bottom left has <b>Mute</b>, <b>Deafen</b>, camera, screen sharing and <b>Disconnect</b>. Right-click a person to change their volume or to mute them just for you.</p>
+<p><b>Invite to voice</b> sends someone a card with a <b>Join</b> button. Nobody is put into a call without pressing it.</p>
+<h2 id="calls-lock">Check the lock</h2>
+<p>A lock shows that the call is end-to-end encrypted. A call marked <b>Not encrypted</b> can be heard by the community's voice server. New communities start with encrypted calls.</p>
+<h2 id="calls-private">Call someone privately</h2>
+<p>Use the call button in a private or group chat. A silent call doesn't ring. Private calls are always end-to-end encrypted. If that isn't possible, the call doesn't start.</p>
+<h2 id="calls-stage">Stage channels</h2>
+<p>On a stage a few people speak and everyone else listens. Press <b>Raise hand</b> if you want to speak. When you are invited, choose <b>Speak</b> or <b>Stay in the audience</b>.</p>
+<p>People who may mute members there can start and end the stage, set the topic, invite speakers and move them back.</p>
+<h2 id="calls-sounds">Soundboard</h2>
+<p>If the community has added sounds, the <b>Soundboard</b> button plays them for everyone in the channel. Each listener can turn them down or off.</p>
+<p class="note">Calls between different home networks have not been fully tested yet. If a call doesn't connect, please see <a href='#fix-voice'>voice problems</a>.</p>
+</article>
+<article id="screen-share" data-keys="stream live window monitor fps blurry lag zoom quality">
+<h1>Share your screen</h1>
+<p class="lead">Show a window or a whole screen, and watch what others share.</p>
+<h2 id="screen-share-start">Start sharing</h2>
+<ol class="steps"><li>In a call, press <b>Share your screen</b>.</li><li>Pick something from <b>Applications</b> or <b>Screens</b>.</li><li>Choose the settings below, then press <b>Go Live</b>.</li></ol>
+<div class="table"><table><thead><tr><th>Setting</th><th>What to pick</th></tr></thead><tbody><tr><td><b>Best for</b></td><td><b>Clear text</b> for documents and code, <b>Smooth motion</b> for games and video</td></tr><tr><td><b>Resolution</b></td><td>Lower it if the picture stutters. <b>Source</b> sends the full size</td></tr><tr><td><b>Frames per second</b></td><td>60 looks smoothest and needs the most from both computers</td></tr><tr><td><b>Share sound</b></td><td>Sends the sound of what you share, where your system allows it</td></tr></tbody></table></div>
+<p>While you share you can change the quality, switch to another window or stop.</p>
+<h2 id="screen-share-watch">Watch someone's screen</h2>
+<ul><li>Press <b>Watch Stream</b> to start and <b>Stop watching</b> to leave.</li><li>Turn the mouse wheel over the picture to zoom in, and drag to move around.</li><li>Use <b>Full screen</b> or <b>Open in its own window</b> for more room.</li></ul>
+<h2 id="screen-share-quality">If the picture isn't sharp or smooth</h2>
+<p>The numbers beside <b>LIVE</b> show what reaches you, for example 1080p and 58 frames per second. <b>Reduced: your connection</b> means that you get less than is being sent.</p>
+<p>Right-click the picture and open <b>Stream quality</b>. <b>Data saver</b> asks for a smaller picture, up to 540p and 30 frames per second.</p>
+</article>
+<article id="microphone" data-keys="audio headset mic noise echo push to talk volume speakers">
+<h1>Microphone and sound</h1>
+<p class="lead">Pick the right devices and get rid of background noise.</p>
+<h2 id="microphone-devices">Choose and test your devices</h2>
+<ol class="steps"><li>Open <b>Settings</b>, then <b>Voice &amp; video</b>.</li><li>Choose your <b>Microphone</b> and <b>Speakers</b>. If one is missing, press <b>Refresh devices</b>.</li><li>Press <b>Play test sound</b> for the speakers and <b>Let's check</b> to hear your microphone. Use headphones for that.</li></ol>
+<h2 id="microphone-noise">Remove background noise</h2>
+<p><b>Noise suppression</b> can be <b>Off</b>, <b>Standard</b>, <b>Strong</b> or <b>Strongest</b>. The strongest setting takes out typing, fans and street noise. It runs on your computer, and nothing is sent away for it.</p>
+<p>If you use a good microphone in a quiet room, try the preset <b>Studio</b>. It leaves your sound unchanged.</p>
+<h2 id="microphone-ptt">Push to talk</h2>
+<p>Switch on <b>Push to talk</b> and choose a key. Push to mute and priority speaker have their own keys under <b>Shortcuts</b>. On Linux with Wayland these keys work only while Veyra is in front.</p>
+<h2 id="microphone-level">If your words are cut off</h2>
+<p>Switch off <b>Automatically determine input sensitivity</b> and lower the level yourself until quiet speech comes through.</p>
+</article>
+<article id="backup" data-keys="export save lost recover password restore key">
+<h1>Back up your account</h1>
+<p class="lead">If you lose all your devices and have no backup, your account is gone. A backup takes a minute.</p>
+<h2 id="backup-save">Save a backup</h2>
+<ol class="steps"><li>Open <b>Settings</b>, then <b>Devices &amp; account</b>.</li><li>Under <b>Account backup</b>, enter a password with 8 or more characters and repeat it.</li><li>Choose where to save the file and press <b>Export backup</b>.</li></ol>
+<p>The file holds your account, friends and settings. It doesn't hold your messages. Keep it on another disk or a USB stick, away from this computer.</p>
+<p class="note care">The file and its password together are enough to act as you, so keep both safe. A forgotten password can't be recovered.</p>
+<h2 id="backup-restore">Restore it</h2>
+<ol class="steps"><li>On the first screen of a new copy of Veyra, choose <b>Restore a backup file</b>.</li><li>Pick the file and enter its password.</li><li>Press <b>Restore</b>.</li></ol>
+<h2 id="backup-lock">What changes after a backup</h2>
+<p>Once a backup is saved, Veyra locks your keys and message history on this computer. You can also ask for a passphrase at every start. After a reinstalled system or a reset Windows password the locked files may not open any more. That is when you need the backup.</p>
+</article>
+<article id="new-device" data-keys="second computer move transfer sync history lost stolen link code pc laptop">
+<h1>Use Veyra on another device</h1>
+<p class="lead">Use the same account on several computers, and bring your message history along.</p>
+<h2 id="new-device-link">Link a second device</h2>
+<div class="mock link" aria-hidden="true"><div><small>New computer</small><b>482 910</b></div><svg viewBox="0 0 60 20"><path d="M2 10h56"/></svg><div><small>Old computer</small><b>482 910</b></div></div>
+<ol class="steps"><li>On the new computer, choose <b>Link to that PC</b> on the first screen. Enter the address of a server your other device uses and press <b>Show code</b>.</li><li>On the old one, open <b>Settings</b>, <b>Devices &amp; account</b>, <b>Link a new device</b>. Type the code and press <b>Link</b>.</li><li>Check that both screens show the same <b>Confirmation code</b>, then confirm.</li></ol>
+<p class="note care">If the two codes differ, cancel. Someone else may have your code. A code works once and expires after 10 minutes.</p>
+<h2 id="new-device-history">Bring your messages</h2>
+<p>A new device starts without your older private messages. The old device asks what to send when you link them. You can also do it later under <b>Message history</b>: press <b>Get history</b> on the new device, then type its code under <b>Send history</b> on the old one.</p>
+<h2 id="new-device-lost">A device was lost or sold</h2>
+<p>Open <b>Your devices</b> and press <b>Remove</b>. The removed device stops syncing and can't read new private messages. It still holds your account key, so if a stranger has it, treat the account as taken and tell your friends.</p>
+</article>
+<article id="your-data" data-keys="gdpr remove account erase export leave">
+<h1>Export or delete your data</h1>
+<p class="lead">Take a copy of what Veyra knows about you, or remove it.</p>
+<p>Everything on this page is under <b>Settings</b>, <b>Your data</b>.</p>
+<h2 id="your-data-export">Export</h2>
+<p><b>Export my data</b> saves your data as files you can open. The export is not encrypted, so store it somewhere safe.</p>
+<h2 id="your-data-leave">Leave communities</h2>
+<p><b>Leave communities</b> lets you leave several at once.</p>
+<h2 id="your-data-delete">Delete your account</h2>
+<p><b>Delete my account</b> removes it from the servers you use. Hand over or delete communities you own first. If a server can't be reached, Veyra tells you and lets you try again.</p>
+<h2 id="your-data-wipe">Wipe this device</h2>
+<p><b>Wipe this device</b> removes Veyra's data from this computer. Without a backup or another device you can't get the account back.</p>
+</article>
+<article id="create" data-keys="new community make own server ownership transfer">
+<h1>Create a community</h1>
+<p class="lead">A community lives on your own server, and you can create as many as you like there.</p>
+<h2 id="create-own">Create one on your server</h2>
+<ol class="steps"><li>Set up a server first, on <a href="#host-windows">Windows</a> or <a href="#host-linux">Linux</a>. It is one program with a short setup page.</li><li>In Veyra, press <b>+</b>, then <b>Create a community</b>.</li><li>Choose your server, give the community a name and invite people.</li></ol>
+<h2 id="create-nohost">If you can't run a server</h2>
+<p>Ask a friend who has one. They can create the community and hand it to you with <b>Transfer ownership</b>.</p>
+<h2 id="create-off">When your computer is off</h2>
+<p>A community is reachable while its server is running. If you turn that computer off, people can't open the community until it is back. Veyra reconnects by itself then. For a community that should always be there, use a computer that stays on or a small rented server.</p>
+<h2 id="create-first">Good first steps</h2>
+<ul><li>Create a few roles, and use <b>View as role</b> to check what they can see.</li><li>Write rules under <b>Rules screen</b>.</li><li>Prepare a welcome guide and questions under <b>Joining</b>.</li><li>Set up <a href="#server-care">automatic backups</a> for the server.</li></ul>
+</article>
+<article id="moderate" data-keys="ban kick timeout roles permissions automod raid lockdown admin audit">
+<h1>Moderate a community</h1>
+<p class="lead">Tools for keeping a community friendly. You see only what your roles allow.</p>
+<h2 id="moderate-person">Act on a person</h2>
+<p>Right-click them in the member list. You can only act on people below your own highest role.</p>
+<div class="table"><table><thead><tr><th>Action</th><th>Effect</th></tr></thead><tbody><tr><td><b>Timeout</b></td><td>They can read, but not write, react, join voice or speak for a while</td></tr><tr><td><b>Kick</b></td><td>They leave, and can return with a new invite</td></tr><tr><td><b>Ban</b></td><td>They can't return until the ban ends. You can remove recent messages and give a reason</td></tr><tr><td><b>Moderator view</b></td><td>Shows what you need to know in one place, with notes your team shares</td></tr></tbody></table></div>
+<p>In a chat, <code>/timeout</code>, <code>/kick</code> and <code>/ban</code> do the same. <b>Select messages</b> deletes several at once.</p>
+<h2 id="moderate-settings">Community settings</h2>
+<div class="table"><table><thead><tr><th>Page</th><th>Use it for</th></tr></thead><tbody><tr><td><b>Roles</b></td><td>What each role may do. <b>View as role</b> previews it</td></tr><tr><td><b>Members</b></td><td>Search people, and give or take roles for many at once</td></tr><tr><td><b>Channels</b></td><td>Names, topics, slow mode, and who may see and write</td></tr><tr><td><b>Invites</b></td><td>Active invites, a pause switch and a custom invite link</td></tr><tr><td><b>AutoMod</b></td><td>Blocked words, links, mention spam and flooding</td></tr><tr><td><b>Joining</b></td><td>Waiting time, roles people pick themselves, questions and a guide</td></tr><tr><td><b>Join requests</b></td><td>Approve people before they come in</td></tr><tr><td><b>Reports</b></td><td>What members asked you to look at</td></tr><tr><td><b>Audit log</b></td><td>Who changed what</td></tr></tbody></table></div>
+<h2 id="moderate-raid">During a raid</h2>
+<ol class="steps"><li>Open <b>Community settings</b>, then <b>AutoMod</b>.</li><li>Start <b>Lockdown</b>. Until it ends, members without a role can read but not write, react or join voice.</li><li>Pause the invites under <b>Invites</b>.</li></ol>
+<h2 id="moderate-announce">Announcements</h2>
+<p><b>Publish</b> sends a message from an announcement channel to everyone who follows it. <b>Followed channels</b> in a text channel's menu shows what arrives there and lets you stop it.</p>
+</article>
+<article id="bots" data-keys="bot command slash token developer">
+<h1>Bots and slash commands</h1>
+<p class="lead">A bot is a program someone runs that answers commands in a community.</p>
+<h2 id="bots-use">Use a bot</h2>
+<p>Type <code>/</code> in a channel, pick a command and fill in what it asks for. Some answers are visible only to you.</p>
+<p>A bot normally gets only its own commands, buttons and mentions. If it says <b>can read messages here</b>, it sees everything written in that channel. Bots can't read private chats.</p>
+<p class="note care">Never type a password into a bot's form.</p>
+<h2 id="bots-add">Add a bot</h2>
+<ol class="steps"><li>Get the bot's ID from the person who made it. You need the <b>Manage bots</b> permission.</li><li>Open <b>Community settings</b>, then <b>Bots</b>, and paste the ID.</li><li>Choose what it may do and press <b>Add bot</b>. Leave <b>Let it read messages</b> off unless it needs that.</li></ol>
+<p>You can only give a bot permissions you have yourself, and no bot can be an admin.</p>
+<h2 id="bots-make">Make your own</h2>
+<p>Open <b>Settings</b>, <b>My bots</b>, <b>Make a bot</b>, then copy the token for your program. Whoever has the token controls the bot. <b>New token</b> replaces one that got out. <b>Anyone may add it</b> lets others add your bot to their communities.</p>
+</article>
+<article id="host-windows" data-keys="server selfhost self-host install own pc owner link firewall">
+<h1>Host on Windows</h1>
+<p class="lead">One program runs your communities, voice and, if you like, your own file storage. No administrator rights are needed.</p>
+<p class="note">The server program has no public download yet. These steps are for people who already have a copy. Please use it for testing and small groups you trust.</p>
+<h2 id="host-windows-setup">Set it up</h2>
+<div class="mock setup" aria-hidden="true"><p><i></i><i></i><i></i><i class="off"></i></p><b>Voice and storage</b><span class="on">Voice channels</span><span>Personal storage node</span><em>Start my server</em></div>
+<ol class="steps"><li>Put the program in a folder you keep and double-click it. If Windows Firewall asks, allow it.</li><li>The setup page opens in your browser. If it doesn't, right-click the Veyra Server icon beside the clock and choose <b>Open Veyra Server</b>.</li><li>Enter a <b>Community name</b> and leave the network on <b>Automatic</b> unless you know you need something else.</li><li>Choose voice and storage, then press <b>Start my server</b>.</li></ol>
+<h2 id="host-windows-owner">Become the owner</h2>
+<p>Use the link under <b>Become the owner</b> in your Veyra app. It works once, and whoever opens it first owns the server, so don't share it.</p>
+<h2 id="host-windows-invite">Invite people</h2>
+<p>Press <b>Copy invite link</b> and send it to your friends. The card <b>Can a friend join?</b> shows what works from outside. If something doesn't, see <a href="#reach">Help friends reach your server</a>.</p>
+<h2 id="host-windows-keep">Keep it running</h2>
+<ul><li><b>Start with Windows</b> is in the menu of the icon beside the clock.</li><li>Under <b>Advanced</b>, <b>Install Veyra Server for me</b> puts it in your programs folder.</li><li>Set up <a href="#server-care">automatic backups</a>.</li></ul>
+</article>
+<article id="host-linux" data-keys="server selfhost self-host vps systemd ssh domain https raspberry">
+<h1>Host on Linux</h1>
+<p class="lead">The server runs as a background service, on a computer at home or on a rented machine.</p>
+<p class="note">The server program has no public download yet. These steps are for people who already have it installed. Please use it for testing and small groups you trust.</p>
+<h2 id="host-linux-setup">Open the setup page</h2>
+<p>The installer prints a setup link. For safety the page can only be opened on the server itself. If the server is somewhere else, run this on your own computer, then open the link there:</p>
+<pre><code>ssh -L 7100:127.0.0.1:7100 you@your-server</code></pre>
+<p>Enter the <b>Community name</b>, choose how people reach you and press <b>Start my server</b>. Become the owner with the link under <b>Become the owner</b>, which works once, then copy the invite.</p>
+<h2 id="host-linux-terminal">Set it up without a browser</h2>
+<pre><code>sudo -u veyra veyra-server setup --data-dir /var/lib/veyra-server --name "Book Club" --domain chat.example.org
+sudo systemctl restart veyra-server
+sudo veyra-server status --data-dir /var/lib/veyra-server</code></pre>
+<p><code>--domain</code> turns on HTTPS with a free certificate. The name has to point at your server, and port 443 has to reach it.</p>
+<h2 id="host-linux-logs">See what it is doing</h2>
+<pre><code>journalctl -u veyra-server -f</code></pre>
+<p>Next, open the <a href="#reach-ports">ports</a> and set up <a href="#server-care">backups</a>.</p>
+</article>
+<article id="reach" data-keys="port forwarding cgnat router upnp nat firewall connect outside network tailscale">
+<h1>Help friends reach your server</h1>
+<p class="lead">Your server is running, but friends can't get in? The Network page tells you why.</p>
+<h2 id="reach-status">What "Can people reach you?" means</h2>
+<details id="reach-yes"><summary><b>Yes</b></summary><div><p>The server answers on its public address. Send the invite.</p></div></details>
+<details id="reach-probably"><summary><b>Probably</b></summary><div><p>Your router forwards the ports but can't test itself. Ask a friend to try the invite, or press <b>Check from outside</b>. That check uses an outside service, which learns your address.</p></div></details>
+<details id="reach-local"><summary><b>Local only</b></summary><div><p>Your router didn't open the way by itself. Switch on UPnP in the router, or forward the ports below by hand. Routers often call this port forwarding or virtual server.</p></div></details>
+<details id="reach-cgnat"><summary><b>No (CGNAT)</b></summary><div><p>Your internet provider shares one public address between many customers, so port forwarding can't work. You have three options:</p><ul><li>Ask your provider for a public IPv4 address.</li><li>Use a VPN such as Tailscale that all of you join.</li><li>Run the server on a small rented machine.</li></ul></div></details>
+<h2 id="reach-ports">Ports to open</h2>
+<div class="table"><table><thead><tr><th>Port</th><th>For</th></tr></thead><tbody><tr><td>7101 TCP</td><td>The community, without a domain</td></tr><tr><td>443 TCP</td><td>The community, with a domain and HTTPS</td></tr><tr><td>7880 TCP, 7881 TCP, 7882 UDP</td><td>Voice</td></tr><tr><td>7201 TCP</td><td>Your own file storage</td></tr></tbody></table></div>
+<p class="note care">Never open port 7100. It is the page you manage the server with.</p>
+<h2 id="reach-more">Common causes</h2>
+<details id="reach-firewall"><summary>It works at home, but not from outside</summary><div><p>Check the firewall. On Windows, allow Veyra Server on public networks if your network is marked as public. On Linux, allow the ports above.</p></div></details>
+<details id="reach-self"><summary>I can't open my own public address from home</summary><div><p>Many routers don't allow that. Use the local address yourself. Your friends outside aren't affected.</p></div></details>
+<details id="reach-changed"><summary>Invites stopped working after a while</summary><div><p>Your public address probably changed. A free dynamic DNS name keeps working when it does. Enter it as the public address.</p></div></details>
+<details id="reach-cert"><summary>HTTPS keeps "getting a certificate"</summary><div><p>The domain has to point at your public address, and port 443 has to reach this computer.</p></div></details>
+</article>
+<article id="server-care" data-keys="backup restore move migrate postgres health logs update">
+<h1>Back up and look after a server</h1>
+<p class="lead">A few minutes of setup protect your community from a broken disk.</p>
+<h2 id="server-care-backup">Automatic backups</h2>
+<ol class="steps"><li>Open the server's <b>Backup</b> page and set a passphrase.</li><li>Under <b>Automatic backups</b>, choose every night or once a week, and how many to keep.</li><li>Choose a folder on another disk, a USB drive or a network share.</li></ol>
+<p>A backup is one encrypted file with everything: messages, files, members, settings and keys. It is made while the server runs, and checked afterwards.</p>
+<p class="note care">Without the passphrase a backup can't be opened, and there is no way to reset it.</p>
+<h2 id="server-care-move">Move to another computer</h2>
+<ol class="steps"><li>Copy the newest backup to the new computer and start Veyra Server there.</li><li>On the first page, choose <b>I have a backup from another computer</b>.</li><li>Turn the old server off. Only one of the two may run.</li></ol>
+<p>Members reconnect by themselves if the address they use now leads to the new computer.</p>
+<h2 id="server-care-health">Health page</h2>
+<p><b>Health</b> warns you early about a filling disk, a backup that failed or is too old, and a newer version.</p>
+<h2 id="server-care-big">Large communities</h2>
+<p>A new server keeps everything in one local database. Under <b>Advanced</b>, <b>Database</b> you can move it to PostgreSQL. The server compares every row before it switches over.</p>
+<h2 id="server-care-logs">When something is wrong</h2>
+<p>The <b>Logs</b> page has <b>Download for support</b>. Read through the file before you give it to someone.</p>
+</article>
+<article id="shortcuts" data-keys="keys hotkey keybind keyboard accessibility">
+<h1>Keyboard shortcuts</h1>
+<p class="lead">Most of Veyra can be used with the keyboard. You can change the keys under Settings, Shortcuts.</p>
+<h2 id="shortcuts-1">Get around</h2>
+<dl class="caps"><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>K</kbd></span></dt><dd>Quick switcher. # finds channels, ! voice, * communities, @ people</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Up</kbd></span></dt><dd>Previous channel</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next channel</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next unread channel</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Alt</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next community</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Left</kbd></span></dt><dd>Back</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>U</kbd></span></dt><dd>Show or hide the member list</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>,</kbd></span></dt><dd>Settings</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>/</kbd></span></dt><dd>All shortcuts</dd></div></dl>
+<h2 id="shortcuts-2">Messages</h2>
+<dl class="caps"><div><dt><span class="keys"><kbd>Enter</kbd></span></dt><dd>Send</dd></div><div><dt><span class="keys"><kbd>Shift</kbd><i>+</i><kbd>Enter</kbd></span></dt><dd>New line</dd></div><div><dt><span class="keys"><kbd>Up</kbd></span></dt><dd>Edit your last message, from an empty box</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>F</kbd></span></dt><dd>Search messages</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>E</kbd></span></dt><dd>Emoji, GIFs and stickers</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>U</kbd></span></dt><dd>Upload a file</dd></div><div><dt><span class="keys"><kbd>Shift</kbd><i>+</i><kbd>PageUp</kbd></span></dt><dd>Jump to the first unread message</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Up</kbd></span></dt><dd>Walk through the messages, from an empty box</dd></div><div><dt><span class="keys"><kbd>Esc</kbd></span></dt><dd>Close, or cancel a reply or edit</dd></div></dl>
+<h2 id="shortcuts-3">Calls</h2>
+<dl class="caps"><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>M</kbd></span></dt><dd>Mute</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>D</kbd></span></dt><dd>Deafen</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>A</kbd></span></dt><dd>Answer</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>X</kbd></span></dt><dd>Decline, when the message box is empty</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>J</kbd></span></dt><dd>Go to the current call</dd></div></dl>
+<h2 id="shortcuts-4">Text size</h2>
+<dl class="caps"><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>=</kbd></span></dt><dd>Larger</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>-</kbd></span></dt><dd>Smaller</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>0</kbd></span></dt><dd>Normal size</dd></div></dl>
+
+<h2 id="shortcuts-readers">Screen readers</h2>
+<p>On Windows and Linux, Veyra offers its lists, buttons and the newest messages of the open chat to screen readers. This is new, and it hasn't been confirmed with Narrator, NVDA or Orca yet.</p>
+</article>
+<article id="fix" data-keys="error problem broken not working help support crash log bug">
+<h1>Solve a problem</h1>
+<p class="lead">Pick what you see. If your problem isn't here, the last section says where to go next.</p>
+<h2 id="fix-connect">Connecting</h2>
+<details id="fix-server"><summary>I can't connect to a server</summary><div><p>Veyra keeps trying by itself, and <b>Retry now</b> tries at once. What you write waits and is sent later. If nobody can connect, the server is probably off, or its owner should look at <a href="#reach">Help friends reach your server</a>.</p></div></details>
+<details id="fix-invite"><summary>An invite doesn't work</summary><div><p>It may have expired, been used up or been paused. Ask for a new one.</p></div></details>
+<details id="fix-list"><summary>It says the server list was damaged</summary><div><p>Veyra keeps the damaged file, brings back the last good list and tells you. Check that your communities are all there.</p></div></details>
+<h2 id="fix-write">Writing</h2>
+<details id="fix-cant"><summary>I can't write or see something</summary><div><p>You may still have to accept the rules, be in a waiting time, be timed out, or lack the permission. A moderator of the community can tell you.</p></div></details>
+<details id="fix-spell"><summary>Spell check does nothing on Linux</summary><div><p>Install a Hunspell dictionary for your language, then restart Veyra.</p></div></details>
+<h2 id="fix-voice">Voice and calls</h2>
+<details id="fix-mic"><summary>People can't hear me, or I can't hear them</summary><div><p>Open <b>Settings</b>, <b>Voice &amp; video</b>. Check the chosen devices, press <b>Refresh devices</b>, then use <b>Let's check</b> and <b>Play test sound</b>. See <a href="#microphone">Microphone and sound</a>.</p></div></details>
+<details id="fix-novoice"><summary>"Voice not set up here"</summary><div><p>This server runs without voice. Its owner can switch voice on.</p></div></details>
+<details id="fix-ready"><summary>"Voice is getting ready"</summary><div><p>The server has just started. Wait a minute and try again.</p></div></details>
+<details id="fix-nocalls"><summary>"Calls aren't included"</summary><div><p>Your copy of Veyra was made without calls. Ask for one that includes them.</p></div></details>
+<h2 id="fix-app">The app itself</h2>
+<details id="fix-notify"><summary>I get no notifications</summary><div><p>Check that <b>Desktop notifications</b> is on, that you are not in <b>Do not disturb</b>, that the chat isn't muted, and that your system allows notifications from Veyra.</p></div></details>
+<details id="fix-screen"><summary>The window is blank or looks wrong</summary><div><p>Open <b>Settings</b>, <b>App behaviour</b>, <b>Graphics</b>, choose <b>Software</b> and restart Veyra.</p></div></details>
+<details id="fix-locked"><summary>"Veyra is locked"</summary><div><p>Enter your passphrase. If Veyra says the files were locked on another computer or account, use <b>Restore from a backup file</b>. See <a href="#backup-restore">Restore a backup</a>.</p></div></details>
+<details id="fix-tray"><summary>There is no tray icon on Linux</summary><div><p>GNOME needs the AppIndicator extension for it. Without a tray icon, the close button quits Veyra.</p></div></details>
+<h2 id="fix-more">Still stuck?</h2>
+<p>Ask the people who run your community. They can see the server's side of the problem.</p>
+<p><b>Settings</b>, <b>About</b>, <b>Open log folder</b> shows what Veyra wrote down on your computer. Nothing there is sent anywhere by itself. Read through a log or crash report before you share it.</p>
+</article>
+<article id="words" data-keys="glossary meaning definition">
+<h1>Words explained</h1>
+<p class="lead">Short explanations of the terms used in Veyra and in this guide.</p>
+<dl class="words"><div id="word-backup-file"><dt>Backup file</dt><dd>A file with your account in it, protected by a password you choose.</dd></div><div id="word-cgnat"><dt>CGNAT</dt><dd>When an internet provider shares one public address between many homes. A server at home can't be reached directly then.</dd></div><div id="word-community"><dt>Community</dt><dd>A group with its own channels, roles and members. It lives on someone's server.</dd></div><div id="word-direct-message"><dt>Direct message</dt><dd>A private chat between two people.</dd></div><div id="word-end-to-end-encrypted"><dt>End-to-end encrypted</dt><dd>Only the people in the chat or call can read or hear it. The server passes it on without being able to open it.</dd></div><div id="word-invite"><dt>Invite</dt><dd>A link that lets someone join a community.</dd></div><div id="word-mls"><dt>MLS</dt><dd>The open internet standard Veyra uses for encrypted chats and groups.</dd></div><div id="word-port-forwarding"><dt>Port forwarding</dt><dd>A router setting that lets people outside your home reach a program on your computer.</dd></div><div id="word-role"><dt>Role</dt><dd>A label with permissions, given to members of a community.</dd></div><div id="word-safety-number"><dt>Safety number</dt><dd>A number that two people compare to be sure nobody sits between them.</dd></div><div id="word-server"><dt>Server</dt><dd>The program that runs one or more communities. Anyone can run one.</dd></div><div id="word-stage"><dt>Stage</dt><dd>A voice channel where a few people speak and the rest listen.</dd></div><div id="word-storage-node"><dt>Storage node</dt><dd>Your own file storage. Files you share stay on your computer instead of the community's server.</dd></div><div id="word-veyra-id"><dt>Veyra ID</dt><dd>The public name of your account key. Friends can use it to add you.</dd></div></dl>
+</article>
+
+<nav class="turn" id="turn" aria-label="More pages"></nav>
+</main>
+<aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+
+<footer><div class="wrap"><p>Written for the development version of 23 December 2026. Veyra is experimental, and its security has not been audited.</p><ul><li><a href="../">Veyra</a></li><li><a href="../#roadmap">Roadmap</a></li></ul></div></footer>
+<script src="help.js"></script>
+</body>
+</html>
