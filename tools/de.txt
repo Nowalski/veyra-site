@@ -118,8 +118,8 @@ The server app is one program with a setup page. It asks four short things:
 Name your community.
 = Gib deiner Community einen Namen.
 
-Let it open the way in through your router, or use your own domain.
-= Lass den Zugang über deinen Router automatisch einrichten oder nutze deine eigene Domain.
+Let it open the way in through your router, use your own domain, or go through a friend's server.
+= Lass den Zugang über deinen Router automatisch einrichten, nutze deine eigene Domain oder den Server eines Freundes als Zwischenstation.
 
 Keep voice channels on, and store your own files there if you like.
 = Lass die Sprachkanäle an und speichere dort auf Wunsch auch deine eigenen Dateien.
@@ -187,8 +187,8 @@ End-to-end encrypted</span>
 Community calls with a lock
 = Community-Anrufe mit Schloss
 
-Voice channels can be end-to-end encrypted too, with camera and screen. New communities start that way. Text channels aren't yet, so whoever runs the server can read them. Their encryption is built, but stays switched off until it has been checked independently. <a href="help/#encryption">Who can read what</a>
-= Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. In neuen Communitys ist das von Anfang an so. Textkanäle sind es noch nicht: Wer den Server betreibt, kann sie lesen. Ihre Verschlüsselung ist schon gebaut, bleibt aber ausgeschaltet, bis sie unabhängig geprüft ist. <a href="help/#encryption">Wer kann was lesen?</a>
+Voice channels can be end-to-end encrypted too, with camera and screen. New communities start that way. Text channels normally aren't, so whoever runs the server can read them. Encrypting those is an optional trial, off by default and not yet reviewed by anyone outside the project. <a href="help/#encryption">Who can read what</a>
+= Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. In neuen Communitys ist das von Anfang an so. Textkanäle sind es normalerweise nicht: Wer den Server betreibt, kann sie lesen. Ihre Verschlüsselung ist ein optionaler Test, der standardmäßig ausgeschaltet ist und den noch niemand außerhalb des Projekts geprüft hat. <a href="help/#encryption">Wer kann was lesen?</a>
 
 All the good stuff, none of it behind a paid plan
 = Alles, was Spaß macht, und nichts davon kostet extra
@@ -472,8 +472,8 @@ Uploads can't push storage past its limit.
 Rust
 = Rust
 
-About 330,000 lines
-= Rund 330.000 Zeilen
+About 340,000 lines
+= Rund 340.000 Zeilen
 
 Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.
 = Rust übernimmt alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.
@@ -586,8 +586,8 @@ Testing the newest features on Windows and Linux
 Refining calls, bots and server backups
 = Anrufe, Bots und Server-Backups verfeinern
 
-Checking the new encryption for text channels
-= Die neue Verschlüsselung für Textkanäle prüfen
+Testing the optional encryption for text channels
+= Die optionale Verschlüsselung für Textkanäle testen
 
 Next in sight
 = Als Nächstes in Sicht
@@ -595,8 +595,8 @@ Next in sight
 Calls across networks
 = Anrufe zwischen Heimnetzen
 
-Reliable calls between different home networks, and lower memory use on Windows.
-= Zuverlässige Anrufe zwischen verschiedenen Heimnetzen und geringerer Speicherverbrauch unter Windows.
+Calls that reach servers at home without open ports, and lower memory use on Windows.
+= Anrufe über Server zu Hause, auch ohne offene Ports, und geringerer Speicherverbrauch unter Windows.
 
 Further out
 = Weiter draußen
@@ -604,8 +604,8 @@ Further out
 Encryption for every channel
 = Verschlüsselung für jeden Kanal
 
-Encrypted text channels switched on once they have been checked independently, and the app in more languages.
-= Verschlüsselte Textkanäle, sobald sie unabhängig geprüft sind, und die App in weiteren Sprachen.
+Encryption for text channels by default, once somebody outside the project has reviewed it, and the app in more languages.
+= Textkanäle, die von Anfang an verschlüsselt sind, sobald jemand außerhalb des Projekts die Verschlüsselung geprüft hat, und die App in weiteren Sprachen.
 
 The harbour
 = Der Hafen
@@ -1090,8 +1090,8 @@ Be told about more
 Under <b>App behaviour</b> you can add <b>Words that notify me</b> and switch on <b>Tell me when a friend comes online</b>.
 = Unter <b>App-Verhalten</b> kannst du <b>Wörter, die mich benachrichtigen</b> festlegen und <b>Bescheid geben, wenn Freunde online kommen</b> einschalten.
 
-avatar picture photo banner bio nickname pronouns badge online idle invisible
-= avatar bild foto banner bio nickname pronomen abzeichen online abwesend unsichtbar
+avatar picture photo banner bio nickname pronouns badge online idle invisible switch second two accounts
+= avatar bild foto banner bio nickname pronomen abzeichen online abwesend unsichtbar wechseln zweites zwei konten
 
 Choose how others see you, everywhere or in a single community.
 = Lege fest, wie andere dich sehen, überall oder nur in einer einzelnen Community.
@@ -1126,8 +1126,8 @@ Put the line that Veyra shows you on your page or in your GitHub bio.
 Press <b>Check and add</b>.
 = Drücke <b>Prüfen und hinzufügen</b>.
 
-A tick on your profile then shows that the page is really yours. Checking asks that site, which sees your network address.
-= Ein Häkchen in deinem Profil zeigt dann, dass die Seite wirklich dir gehört. Bei der Prüfung ruft Veyra die Seite auf, die dabei deine Netzwerkadresse sieht.
+The servers you are connected to check the page once. A green tick on your profile then shows that it is really yours, and you can delete the line again.
+= Die Server, mit denen du verbunden bist, prüfen die Seite einmal. Ein grüner Haken in deinem Profil zeigt dann, dass sie wirklich dir gehört, und du kannst die Zeile wieder löschen.
 
 Badges and mutual friends
 = Abzeichen und gemeinsame Freunde
@@ -1312,8 +1312,8 @@ Voice channels with a lock
 Voice channels marked <b>Not encrypted</b>
 = Sprachkanäle mit dem Hinweis <b>Nicht verschlüsselt</b>
 
-Community text channels and their files
-= Textkanäle von Communitys und ihre Dateien
+Community text channels without a lock, and their files
+= Textkanäle ohne Schloss und ihre Dateien
 
 There is no master key and no recovery key. The people who make Veyra can't open your messages either.
 = Es gibt keinen Generalschlüssel und keinen Wiederherstellungsschlüssel. Auch die Entwickler von Veyra können deine Nachrichten nicht öffnen.
@@ -1595,7 +1595,7 @@ Use a NAS or a server instead
 = Ein NAS oder einen Server verwenden
 
 If you run Veyra Server on another computer, turn on <b>Personal storage node</b> there and copy its pairing link. In <b>My storage</b>, open <b>Advanced</b> and paste it under <b>Use storage on another computer of mine</b>. The server can also keep the files in an S3 bucket or on WebDAV.
-= Wenn Veyra Server auf einem anderen Computer läuft, schalte dort <b>Personal storage node</b> ein und kopiere den Kopplungslink. Öffne dann in <b>Mein Speicher</b> den Bereich <b>Erweitert</b> und füge ihn unter <b>Speicher auf einem anderen meiner Computer nutzen</b> ein. Der Server kann die Dateien auch in einem S3-Bucket oder über WebDAV speichern.
+= Wenn Veyra Server auf einem anderen Computer läuft, schalte dort <b>Eigener Speicherknoten</b> ein und kopiere den Kopplungslink. Öffne dann in <b>Mein Speicher</b> den Bereich <b>Erweitert</b> und füge ihn unter <b>Speicher auf einem anderen meiner Computer nutzen</b> ein. Der Server kann die Dateien auch in einem S3-Bucket oder über WebDAV speichern.
 
 thread forum post tag poll vote topic archive
 = thread forum beitrag tag umfrage abstimmung thema archiv
@@ -2123,31 +2123,31 @@ Set it up
 = Einrichten
 
 <b>Voice and storage</b><span class="on">Voice channels</span><span>Personal storage node</span><em>Start my server</em>
-= <b>Voice and storage</b><span class="on">Voice channels</span><span>Personal storage node</span><em>Start my server</em>
+= <b>Sprache und Speicher</b><span class="on">Sprachkanäle</span><span>Eigener Speicherknoten</span><em>Meinen Server starten</em>
 
 Put the program in a folder you keep and double-click it. If Windows Firewall asks, allow it.
 = Speichere das Programm in einem festen Ordner und doppelklicke darauf. Wenn die Windows-Firewall nachfragt, erlaube den Zugriff.
 
 The setup page opens in your browser. If it doesn't, right-click the Veyra Server icon beside the clock and choose <b>Open Veyra Server</b>.
-= Die Einrichtungsseite öffnet sich im Browser. Sie ist bisher nur auf Englisch, deshalb stehen hier die englischen Namen. Falls sie sich nicht öffnet, klicke mit der rechten Maustaste auf das Symbol von Veyra Server neben der Uhr und wähle <b>Open Veyra Server</b>.
+= Die Einrichtungsseite öffnet sich im Browser. Falls sie sich nicht öffnet, klicke mit der rechten Maustaste auf das Symbol von Veyra Server neben der Uhr und wähle <b>Open Veyra Server</b>.
 
 Enter a <b>Community name</b> and leave the network on <b>Automatic</b> unless you know you need something else.
-= Gib unter <b>Community name</b> einen Namen für deine Community ein und lass das Netzwerk auf <b>Automatic</b>, es sei denn, du brauchst etwas anderes.
+= Gib unter <b>Name der Community</b> einen Namen ein und lass das Netzwerk auf <b>Automatisch</b>, es sei denn, du brauchst etwas anderes.
 
 Choose voice and storage, then press <b>Start my server</b>.
-= Wähle Sprache und Speicher aus und drücke <b>Start my server</b>.
+= Wähle Sprache und Speicher aus und drücke <b>Meinen Server starten</b>.
 
 Become the owner
 = Eigentümer werden
 
 Use the link under <b>Become the owner</b> in your Veyra app. It works once, and whoever opens it first owns the server, so don't share it.
-= Öffne den Link unter <b>Become the owner</b> in deiner Veyra-App. Er funktioniert nur einmal, und wer ihn zuerst öffnet, dem gehört der Server. Teile ihn also nicht.
+= Öffne den Link unter <b>Eigentümer werden</b> in deiner Veyra-App. Er funktioniert nur einmal, und wer ihn zuerst öffnet, dem gehört der Server. Teile ihn also nicht.
 
 Invite people
 = Leute einladen
 
 Press <b>Copy invite link</b> and send it to your friends. The card <b>Can a friend join?</b> shows what works from outside. If something doesn't, see <a href="#reach">Help friends reach your server</a>.
-= Drücke <b>Copy invite link</b> und schick den Link deinen Freunden. Die Karte <b>Can a friend join?</b> zeigt, was von außen funktioniert. Wenn etwas nicht klappt, hilft <a href="#reach">Den Server erreichbar machen</a>.
+= Drücke <b>Einladungslink kopieren</b> und schick den Link deinen Freunden. Die Karte <b>Kann ein Freund beitreten?</b> zeigt, was von außen funktioniert. Wenn etwas nicht klappt, hilft <a href="#reach">Den Server erreichbar machen</a>.
 
 Keep it running
 = Dauerhaft laufen lassen
@@ -2156,7 +2156,7 @@ Keep it running
 = Schalte im Menü des Symbols neben der Uhr <b>Start with Windows</b> ein.
 
 Under <b>Advanced</b>, <b>Install Veyra Server for me</b> puts it in your programs folder.
-= Unter <b>Advanced</b> kannst du das Programm mit <b>Install Veyra Server for me</b> fest installieren.
+= Unter <b>Erweitert</b> kannst du das Programm mit <b>Veyra Server für mich installieren</b> fest installieren.
 
 Set up <a href="#server-care">automatic backups</a>.
 = Richte <a href="#server-care">automatische Backups</a> ein.
@@ -2180,7 +2180,7 @@ ssh -L 7100:127.0.0.1:7100 you@your-server
 = ssh -L 7100:127.0.0.1:7100 du@dein-server
 
 Enter the <b>Community name</b>, choose how people reach you and press <b>Start my server</b>. Become the owner with the link under <b>Become the owner</b>, which works once, then copy the invite.
-= Die Seite ist bisher nur auf Englisch. Gib unter <b>Community name</b> einen Namen ein, wähle, wie dich andere erreichen, und drücke <b>Start my server</b>. Öffne den Link unter <b>Become the owner</b>, der nur einmal funktioniert, und kopiere dann die Einladung.
+= Gib unter <b>Name der Community</b> einen Namen ein, wähle, wie dich andere erreichen, und drücke <b>Meinen Server starten</b>. Öffne den Link unter <b>Eigentümer werden</b>, der nur einmal funktioniert, und kopiere dann die Einladung.
 
 Set it up without a browser
 = Ohne Browser einrichten
@@ -2204,22 +2204,22 @@ port forwarding cgnat router upnp nat firewall connect outside network tailscale
 = portweiterleitung portfreigabe cgnat router upnp nat firewall verbinden netzwerk tailscale
 
 Your server is running, but friends can't get in? The Network page tells you why.
-= Dein Server läuft, aber deine Freunde können nicht beitreten? Die Seite „Network“ zeigt dir, woran es liegt.
+= Dein Server läuft, aber deine Freunde können nicht beitreten? Die Seite „Netzwerk“ zeigt dir, woran es liegt.
 
 What "Can people reach you?" means
-= Das bedeutet „Can people reach you?“
+= Das bedeutet „Kann man dich erreichen?“
 
 The server answers on its public address. Send the invite.
 = Der Server antwortet unter seiner öffentlichen Adresse. Du kannst die Einladung verschicken.
 
 Probably
-= Wahrscheinlich (Probably)
+= Wahrscheinlich
 
 Your router forwards the ports but can't test itself. Ask a friend to try the invite, or press <b>Check from outside</b>. That check uses an outside service, which learns your address.
-= Dein Router leitet die Ports weiter, kann das aber nicht selbst testen. Bitte jemanden, die Einladung auszuprobieren, oder drücke <b>Check from outside</b>. Dabei erfährt ein externer Dienst deine Adresse.
+= Dein Router leitet die Ports weiter, kann das aber nicht selbst testen. Bitte jemanden, die Einladung auszuprobieren, oder drücke <b>Von außen prüfen</b>. Dabei erfährt ein externer Dienst deine Adresse.
 
 Local only
-= Nur lokal (Local only)
+= Nur lokal
 
 Your router didn't open the way by itself. Switch on UPnP in the router, or forward the ports below by hand. Routers often call this port forwarding or virtual server.
 = Dein Router hat die Ports nicht automatisch geöffnet. Schalte UPnP im Router ein oder leite die Ports unten von Hand weiter. Im Router heißt das oft Portweiterleitung, Portfreigabe oder virtueller Server.
@@ -2227,8 +2227,8 @@ Your router didn't open the way by itself. Switch on UPnP in the router, or forw
 No (CGNAT)
 = Nein (CGNAT)
 
-Your internet provider shares one public address between many customers, so port forwarding can't work. You have three options:
-= Dein Internetanbieter teilt eine öffentliche Adresse auf viele Kunden auf, deshalb funktioniert keine Portweiterleitung. Du hast drei Möglichkeiten:
+Your internet provider shares one public address between many customers, so port forwarding can't work. You have four options:
+= Dein Internetanbieter teilt eine öffentliche Adresse auf viele Kunden auf, deshalb funktioniert keine Portweiterleitung. Du hast vier Möglichkeiten:
 
 Ask your provider for a public IPv4 address.
 = Bitte deinen Anbieter um eine öffentliche IPv4-Adresse.
@@ -2297,7 +2297,7 @@ Your public address probably changed. A free dynamic DNS name keeps working when
 = Wahrscheinlich hat sich deine öffentliche Adresse geändert. Ein kostenloser DynDNS-Name funktioniert auch dann weiter. Trage ihn als öffentliche Adresse ein.
 
 HTTPS keeps "getting a certificate"
-= Bei HTTPS steht ständig „getting a certificate“
+= Bei HTTPS steht ständig „Zertifikat wird geholt“
 
 The domain has to point at your public address, and port 443 has to reach this computer.
 = Die Domain muss auf deine öffentliche Adresse zeigen, und dieser Computer muss über Port 443 erreichbar sein.
@@ -2315,7 +2315,7 @@ Open the server's <b>Backup</b> page and set a passphrase.
 = Öffne im Server die Seite <b>Backup</b> und lege eine Passphrase fest.
 
 Under <b>Automatic backups</b>, choose every night or once a week, and how many to keep.
-= Wähle unter <b>Automatic backups</b>, ob jede Nacht oder einmal pro Woche gesichert wird und wie viele Backups behalten werden.
+= Wähle unter <b>Automatische Backups</b>, ob jede Nacht oder einmal pro Woche gesichert wird und wie viele Backups behalten werden.
 
 Choose a folder on another disk, a USB drive or a network share.
 = Wähle einen Ordner auf einer anderen Festplatte, einem USB-Laufwerk oder einer Netzwerkfreigabe.
@@ -2333,7 +2333,7 @@ Copy the newest backup to the new computer and start Veyra Server there.
 = Kopiere das neueste Backup auf den neuen Computer und starte dort Veyra Server.
 
 On the first page, choose <b>I have a backup from another computer</b>.
-= Wähle auf der ersten Seite <b>I have a backup from another computer</b>.
+= Wähle auf der ersten Seite <b>Ich habe ein Backup von einem anderen Computer</b>.
 
 Turn the old server off. Only one of the two may run.
 = Schalte den alten Server aus. Es darf immer nur einer von beiden laufen.
@@ -2342,22 +2342,22 @@ Members reconnect by themselves if the address they use now leads to the new com
 = Mitglieder verbinden sich automatisch wieder, wenn die bisherige Adresse zum neuen Computer führt.
 
 Health page
-= Die Seite „Health“
+= Die Seite „Zustand“
 
 <b>Health</b> warns you early about a filling disk, a backup that failed or is too old, and a newer version.
-= <b>Health</b> warnt dich frühzeitig, wenn die Festplatte voll wird oder ein Backup fehlgeschlagen oder zu alt ist. Auch neue Versionen werden dort angezeigt.
+= <b>Zustand</b> warnt dich frühzeitig, wenn die Festplatte voll wird oder ein Backup fehlgeschlagen oder zu alt ist. Auch neue Versionen werden dort angezeigt.
 
 Large communities
 = Große Communitys
 
 A new server keeps everything in one local database. Under <b>Advanced</b>, <b>Database</b> you can move it to PostgreSQL. The server compares every row before it switches over.
-= Ein neuer Server speichert alles in einer lokalen Datenbank. Unter <b>Advanced</b>, <b>Database</b> kannst du zu PostgreSQL wechseln. Der Server vergleicht jede Zeile, bevor er umschaltet.
+= Ein neuer Server speichert alles in einer lokalen Datenbank. Unter <b>Erweitert</b>, <b>Datenbank</b> kannst du zu PostgreSQL wechseln. Der Server vergleicht jede Zeile, bevor er umschaltet.
 
 When something is wrong
 = Wenn etwas nicht stimmt
 
 The <b>Logs</b> page has <b>Download for support</b>. Read through the file before you give it to someone.
-= Auf der Seite <b>Logs</b> findest du <b>Download for support</b>. Lies die Datei durch, bevor du sie jemandem gibst.
+= Auf der Seite <b>Protokoll</b> findest du <b>Für den Support herunterladen</b>. Lies die Datei durch, bevor du sie jemandem gibst.
 
 keys hotkey keybind keyboard accessibility
 = tasten tastenkombination hotkey tastatur shortcut barrierefreiheit
@@ -3181,16 +3181,16 @@ For this, Veyra keeps a locked copy of the files you send in private chats on yo
 Encryption for text channels
 = Verschlüsselung für Textkanäle
 
-End-to-end encryption for community text channels is built, but switched off. It stays off until it has been checked independently. Until then, please assume that whoever runs the server can read every text channel. This is how it will work:
-= Die Ende-zu-Ende-Verschlüsselung für Textkanäle von Communitys ist gebaut, aber ausgeschaltet. Das bleibt so, bis sie unabhängig geprüft ist. Geh bis dahin davon aus, dass der Serverbetreiber jeden Textkanal lesen kann. So wird sie funktionieren:
+This is an optional trial, and it is off by default. Nobody outside the project has reviewed it, so keep your most private things in private chats. If the owner of a server switches on <b>Allow encrypted channels</b> in Veyra Server, its communities can encrypt their text channels:
+= Das ist ein optionaler Test, der standardmäßig ausgeschaltet ist. Noch hat ihn niemand außerhalb des Projekts geprüft, deshalb gehören sehr private Dinge weiter in private Chats. Wenn der Betreiber in Veyra Server <b>Verschlüsselte Kanäle erlauben</b> einschaltet, können die Communitys dort ihre Textkanäle verschlüsseln:
 
-Whoever manages the community switches it on for each channel. A lock at the top of the channel lists every device that holds the keys.
-= Wer die Community verwaltet, schaltet sie für jeden Kanal einzeln ein. Ein Schloss oben im Kanal zeigt alle Geräte, die die Schlüssel haben.
+Whoever manages the community decides which channels are encrypted. Such a channel has a lock at the top, which lists every device that holds the keys. A text channel without a lock can be read by whoever runs the server.
+= Wer die Community verwaltet, entscheidet, welche Kanäle verschlüsselt sind. Ein solcher Kanal hat oben ein Schloss, das alle Geräte mit den Schlüsseln zeigt. Einen Textkanal ohne Schloss kann der Betreiber des Servers lesen.
 
 Messages from before it was switched on stay readable for the server.
 = Nachrichten aus der Zeit vor dem Einschalten bleiben für den Server lesbar.
 
-Webhooks, followed channels and link previews won't work in encrypted channels. The search will cover only what your device has opened.
+Webhooks, followed channels and link previews don't work in encrypted channels. The search covers only what your device has opened.
 = Webhooks, gefolgte Kanäle und Linkvorschauen funktionieren in verschlüsselten Kanälen nicht. Die Suche findet dort nur, was dein Gerät schon geöffnet hat.
 
 The small arrow beside mute and deafen changes your microphone, your speakers and their volume. A press on someone's <b>LIVE</b> badge in the channel list shows you their screen.
@@ -3216,3 +3216,63 @@ New group
 
 Call the open private chat
 = Im geöffneten privaten Chat anrufen
+
+Two chats side by side
+= Zwei Chats nebeneinander
+
+Several accounts on one PC
+= Mehrere Konten auf einem PC
+
+23 December, evening
+= 23. Dezember, abends
+
+Two chats at a glance
+= Zwei Chats auf einen Blick
+
+Two chats next to each other, several accounts on one PC, servers at home that friends can reach without open ports, server pages in German, more speed in big communities, and an optional trial of encrypted text channels.
+= Zwei Chats nebeneinander, mehrere Konten auf einem PC, Server zu Hause, die Freunde auch ohne offene Ports erreichen, Serverseiten auf Deutsch, mehr Tempo in großen Communitys und ein optionaler Test verschlüsselter Textkanäle.
+
+On Windows, right-click Veyra on the taskbar to open a recent chat or to mute yourself.
+= Klicke unter Windows mit der rechten Maustaste auf Veyra in der Taskleiste, um einen der letzten Chats zu öffnen oder dich stummzuschalten.
+
+A forwarded message keeps its pictures and files. People who can see the original channel can jump there from it. Forwarded messages can't be edited.
+= Eine weitergeleitete Nachricht behält ihre Bilder und Dateien. Wer den ursprünglichen Kanal sehen kann, springt von dort zum Original. Bearbeiten lässt sie sich nicht mehr.
+
+Right-click a channel, a thread or a private chat and choose <b>Open beside</b>. [[Ctrl+\]] moves between the two. <b>Open in its own window</b> gives the chat a separate window.
+= Klicke mit der rechten Maustaste auf einen Kanal, einen Thread oder einen privaten Chat und wähle <b>Daneben öffnen</b>. Mit [[Ctrl+\]] wechselst du zwischen den beiden. Mit <b>In eigenem Fenster öffnen</b> bekommt der Chat ein eigenes Fenster.
+
+Use several accounts
+= Mehrere Konten verwenden
+
+Click your name at the bottom left and choose <b>Switch account</b>, then <b>Add account</b>. Each account has its own key, chats, settings and backup. One is in use at a time, and Veyra restarts when you switch.
+= Klicke unten links auf deinen Namen und wähle <b>Konto wechseln</b>, dann <b>Konto hinzufügen</b>. Jedes Konto hat seinen eigenen Schlüssel, eigene Chats, Einstellungen und ein eigenes Backup. Es ist immer nur eines aktiv, und beim Wechseln startet Veyra neu.
+
+Go through a relay, as described <a href="#reach-relay">below</a>.
+= Nutze ein Relay, wie <a href="#reach-relay">weiter unten</a> beschrieben.
+
+Without open ports
+= Ohne offene Ports
+
+If you can't open ports, friends can reach your server through a relay. That is another Veyra server that can be reached from outside, whose owner has switched on <b>Help other servers be reachable</b> on the <b>Network</b> page.
+= Wenn du keine Ports öffnen kannst, erreichen Freunde deinen Server über ein Relay. Das ist ein anderer Veyra Server, der von außen erreichbar ist und dessen Betreiber auf der Seite <b>Netzwerk</b> die Option <b>Anderen Servern helfen, erreichbar zu sein</b> eingeschaltet hat.
+
+Ask the owner of one such server for its address. Two are better, in case one is off.
+= Frag den Betreiber eines solchen Servers nach der Adresse. Besser sind zwei, falls einer ausfällt.
+
+On your own server, open <b>Network</b>, go to <b>Without open ports</b> and switch on <b>Reach this server through relays</b>.
+= Öffne auf deinem eigenen Server die Seite <b>Netzwerk</b> und schalte unter <b>Ohne offene Ports</b> die Option <b>Diesen Server über Relays erreichen</b> ein.
+
+Enter the addresses, up to four, and send your friends a new invite link.
+= Trage die Adressen ein, höchstens vier, und schick deinen Freunden einen neuen Einladungslink.
+
+A relay passes the connection along and can't read it. Chat, pictures and files work this way. Calls don't go through a relay yet.
+= Ein Relay reicht die Verbindung weiter und kann nichts mitlesen. Chat, Bilder und Dateien funktionieren so. Anrufe laufen noch nicht über ein Relay.
+
+Relay
+= Relay
+
+A server that passes connections along without being able to read them.
+= Ein Server, der Verbindungen weiterreicht, ohne mitlesen zu können.
+
+Move to the other chat, with two side by side
+= Zum anderen Chat wechseln, wenn zwei nebeneinander offen sind

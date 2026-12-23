@@ -171,7 +171,7 @@
 <div class="setup" id="setup">
 <h3>Bau deine eigene Insel</h3>
 <p>Die Server-App ist ein einziges Programm mit einer Einrichtungsseite. In vier kurzen Schritten ist alles bereit:</p>
-<ol><li>Gib deiner Community einen Namen.</li><li>Lass den Zugang über deinen Router automatisch einrichten oder nutze deine eigene Domain.</li><li>Lass die Sprachkanäle an und speichere dort auf Wunsch auch deine eigenen Dateien.</li><li>Schick deinen Freunden die Einladung.</li></ol>
+<ol><li>Gib deiner Community einen Namen.</li><li>Lass den Zugang über deinen Router automatisch einrichten, nutze deine eigene Domain oder den Server eines Freundes als Zwischenstation.</li><li>Lass die Sprachkanäle an und speichere dort auf Wunsch auch deine eigenen Dateien.</li><li>Schick deinen Freunden die Einladung.</li></ol>
 </div>
 <div class="bay"><svg class="plot" id="plot" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Eine Insel bei Nacht mit einem Haus, einem Leuchtturm, Lautsprechern und einem Bootshaus, und zwei Boote, die ankommen.">
 <defs>
@@ -235,7 +235,7 @@
 </article>
 <article>
 <div class="pic seal on" id="seal"><b>🔊 Lagerfeuer</b><span id="sealed"><svg aria-hidden="true"><use href="#lock"/></svg>Ende-zu-Ende-verschlüsselt</span><label><input type="checkbox" id="r-seal" checked><i></i>Anrufe verschlüsseln</label></div>
-<h3>Community-Anrufe mit Schloss</h3><p>Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. In neuen Communitys ist das von Anfang an so. Textkanäle sind es noch nicht: Wer den Server betreibt, kann sie lesen. Ihre Verschlüsselung ist schon gebaut, bleibt aber ausgeschaltet, bis sie unabhängig geprüft ist. <a href="help/#encryption">Wer kann was lesen?</a></p>
+<h3>Community-Anrufe mit Schloss</h3><p>Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. In neuen Communitys ist das von Anfang an so. Textkanäle sind es normalerweise nicht: Wer den Server betreibt, kann sie lesen. Ihre Verschlüsselung ist ein optionaler Test, der standardmäßig ausgeschaltet ist und den noch niemand außerhalb des Projekts geprüft hat. <a href="help/#encryption">Wer kann was lesen?</a></p>
 </article>
 </div>
 </div>
@@ -302,7 +302,7 @@
 <div class="self" id="self"></div>
 </article>
 <article class="t-more"><h3>Und alles für den Alltag</h3>
-<ul class="wall"><li>Antworten</li><li>Reaktionen</li><li>Umfragen</li><li>Threads</li><li>Forenkanäle</li><li>Sprachnachrichten</li><li>Ankündigungskanäle</li><li>Bühnenkanäle</li><li>Suche</li><li>Posteingang für Erwähnungen</li><li>Geplante Nachrichten</li><li>Erinnerungen an jede Nachricht</li><li>Entwürfe</li><li>Rückgängig machen in jedem Textfeld</li><li>Gespeicherte Nachrichten</li><li>Weiterleiten</li><li>Angepinnte Nachrichten</li><li>Profile und Abzeichen</li><li>Sehen, wer gerade im Sprachkanal ist</li><li>Nachrichtenanfragen</li><li>Gruppenbilder</li><li>Rechtschreibprüfung</li><li>Vorlesen</li><li>Hoher Kontrast</li><li>Auf Deutsch und Englisch</li><li>Rechtsklick-Menüs überall</li><li>Größerer Text</li><li>Komplett per Tastatur bedienbar</li><li>Streamer-Modus</li><li>Webhooks</li><li>Community-Vorlagen</li><li>Neue Mitglieder freischalten</li><li>Ordner für Communitys</li><li>Deine Chats auf einem neuen Gerät</li><li>Daten exportieren oder löschen</li></ul></article>
+<ul class="wall"><li>Antworten</li><li>Reaktionen</li><li>Umfragen</li><li>Threads</li><li>Zwei Chats nebeneinander</li><li>Mehrere Konten auf einem PC</li><li>Forenkanäle</li><li>Sprachnachrichten</li><li>Ankündigungskanäle</li><li>Bühnenkanäle</li><li>Suche</li><li>Posteingang für Erwähnungen</li><li>Geplante Nachrichten</li><li>Erinnerungen an jede Nachricht</li><li>Entwürfe</li><li>Rückgängig machen in jedem Textfeld</li><li>Gespeicherte Nachrichten</li><li>Weiterleiten</li><li>Angepinnte Nachrichten</li><li>Profile und Abzeichen</li><li>Sehen, wer gerade im Sprachkanal ist</li><li>Nachrichtenanfragen</li><li>Gruppenbilder</li><li>Rechtschreibprüfung</li><li>Vorlesen</li><li>Hoher Kontrast</li><li>Auf Deutsch und Englisch</li><li>Rechtsklick-Menüs überall</li><li>Größerer Text</li><li>Komplett per Tastatur bedienbar</li><li>Streamer-Modus</li><li>Webhooks</li><li>Community-Vorlagen</li><li>Neue Mitglieder freischalten</li><li>Ordner für Communitys</li><li>Deine Chats auf einem neuen Gerät</li><li>Daten exportieren oder löschen</li></ul></article>
 </div>
 </div>
 </section>
@@ -342,7 +342,7 @@
 </div>
 <div>
 <h3>Rust</h3>
-<p class="size">Rund 330.000 Zeilen</p>
+<p class="size">Rund 340.000 Zeilen</p>
 <p>Rust übernimmt alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.</p>
 <p>Die Beweise gelten für die Regeln, nicht für diesen Teil. Der Rust-Code wird mit gewöhnlichen Tests geprüft.</p>
 <p>Rattle läuft bisher nur unter Linux mit 64-Bit-Prozessoren von Intel und AMD. Server unter Windows verwenden eine Rust-Kopie derselben Regeln, und Tests vergleichen beide anhand tausender zufälliger Fälle.</p>
@@ -373,9 +373,10 @@
 <li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, nachts</time><h3>Schlösser, Bots und ein Soundboard</h3><p>Ende-zu-Ende-verschlüsselte Anrufe in Communitys, verschwindende Nachrichten, Fotos ohne versteckte Metadaten, Bots mit Slash-Befehlen, ein Soundboard, verschlüsselte Server-Backups und ein Installationsprogramm.</p></div><svg class="extra whale" aria-hidden="true"><use href="#whale"/></svg></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, morgens</time><h3>Bühnen, zuverlässigere Chats und Hilfe</h3><p>Bühnenkanäle, Ankündigungen zum Folgen, Beitrittsanfragen, private Nachrichten, die bei einem Serverausfall einen anderen Weg finden, mehr Werkzeuge für Serverbetreiber und ein Hilfebereich auf Englisch und Deutsch.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, nachmittags</time><h3>Veyra spricht Deutsch</h3><p>Die App auf Deutsch und Englisch, Rechtsklick-Menüs fast überall, ein Fenster mit allen Neuigkeiten, private Dateien, die man beim Absender erneut anfordern kann, und eigener Speicher, der über mehrere Relays erreichbar bleibt.</p></div></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Tests und Feinschliff</h3><ul><li>Die neuesten Funktionen unter Windows und Linux testen</li><li>Anrufe, Bots und Server-Backups verfeinern</li><li>Die neue Verschlüsselung für Textkanäle prüfen</li></ul></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Als Nächstes in Sicht</time><h3>Anrufe zwischen Heimnetzen</h3><p>Zuverlässige Anrufe zwischen verschiedenen Heimnetzen und geringerer Speicherverbrauch unter Windows.</p></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Weiter draußen</time><h3>Verschlüsselung für jeden Kanal</h3><p>Verschlüsselte Textkanäle, sobald sie unabhängig geprüft sind, und die App in weiteren Sprachen.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, abends</time><h3>Zwei Chats auf einen Blick</h3><p>Zwei Chats nebeneinander, mehrere Konten auf einem PC, Server zu Hause, die Freunde auch ohne offene Ports erreichen, Serverseiten auf Deutsch, mehr Tempo in großen Communitys und ein optionaler Test verschlüsselter Textkanäle.</p></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Tests und Feinschliff</h3><ul><li>Die neuesten Funktionen unter Windows und Linux testen</li><li>Anrufe, Bots und Server-Backups verfeinern</li><li>Die optionale Verschlüsselung für Textkanäle testen</li></ul></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Als Nächstes in Sicht</time><h3>Anrufe zwischen Heimnetzen</h3><p>Anrufe über Server zu Hause, auch ohne offene Ports, und geringerer Speicherverbrauch unter Windows.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Weiter draußen</time><h3>Verschlüsselung für jeden Kanal</h3><p>Textkanäle, die von Anfang an verschlüsselt sind, sobald jemand außerhalb des Projekts die Verschlüsselung geprüft hat, und die App in weiteren Sprachen.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>Der Hafen</time><h3>Ein erster öffentlicher Download</h3><p>Das Installationsprogramm und signierte Updates sind fertig. Einen Termin für die Veröffentlichung gibt es noch nicht.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Jenseits der Karte</time><h3>Mac und Handys</h3><p>macOS ist noch nicht getestet. Handy-Apps sind denkbar, aber noch nicht beschlossen.</p></div></li>
 </ol>
