@@ -472,8 +472,8 @@ Uploads can't push storage past its limit.
 Rust
 = Rust
 
-About 340,000 lines
-= Rund 340.000 Zeilen
+About 360,000 lines
+= Rund 360.000 Zeilen
 
 Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.
 = Rust übernimmt alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.
@@ -1090,8 +1090,8 @@ Be told about more
 Under <b>App behaviour</b> you can add <b>Words that notify me</b> and switch on <b>Tell me when a friend comes online</b>.
 = Unter <b>App-Verhalten</b> kannst du <b>Wörter, die mich benachrichtigen</b> festlegen und <b>Bescheid geben, wenn Freunde online kommen</b> einschalten.
 
-avatar picture photo banner bio nickname pronouns badge online idle invisible switch second two accounts
-= avatar bild foto banner bio nickname pronomen abzeichen online abwesend unsichtbar wechseln zweites zwei konten
+avatar picture photo banner bio nickname pronouns badge online idle invisible switch second two accounts short name typing
+= avatar bild foto banner bio nickname pronomen abzeichen online abwesend unsichtbar wechseln zweites zwei konten kurzname tippen
 
 Choose how others see you, everywhere or in a single community.
 = Lege fest, wie andere dich sehen, überall oder nur in einer einzelnen Community.
@@ -1225,8 +1225,8 @@ Add a friend
 Open <b>Direct messages</b> at the top left, then <b>Friends</b> and <b>Add friend</b>.
 = Öffne oben links <b>Direktnachrichten</b>, dann <b>Freunde</b> und dort <b>Freund hinzufügen</b>.
 
-Paste their friend link or Veyra ID.
-= Füge den Freundschaftslink oder die Veyra-ID der anderen Person ein.
+Paste their friend link or Veyra ID, or type their short name.
+= Füge den Freundschaftslink oder die Veyra-ID der anderen Person ein oder gib ihren Kurznamen ein.
 
 Press <b>Send request</b>.
 = Drücke <b>Anfrage senden</b>.
@@ -1384,8 +1384,8 @@ A link that leaves Veyra shows its real address first and warns about look-alike
 While you stream
 = Während du streamst
 
-<b>Streamer mode</b> hides addresses, invites, email addresses and the text in notifications.
-= Der <b>Streamer-Modus</b> verbirgt Adressen, Einladungen, E-Mail-Adressen und den Text in Benachrichtigungen.
+<b>Streamer mode</b> hides addresses, invites, email addresses and the text in notifications. It can also silence sounds and hold back pop-ups.
+= Der <b>Streamer-Modus</b> verbirgt Adressen, Einladungen, E-Mail-Adressen und den Text in Benachrichtigungen. Auf Wunsch schaltet er auch Töne und Pop-ups aus.
 
 voice video camera ring stage raise hand soundboard channel
 = sprache stimme video kamera klingeln anruf bühne hand heben soundboard kanal telefonieren
@@ -1636,8 +1636,8 @@ Plan a game night, a stream or a meeting, and see who is interested.
 Create an event
 = Ein Event erstellen
 
-Open <b>Events</b> in the community and press <b>Create event</b>. You need the <b>Manage events</b> permission.
-= Öffne in der Community <b>Events</b> und drücke <b>Event erstellen</b>. Du brauchst die Berechtigung <b>Events verwalten</b>.
+Open <b>Events</b> in the community and press <b>Create event</b>. You need the <b>Create events</b> or <b>Manage events</b> permission.
+= Öffne in der Community <b>Events</b> und drücke <b>Event erstellen</b>. Du brauchst die Berechtigung <b>Events erstellen</b> oder <b>Events verwalten</b>.
 
 Give it a name, a start and an end.
 = Gib einen Namen, einen Beginn und ein Ende an.
@@ -1654,8 +1654,8 @@ Everyone sees the time in their own time zone. An event in a private channel is 
 Say that you're interested
 = Interesse zeigen
 
-Press <b>Interested</b> on the event. Under <b>Remind me</b> you choose when your computer reminds you. Veyra has to be running for that.
-= Drücke beim Event auf <b>Interessiert</b>. Unter <b>Erinnern</b> legst du fest, wann dich dein Computer erinnert. Veyra muss dafür laufen.
+Press <b>Interested</b> on the event, and Veyra tells you when it starts. If Veyra was closed, it tells you when you open it. Under <b>Remind me</b> you can also choose a time before the event.
+= Drücke beim Event auf <b>Interessiert</b>, dann sagt Veyra dir Bescheid, wenn es losgeht. War Veyra geschlossen, erfährst du es beim nächsten Öffnen. Unter <b>Erinnern</b> kannst du dich auch schon vorher erinnern lassen.
 
 Share or cancel it
 = Teilen oder absagen
@@ -2008,8 +2008,8 @@ What each role may do. <b>View as role</b> previews it
 Members
 = Mitglieder
 
-Search people, and give or take roles for many at once
-= Leute suchen und vielen auf einmal Rollen geben oder entziehen
+Search people, and change roles, time out, kick or ban many at once
+= Leute suchen und bei vielen auf einmal Rollen ändern, Timeouts geben, kicken oder bannen
 
 Channels
 = Kanäle
@@ -2020,14 +2020,14 @@ Names, topics, slow mode, and who may see and write
 Invites
 = Einladungen
 
-Active invites, a pause switch and a custom invite link
-= Aktive Einladungen, ein Schalter zum Pausieren und ein eigener Einladungslink
+Active invites, a pause for an hour, a day or longer, and a custom invite link
+= Aktive Einladungen, Pausen für eine Stunde, einen Tag oder länger und ein eigener Einladungslink
 
 AutoMod
 = AutoMod
 
-Blocked words, links, mention spam and flooding
-= Gesperrte Wörter, Links, Massenerwähnungen und Spam
+Blocked words with starter lists, links, mention spam and flooding
+= Gesperrte Wörter mit fertigen Listen für den Anfang, Links, Massenerwähnungen und Spam
 
 Joining
 = Beitritt
@@ -2062,8 +2062,8 @@ Open <b>Community settings</b>, then <b>AutoMod</b>.
 Start <b>Lockdown</b>. Until it ends, members without a role can read but not write, react or join voice.
 = Starte den <b>Lockdown</b>. Bis er endet, können Mitglieder ohne Rolle lesen, aber nicht schreiben, reagieren oder Sprachkanälen beitreten.
 
-Pause the invites under <b>Invites</b>.
-= Pausiere die Einladungen unter <b>Einladungen</b>.
+Open <b>Invites</b> and use <b>Pause invites</b>. <b>Pause new private chats between members</b> protects your members from unwanted messages.
+= Öffne <b>Einladungen</b> und nutze <b>Einladungen pausieren</b>. Mit <b>Neue private Chats zwischen Mitgliedern pausieren</b> schützt du deine Mitglieder vor unerwünschten Nachrichten.
 
 Announcements
 = Ankündigungen
@@ -2129,13 +2129,13 @@ Put the program in a folder you keep and double-click it. If Windows Firewall as
 = Speichere das Programm in einem festen Ordner und doppelklicke darauf. Wenn die Windows-Firewall nachfragt, erlaube den Zugriff.
 
 The setup page opens in your browser. If it doesn't, right-click the Veyra Server icon beside the clock and choose <b>Open Veyra Server</b>.
-= Die Einrichtungsseite öffnet sich im Browser. Falls sie sich nicht öffnet, klicke mit der rechten Maustaste auf das Symbol von Veyra Server neben der Uhr und wähle <b>Open Veyra Server</b>.
+= Die Einrichtungsseite öffnet sich im Browser. Falls sie sich nicht öffnet, klicke mit der rechten Maustaste auf das Symbol von Veyra Server neben der Uhr und wähle <b>Veyra Server öffnen</b>.
 
 Enter a <b>Community name</b> and leave the network on <b>Automatic</b> unless you know you need something else.
 = Gib unter <b>Name der Community</b> einen Namen ein und lass das Netzwerk auf <b>Automatisch</b>, es sei denn, du brauchst etwas anderes.
 
-Choose voice and storage, then press <b>Start my server</b>.
-= Wähle Sprache und Speicher aus und drücke <b>Meinen Server starten</b>.
+Choose voice and storage, decide whether to <b>Take part in the Veyra network</b>, then press <b>Start my server</b>. <a href="#reach-network">What the network does</a>
+= Wähle Sprache und Speicher aus, entscheide, ob du <b>Am Veyra-Netzwerk teilnehmen</b> möchtest, und drücke <b>Meinen Server starten</b>. <a href="#reach-network">Was das Netzwerk macht</a>
 
 Become the owner
 = Eigentümer werden
@@ -2153,7 +2153,7 @@ Keep it running
 = Dauerhaft laufen lassen
 
 <b>Start with Windows</b> is in the menu of the icon beside the clock.
-= Schalte im Menü des Symbols neben der Uhr <b>Start with Windows</b> ein.
+= Schalte im Menü des Symbols neben der Uhr <b>Mit Windows starten</b> ein.
 
 Under <b>Advanced</b>, <b>Install Veyra Server for me</b> puts it in your programs folder.
 = Unter <b>Erweitert</b> kannst du das Programm mit <b>Veyra Server für mich installieren</b> fest installieren.
@@ -2653,8 +2653,8 @@ More pages
 On this page
 = Auf dieser Seite
 
-Written for the development version of 23 December 2026. Veyra is experimental, and its security has not been audited.
-= Stand: Entwicklungsversion vom 23. Dezember 2026. Veyra ist experimentell, und die Sicherheit wurde nicht unabhängig geprüft.
+Written for the development version of 24 December 2026. Veyra is experimental, and its security has not been audited.
+= Stand: Entwicklungsversion vom 24. Dezember 2026. Veyra ist experimentell, und die Sicherheit wurde nicht unabhängig geprüft.
 
 general
 = allgemein
@@ -3244,8 +3244,8 @@ Right-click a channel, a thread or a private chat and choose <b>Open beside</b>.
 Use several accounts
 = Mehrere Konten verwenden
 
-Click your name at the bottom left and choose <b>Switch account</b>, then <b>Add account</b>. Each account has its own key, chats, settings and backup. One is in use at a time, and Veyra restarts when you switch.
-= Klicke unten links auf deinen Namen und wähle <b>Konto wechseln</b>, dann <b>Konto hinzufügen</b>. Jedes Konto hat seinen eigenen Schlüssel, eigene Chats, Einstellungen und ein eigenes Backup. Es ist immer nur eines aktiv, und beim Wechseln startet Veyra neu.
+Click your name at the bottom left and choose <b>Switch account</b>, then <b>Add account</b>. Each account has its own key, chats, settings and backup. One is in use at a time. The window stays open while you switch.
+= Klicke unten links auf deinen Namen und wähle <b>Konto wechseln</b>, dann <b>Konto hinzufügen</b>. Jedes Konto hat seinen eigenen Schlüssel, eigene Chats, Einstellungen und ein eigenes Backup. Es ist immer nur eines aktiv. Beim Wechseln bleibt das Fenster offen.
 
 Go through a relay, as described <a href="#reach-relay">below</a>.
 = Nutze ein Relay, wie <a href="#reach-relay">weiter unten</a> beschrieben.
@@ -3253,8 +3253,8 @@ Go through a relay, as described <a href="#reach-relay">below</a>.
 Without open ports
 = Ohne offene Ports
 
-If you can't open ports, friends can reach your server through a relay. That is another Veyra server that can be reached from outside, whose owner has switched on <b>Help other servers be reachable</b> on the <b>Network</b> page.
-= Wenn du keine Ports öffnen kannst, erreichen Freunde deinen Server über ein Relay. Das ist ein anderer Veyra Server, der von außen erreichbar ist und dessen Betreiber auf der Seite <b>Netzwerk</b> die Option <b>Anderen Servern helfen, erreichbar zu sein</b> eingeschaltet hat.
+If you can't open ports, friends can reach your server through a relay. That is another Veyra server that can be reached from outside and that has <b>Help other servers be reachable</b> switched on. Taking part in the Veyra network does that.
+= Wenn du keine Ports öffnen kannst, erreichen Freunde deinen Server über ein Relay. Das ist ein anderer Veyra Server, der von außen erreichbar ist und bei dem <b>Anderen Servern helfen, erreichbar zu sein</b> eingeschaltet ist. Wer am Veyra-Netzwerk teilnimmt, hat das automatisch an.
 
 Ask the owner of one such server for its address. Two are better, in case one is off.
 = Frag den Betreiber eines solchen Servers nach der Adresse. Besser sind zwei, falls einer ausfällt.
@@ -3276,3 +3276,105 @@ A server that passes connections along without being able to read them.
 
 Move to the other chat, with two side by side
 = Zum anderen Chat wechseln, wenn zwei nebeneinander offen sind
+
+Short names for finding friends
+= Kurznamen, um Freunde zu finden
+
+Your own typing style
+= Eigene Tippanzeige
+
+24 December, night
+= 24. Dezember, nachts
+
+Servers that help each other
+= Server, die sich gegenseitig helfen
+
+Short names for finding friends, servers that pass on connections for each other, faster account switching, your own typing style, notices when an event starts, join alerts, and many more tools for moderators.
+= Kurznamen, um Freunde zu finden, Server, die füreinander Verbindungen weiterreichen, schnellerer Kontowechsel, eigene Tippanzeigen, Hinweise zum Start eines Events, Warnungen bei Beitrittswellen und viele neue Werkzeuge für Moderatoren.
+
+Protecting the server network against misuse
+= Das Servernetzwerk besser gegen Missbrauch schützen
+
+Help other servers
+= Anderen Servern helfen
+
+Pass on connections for servers without open ports. Others can then see your server's address.
+= Reicht Verbindungen für Server ohne offene Ports weiter. Andere sehen dann die Adresse deines Servers.
+
+For a short name such as <code>salty#K7M2QX</code>, Veyra shows everyone it fits, with picture, ID and what you have in common. A short name is not proof of who someone is, so check before you send the request.
+= Bei einem Kurznamen wie <code>salty#K7M2QX</code> zeigt Veyra alle passenden Personen mit Bild, ID und euren Gemeinsamkeiten. Ein Kurzname beweist nicht, wer jemand ist. Sieh also genau hin, bevor du die Anfrage sendest.
+
+Get a short name
+= Einen Kurznamen sichern
+
+With a short name such as <code>salty#K7M2QX</code>, friends can find you without a link. Open <b>Settings</b>, <b>Profile</b>, <b>Short name</b>, choose a name and press <b>Claim</b>. The part after # belongs to your account and stays the same. You can change the name later, or give it up with <b>Take back</b>.
+= Mit einem Kurznamen wie <code>salty#K7M2QX</code> finden dich Freunde auch ohne Link. Öffne <b>Einstellungen</b>, <b>Profil</b>, <b>Kurzname</b>, wähle einen Namen und drücke <b>Sichern</b>. Der Teil nach dem # gehört zu deinem Konto und bleibt immer gleich. Den Namen kannst du später ändern oder mit <b>Zurücknehmen</b> wieder aufgeben.
+
+A short name is optional, and the list of names is public: anyone who runs a Veyra server can read your short name and your account ID. The list doesn't say which communities you are in.
+= Ein Kurzname ist freiwillig, und die Liste der Namen ist öffentlich: Wer einen Veyra Server betreibt, kann deinen Kurznamen und deine Konto-ID lesen. In welchen Communitys du bist, steht dort nicht.
+
+Choose your typing style
+= Deine Tippanzeige auswählen
+
+Under <b>Settings</b>, <b>Profile</b>, <b>Typing indicator</b> you choose what others see while you write, for example a wave, a pen or snow, with a colour and an emoji if you like. <b>Show everybody’s typing indicator the same way</b> switches the styles of other people off for you.
+= Unter <b>Einstellungen</b>, <b>Profil</b>, <b>Tippanzeige</b> wählst du, was andere sehen, während du schreibst, zum Beispiel eine Welle, einen Stift oder Schnee, auf Wunsch bunt und mit einem Emoji. Mit <b>Alle Tippanzeigen gleich darstellen</b> siehst du bei allen nur die normalen Punkte.
+
+For a single community, open its menu and choose <b>Privacy settings</b>. There you decide whether its members may start a private chat with you or add you to a group. Friends and chats you already have aren't affected.
+= Für eine einzelne Community wählst du in ihrem Menü <b>Privatsphäre-Einstellungen</b>. Dort legst du fest, ob ihre Mitglieder einen privaten Chat mit dir beginnen oder dich in eine Gruppe einladen dürfen. Für Freunde und Chats, die es schon gibt, ändert sich nichts.
+
+With <b>Pictures from people who aren't friends</b> under <b>Privacy &amp; safety</b>, such pictures can stay blurred until you click them. This happens on your computer, and nothing is sent anywhere.
+= Mit <b>Bilder von Leuten, die keine Freunde sind</b> unter <b>Privatsphäre &amp; Sicherheit</b> bleiben solche Bilder auf Wunsch unscharf, bis du darauf klickst. Das passiert auf deinem Computer, und es wird nichts verschickt.
+
+The people count
+= Die Zahl der Nutzer
+
+<b>Settings</b>, <b>About</b> shows roughly how many people used Veyra this month. For that, one of your servers counts you once a month. Other servers only see its total. You can switch this off under <b>Privacy &amp; safety</b> with <b>Count me</b>.
+= Unter <b>Einstellungen</b>, <b>Über</b> steht, wie viele Personen Veyra diesen Monat ungefähr genutzt haben. Dafür zählt dich einer deiner Server einmal im Monat mit. Andere Server sehen nur seine Gesamtzahl. Unter <b>Privatsphäre &amp; Sicherheit</b> kannst du das mit <b>Mich mitzählen</b> ausschalten.
+
+Communities also announce new events. If you don't want that, choose <b>Don't notify me about new events</b> in the community's notification settings. Under <b>Notify me about reactions</b> you decide which reactions you hear about.
+= Auch neue Events werden dir gemeldet. Wenn du das nicht möchtest, wähle in den Benachrichtigungseinstellungen der Community <b>Nicht über neue Events benachrichtigen</b>. Unter <b>Bei Reaktionen benachrichtigen</b> legst du fest, welche Reaktionen dir gemeldet werden.
+
+Type <code>@time 20:00</code> to insert a time that everyone sees in their own time zone.
+= Mit <code>@time 20:00</code> fügst du eine Uhrzeit ein, die alle in ihrer eigenen Zeitzone sehen.
+
+<b>Preview as a new member</b> on the pages <b>Joining</b> and <b>Rules screen</b> shows the rules, questions and welcome guide the way a newcomer meets them.
+= Mit <b>Als neues Mitglied ansehen</b> auf den Seiten <b>Beitritt</b> und <b>Regeln</b> siehst du die Regeln, Fragen und die Begrüßung so, wie neue Mitglieder sie erleben.
+
+In encrypted channels the server can't read along, so only the blocked words of AutoMod work there.
+= In verschlüsselten Kanälen kann der Server nicht mitlesen. Vom AutoMod wirken dort deshalb nur die gesperrten Wörter.
+
+When many people join at once, moderators get a notification and a red card above the channel list. Press <b>Review</b> to look at it, and <b>Resolved</b> when it is over.
+= Wenn viele Leute auf einmal beitreten, bekommen Moderatoren eine Benachrichtigung und eine rote Karte über der Kanalliste. Mit <b>Ansehen</b> prüfst du, was los ist, und mit <b>Erledigt</b> schließt du die Warnung.
+
+In the same setup you decide whether your server takes part in the <a href="#reach-network">Veyra network</a>.
+= Bei der Einrichtung entscheidest du auch, ob dein Server am <a href="#reach-network">Veyra-Netzwerk</a> teilnimmt.
+
+The Veyra network
+= Das Veyra-Netzwerk
+
+Servers in the Veyra network help each other. In the setup of a new server, <b>Take part in the Veyra network</b> is ticked, and you can untick it. A server you set up earlier asks once and changes nothing until you answer. You can change it at any time on the <b>Network</b> page.
+= Server im Veyra-Netzwerk helfen sich gegenseitig. Bei der Einrichtung eines neuen Servers ist <b>Am Veyra-Netzwerk teilnehmen</b> schon angekreuzt, und du kannst das Häkchen entfernen. Ein älterer Server fragt dich einmal und ändert nichts, bis du antwortest. Auf der Seite <b>Netzwerk</b> kannst du das jederzeit ändern.
+
+Your server passes on connections for servers without open ports. It can't read them, and it uses at most 2 MB a second and 100 GB a month.
+= Dein Server reicht Verbindungen für Server ohne offene Ports weiter. Mitlesen kann er nicht, und er nutzt dafür höchstens 2 MB pro Sekunde und 100 GB im Monat.
+
+It exchanges three small lists with other servers: short names, server addresses and a count of people. Messages and members are never part of them.
+= Er tauscht drei kleine Listen mit anderen Servern aus: Kurznamen, Serveradressen und die Zahl der Nutzer. Nachrichten und Mitglieder stehen nie darin.
+
+Once your server can be reached from outside, its address is public. If you host at home, that is the internet address of your own connection.
+= Sobald dein Server von außen erreichbar ist, ist seine Adresse öffentlich. Bei einem Server zu Hause ist das die Internetadresse deines eigenen Anschlusses.
+
+Short names are missing, or nobody is found
+= Kurznamen fehlen, oder es wird niemand gefunden
+
+Short names work only if one of your servers takes part in the Veyra network and can be reached right now. A friend link always works.
+= Kurznamen funktionieren nur, wenn einer deiner Server am Veyra-Netzwerk teilnimmt und gerade erreichbar ist. Ein Freundschaftslink funktioniert immer.
+
+Short name
+= Kurzname
+
+An optional public name such as salty#K7M2QX that helps friends find you.
+= Ein freiwilliger, öffentlicher Name wie salty#K7M2QX, mit dem Freunde dich finden.
+
+Switch to your first account, up to 9 for the ninth
+= Zum ersten Konto wechseln, bis 9 für das neunte

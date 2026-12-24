@@ -183,7 +183,7 @@ isles.forEach(li => $('button', li).setAttribute('aria-describedby', ($('h3', li
 /* ---------- put up your own ---------- */
 {
   const setup = $('#setup'), plot = $('#plot'), sign = $('#sign');
-  let step = 0, name = t('Night Swimmers'), way = 0, voice = true, files = false;
+  let step = 0, name = t('Night Swimmers'), way = 0, voice = true, files = false, helps = true;
   const bars = [0, 1, 2, 3].map(() => el('i')), names = [t('Name'), t('Access'), t('Extras'), t('Ready')].map(word => el('span', { textContent: word })), page = el('div', { className: 'page' });
   const back = el('button', { type: 'button', textContent: t('Back'), onclick: () => go(step - 1) }), next = el('button', { type: 'button', className: 'main', onclick: () => go(step === 3 ? 0 : step + 1) });
   const option = (type, on, title, text, pick) => { const i = el('input', { type, name: type === 'radio' ? 'way' : '', checked: on, onchange: () => { pick(i.checked); build(); } }); return el('label', { className: 'pickme' }, i, el('span', {}, el('b', { textContent: title }), text)); };
@@ -193,7 +193,7 @@ isles.forEach(li => $('button', li).setAttribute('aria-describedby', ($('h3', li
       option('radio', way === 0, t('Automatic'), t('It asks your router to open the way.'), () => way = 0),
       option('radio', way === 1, t('With a domain name'), t('It gets a free certificate by itself.'), () => way = 1),
       option('radio', way === 2, t('I\'ll set it up myself'), t('For a VPN, a tunnel or your home network.'), () => way = 2)],
-    () => [el('h4', { textContent: t('Voice and storage') }), option('checkbox', voice, t('Voice channels'), t('On from the start.'), v => voice = v), option('checkbox', files, t('Keep my own files here'), t('Share from this computer, take access back later.'), v => files = v)],
+    () => [el('h4', { textContent: t('Voice and storage') }), option('checkbox', voice, t('Voice channels'), t('On from the start.'), v => voice = v), option('checkbox', files, t('Keep my own files here'), t('Share from this computer, take access back later.'), v => files = v), option('checkbox', helps, t('Help other servers'), t('Pass on connections for servers without open ports. Others can then see your server\'s address.'), v => helps = v)],
     () => {
       const link = `veyra://join/${name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'home'}`;
       const copy = el('button', { type: 'button', textContent: t('Copy'), onclick: async () => { try { await navigator.clipboard.writeText(link); copy.textContent = t('Copied'); } catch { copy.textContent = t('Select it'); } } });

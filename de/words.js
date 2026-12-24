@@ -88,6 +88,8 @@ window.words = {
  "On from the start.": "Von Anfang an dabei.",
  "Keep my own files here": "Eigene Dateien hier speichern",
  "Share from this computer, take access back later.": "Von diesem Computer aus teilen und den Zugriff später wieder entziehen.",
+ "Help other servers": "Anderen Servern helfen",
+ "Pass on connections for servers without open ports. Others can then see your server's address.": "Reicht Verbindungen für Server ohne offene Ports weiter. Andere sehen dann die Adresse deines Servers.",
  "Copy": "Kopieren",
  "Copied": "Kopiert",
  "Select it": "Bitte selbst kopieren",

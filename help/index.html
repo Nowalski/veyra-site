@@ -176,7 +176,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <div class="table"><table><thead><tr><th>Keys</th><th>Result</th></tr></thead><tbody><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>B</kbd></span></td><td><b>Bold</b></td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>I</kbd></span></td><td><em>Italic</em></td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>U</kbd></span></td><td><u>Underlined</u></td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>X</kbd></span></td><td><s>Struck through</s></td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>S</kbd></span></td><td>Spoiler, hidden until someone clicks it</td></tr><tr><td><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>C</kbd></span></td><td><code>Code</code></td></tr><tr><td><span class="keys"><kbd>Shift</kbd><i>+</i><kbd>Enter</kbd></span></td><td>New line</td></tr></tbody></table></div>
 <p><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Z</kbd></span> undoes your typing in every text box. A half-written message stays in its chat as a draft.</p>
 <h2 id="messages-edit">Edit, reply and react</h2>
-<ul><li>Double-click the empty part of a message to edit your own or reply to someone else's.</li><li><span class="keys"><kbd>Up</kbd></span> in an empty message box edits your last message.</li><li>Right-click a message for reply, forward, pin and more. Hold <span class="keys"><kbd>Shift</kbd></span> while pointing at one to see more actions at once.</li><li>Type <code>+:name:</code> to react to the last message with an emoji.</li></ul>
+<ul><li>Double-click the empty part of a message to edit your own or reply to someone else's.</li><li><span class="keys"><kbd>Up</kbd></span> in an empty message box edits your last message.</li><li>Right-click a message for reply, forward, pin and more. Hold <span class="keys"><kbd>Shift</kbd></span> while pointing at one to see more actions at once.</li><li>Type <code>+:name:</code> to react to the last message with an emoji.</li><li>Type <code>@time 20:00</code> to insert a time that everyone sees in their own time zone.</li></ul>
 <p>A forwarded message keeps its pictures and files. People who can see the original channel can jump there from it. Forwarded messages can't be edited.</p>
 <h2 id="messages-beside">Two chats side by side</h2>
 <p>Right-click a channel, a thread or a private chat and choose <b>Open beside</b>. <span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>\</kbd></span> moves between the two. <b>Open in its own window</b> gives the chat a separate window.</p>
@@ -218,8 +218,9 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>Switch off <b>Show message text in notifications</b> under <b>Privacy &amp; safety</b>. A notification then shows only who wrote. <b>Streamer mode</b> does this for you while you share your screen.</p>
 <h2 id="notifications-words">Be told about more</h2>
 <p>Under <b>App behaviour</b> you can add <b>Words that notify me</b> and switch on <b>Tell me when a friend comes online</b>.</p>
+<p>Communities also announce new events. If you don't want that, choose <b>Don't notify me about new events</b> in the community's notification settings. Under <b>Notify me about reactions</b> you decide which reactions you hear about.</p>
 </article>
-<article id="profile" data-keys="avatar picture photo banner bio nickname pronouns badge online idle invisible switch second two accounts">
+<article id="profile" data-keys="avatar picture photo banner bio nickname pronouns badge online idle invisible switch second two accounts short name typing">
 <h1>Your profile and status</h1>
 <p class="lead">Choose how others see you, everywhere or in a single community.</p>
 <h2 id="profile-edit">Edit your profile</h2>
@@ -231,8 +232,13 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <h2 id="profile-connections">Add a website or GitHub account</h2>
 <ol class="steps"><li>Under <b>Connections</b>, choose <b>Website</b> or <b>GitHub</b>.</li><li>Put the line that Veyra shows you on your page or in your GitHub bio.</li><li>Press <b>Check and add</b>.</li></ol>
 <p>The servers you are connected to check the page once. A green tick on your profile then shows that it is really yours, and you can delete the line again.</p>
+<h2 id="profile-name">Get a short name</h2>
+<p>With a short name such as <code>salty#K7M2QX</code>, friends can find you without a link. Open <b>Settings</b>, <b>Profile</b>, <b>Short name</b>, choose a name and press <b>Claim</b>. The part after # belongs to your account and stays the same. You can change the name later, or give it up with <b>Take back</b>.</p>
+<p class="note">A short name is optional, and the list of names is public: anyone who runs a Veyra server can read your short name and your account ID. The list doesn't say which communities you are in.</p>
+<h2 id="profile-typing">Choose your typing style</h2>
+<p>Under <b>Settings</b>, <b>Profile</b>, <b>Typing indicator</b> you choose what others see while you write, for example a wave, a pen or snow, with a colour and an emoji if you like. <b>Show everybody’s typing indicator the same way</b> switches the styles of other people off for you.</p>
 <h2 id="profile-accounts">Use several accounts</h2>
-<p>Click your name at the bottom left and choose <b>Switch account</b>, then <b>Add account</b>. Each account has its own key, chats, settings and backup. One is in use at a time, and Veyra restarts when you switch.</p>
+<p>Click your name at the bottom left and choose <b>Switch account</b>, then <b>Add account</b>. Each account has its own key, chats, settings and backup. One is in use at a time. The window stays open while you switch.</p>
 <h2 id="profile-badges">Badges and mutual friends</h2>
 <p>Badges show things such as how long you have been in a community, or that you run a server. You can hide them under <b>Privacy &amp; safety</b>. Mutual friends appear only when both of you switched that on.</p>
 </article>
@@ -258,8 +264,9 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <h1>Private chats and friends</h1>
 <p class="lead">Private messages, groups and private calls are always end-to-end encrypted.</p>
 <h2 id="private-chats-friend">Add a friend</h2>
-<ol class="steps"><li>Open <b>Direct messages</b> at the top left, then <b>Friends</b> and <b>Add friend</b>.</li><li>Paste their friend link or Veyra ID.</li><li>Press <b>Send request</b>.</li></ol>
+<ol class="steps"><li>Open <b>Direct messages</b> at the top left, then <b>Friends</b> and <b>Add friend</b>.</li><li>Paste their friend link or Veyra ID, or type their short name.</li><li>Press <b>Send request</b>.</li></ol>
 <p><b>Your friend link</b> on the same page is what you give to others. If no server on the way answers, the request waits up to 30 days and goes out by itself.</p>
+<p>For a short name such as <code>salty#K7M2QX</code>, Veyra shows everyone it fits, with picture, ID and what you have in common. A short name is not proof of who someone is, so check before you send the request.</p>
 <h2 id="private-chats-start">Start a chat or a group</h2>
 <p>Choose <b>Message</b> in someone's profile, or <b>New group</b> under <b>Direct messages</b>. A group can have you and up to nine people you share a community with.</p>
 <p>Someone who isn't your friend lands in <b>Message requests</b>. You can <b>Accept</b>, <b>Ignore</b> or <b>Block</b>, and they aren't told whether you have seen it.</p>
@@ -305,10 +312,12 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>Private messages are end-to-end encrypted, so no server or moderator can check a report about them. Use <b>Block</b> or <b>Ignore</b> there.</p>
 <h2 id="safety-reach">Choose who can reach you</h2>
 <p>Under <b>Privacy &amp; safety</b> you decide who may send friend requests, start a conversation, add you to a group or call you. People who aren't friends still go to <b>Message requests</b> first.</p>
+<p>For a single community, open its menu and choose <b>Privacy settings</b>. There you decide whether its members may start a private chat with you or add you to a group. Friends and chats you already have aren't affected.</p>
 <h2 id="safety-links">Links and pictures</h2>
 <p>A link that leaves Veyra shows its real address first and warns about look-alike letters. A picture kept on someone's own computer waits for your click, because loading it can show them your network address.</p>
+<p>With <b>Pictures from people who aren't friends</b> under <b>Privacy &amp; safety</b>, such pictures can stay blurred until you click them. This happens on your computer, and nothing is sent anywhere.</p>
 <h2 id="safety-stream">While you stream</h2>
-<p><b>Streamer mode</b> hides addresses, invites, email addresses and the text in notifications.</p>
+<p><b>Streamer mode</b> hides addresses, invites, email addresses and the text in notifications. It can also silence sounds and hold back pop-ups.</p>
 </article>
 <article id="calls" data-keys="voice video camera ring stage raise hand soundboard channel">
 <h1>Voice and video calls</h1>
@@ -387,10 +396,10 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <h1>Plan an event</h1>
 <p class="lead">Plan a game night, a stream or a meeting, and see who is interested.</p>
 <h2 id="events-create">Create an event</h2>
-<ol class="steps"><li>Open <b>Events</b> in the community and press <b>Create event</b>. You need the <b>Manage events</b> permission.</li><li>Give it a name, a start and an end.</li><li>Choose a voice channel, or <b>Somewhere else</b> for a place or a link.</li><li>If you like, add a description, a cover picture and how often it repeats. Then save.</li></ol>
+<ol class="steps"><li>Open <b>Events</b> in the community and press <b>Create event</b>. You need the <b>Create events</b> or <b>Manage events</b> permission.</li><li>Give it a name, a start and an end.</li><li>Choose a voice channel, or <b>Somewhere else</b> for a place or a link.</li><li>If you like, add a description, a cover picture and how often it repeats. Then save.</li></ol>
 <p>Everyone sees the time in their own time zone. An event in a private channel is shown only to people who can see that channel.</p>
 <h2 id="events-join">Say that you're interested</h2>
-<p>Press <b>Interested</b> on the event. Under <b>Remind me</b> you choose when your computer reminds you. Veyra has to be running for that.</p>
+<p>Press <b>Interested</b> on the event, and Veyra tells you when it starts. If Veyra was closed, it tells you when you open it. Under <b>Remind me</b> you can also choose a time before the event.</p>
 <h2 id="events-share">Share or cancel it</h2>
 <p><b>Share event</b> posts it in a channel as a card. Whoever may manage events can edit it, end it early with <b>End now</b> or cancel it.</p>
 </article>
@@ -430,6 +439,8 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p><b>Delete my account</b> removes it from the servers you use. Hand over or delete communities you own first. If a server can't be reached, Veyra tells you and lets you try again.</p>
 <h2 id="your-data-wipe">Wipe this device</h2>
 <p><b>Wipe this device</b> removes Veyra's data from this computer. Without a backup or another device you can't get the account back.</p>
+<h2 id="your-data-count">The people count</h2>
+<p><b>Settings</b>, <b>About</b> shows roughly how many people used Veyra this month. For that, one of your servers counts you once a month. Other servers only see its total. You can switch this off under <b>Privacy &amp; safety</b> with <b>Count me</b>.</p>
 </article>
 <article id="create" data-keys="new community make own server ownership transfer">
 <h1>Create a community</h1>
@@ -482,9 +493,12 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>In a chat, <code>/timeout</code>, <code>/kick</code> and <code>/ban</code> do the same. <b>Select messages</b> deletes several at once.</p>
 <p>With the permission <b>Manage messages</b>, a message's menu also has <b>Remove all reactions</b>.</p>
 <h2 id="moderate-settings">Community settings</h2>
-<div class="table"><table><thead><tr><th>Page</th><th>Use it for</th></tr></thead><tbody><tr><td><b>Roles</b></td><td>What each role may do. <b>View as role</b> previews it</td></tr><tr><td><b>Members</b></td><td>Search people, and give or take roles for many at once</td></tr><tr><td><b>Channels</b></td><td>Names, topics, slow mode, and who may see and write</td></tr><tr><td><b>Invites</b></td><td>Active invites, a pause switch and a custom invite link</td></tr><tr><td><b>AutoMod</b></td><td>Blocked words, links, mention spam and flooding</td></tr><tr><td><b>Joining</b></td><td>Waiting time, roles people pick themselves, questions and a guide</td></tr><tr><td><b>Join requests</b></td><td>Approve people before they come in</td></tr><tr><td><b>Reports</b></td><td>What members asked you to look at</td></tr><tr><td><b>Audit log</b></td><td>Who changed what</td></tr></tbody></table></div>
+<div class="table"><table><thead><tr><th>Page</th><th>Use it for</th></tr></thead><tbody><tr><td><b>Roles</b></td><td>What each role may do. <b>View as role</b> previews it</td></tr><tr><td><b>Members</b></td><td>Search people, and change roles, time out, kick or ban many at once</td></tr><tr><td><b>Channels</b></td><td>Names, topics, slow mode, and who may see and write</td></tr><tr><td><b>Invites</b></td><td>Active invites, a pause for an hour, a day or longer, and a custom invite link</td></tr><tr><td><b>AutoMod</b></td><td>Blocked words with starter lists, links, mention spam and flooding</td></tr><tr><td><b>Joining</b></td><td>Waiting time, roles people pick themselves, questions and a guide</td></tr><tr><td><b>Join requests</b></td><td>Approve people before they come in</td></tr><tr><td><b>Reports</b></td><td>What members asked you to look at</td></tr><tr><td><b>Audit log</b></td><td>Who changed what</td></tr></tbody></table></div>
+<p><b>Preview as a new member</b> on the pages <b>Joining</b> and <b>Rules screen</b> shows the rules, questions and welcome guide the way a newcomer meets them.</p>
+<p>In encrypted channels the server can't read along, so only the blocked words of AutoMod work there.</p>
 <h2 id="moderate-raid">During a raid</h2>
-<ol class="steps"><li>Open <b>Community settings</b>, then <b>AutoMod</b>.</li><li>Start <b>Lockdown</b>. Until it ends, members without a role can read but not write, react or join voice.</li><li>Pause the invites under <b>Invites</b>.</li></ol>
+<p>When many people join at once, moderators get a notification and a red card above the channel list. Press <b>Review</b> to look at it, and <b>Resolved</b> when it is over.</p>
+<ol class="steps"><li>Open <b>Community settings</b>, then <b>AutoMod</b>.</li><li>Start <b>Lockdown</b>. Until it ends, members without a role can read but not write, react or join voice.</li><li>Open <b>Invites</b> and use <b>Pause invites</b>. <b>Pause new private chats between members</b> protects your members from unwanted messages.</li></ol>
 <h2 id="moderate-announce">Announcements</h2>
 <p><b>Publish</b> sends a message from an announcement channel to everyone who follows it. <b>Followed channels</b> in a text channel's menu shows what arrives there and lets you stop it.</p>
 </article>
@@ -507,7 +521,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p class="note">The server program has no public download yet. These steps are for people who already have a copy. Please use it for testing and small groups you trust.</p>
 <h2 id="host-windows-setup">Set it up</h2>
 <div class="mock setup" aria-hidden="true"><p><i></i><i></i><i></i><i class="off"></i></p><b>Voice and storage</b><span class="on">Voice channels</span><span>Personal storage node</span><em>Start my server</em></div>
-<ol class="steps"><li>Put the program in a folder you keep and double-click it. If Windows Firewall asks, allow it.</li><li>The setup page opens in your browser. If it doesn't, right-click the Veyra Server icon beside the clock and choose <b>Open Veyra Server</b>.</li><li>Enter a <b>Community name</b> and leave the network on <b>Automatic</b> unless you know you need something else.</li><li>Choose voice and storage, then press <b>Start my server</b>.</li></ol>
+<ol class="steps"><li>Put the program in a folder you keep and double-click it. If Windows Firewall asks, allow it.</li><li>The setup page opens in your browser. If it doesn't, right-click the Veyra Server icon beside the clock and choose <b>Open Veyra Server</b>.</li><li>Enter a <b>Community name</b> and leave the network on <b>Automatic</b> unless you know you need something else.</li><li>Choose voice and storage, decide whether to <b>Take part in the Veyra network</b>, then press <b>Start my server</b>. <a href="#reach-network">What the network does</a></li></ol>
 <h2 id="host-windows-owner">Become the owner</h2>
 <p>Use the link under <b>Become the owner</b> in your Veyra app. It works once, and whoever opens it first owns the server, so don't share it.</p>
 <h2 id="host-windows-invite">Invite people</h2>
@@ -523,6 +537,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>The installer prints a setup link. For safety the page can only be opened on the server itself. If the server is somewhere else, run this on your own computer, then open the link there:</p>
 <pre><code>ssh -L 7100:127.0.0.1:7100 you@your-server</code></pre>
 <p>Enter the <b>Community name</b>, choose how people reach you and press <b>Start my server</b>. Become the owner with the link under <b>Become the owner</b>, which works once, then copy the invite.</p>
+<p>In the same setup you decide whether your server takes part in the <a href="#reach-network">Veyra network</a>.</p>
 <h2 id="host-linux-terminal">Set it up without a browser</h2>
 <pre><code>sudo -u veyra veyra-server setup --data-dir /var/lib/veyra-server --name "Book Club" --domain chat.example.org
 sudo systemctl restart veyra-server
@@ -544,9 +559,13 @@ sudo veyra-server status --data-dir /var/lib/veyra-server</code></pre>
 <div class="table"><table><thead><tr><th>Port</th><th>For</th></tr></thead><tbody><tr><td>7101 TCP</td><td>The community, without a domain</td></tr><tr><td>443 TCP</td><td>The community, with a domain and HTTPS</td></tr><tr><td>7880 TCP, 7881 TCP, 7882 UDP</td><td>Voice</td></tr><tr><td>7201 TCP</td><td>Your own file storage</td></tr></tbody></table></div>
 <p class="note care">Never open port 7100. It is the page you manage the server with.</p>
 <h2 id="reach-relay">Without open ports</h2>
-<p>If you can't open ports, friends can reach your server through a relay. That is another Veyra server that can be reached from outside, whose owner has switched on <b>Help other servers be reachable</b> on the <b>Network</b> page.</p>
+<p>If you can't open ports, friends can reach your server through a relay. That is another Veyra server that can be reached from outside and that has <b>Help other servers be reachable</b> switched on. Taking part in the Veyra network does that.</p>
 <ol class="steps"><li>Ask the owner of one such server for its address. Two are better, in case one is off.</li><li>On your own server, open <b>Network</b>, go to <b>Without open ports</b> and switch on <b>Reach this server through relays</b>.</li><li>Enter the addresses, up to four, and send your friends a new invite link.</li></ol>
 <p>A relay passes the connection along and can't read it. Chat, pictures and files work this way. Calls don't go through a relay yet.</p>
+<h2 id="reach-network">The Veyra network</h2>
+<p>Servers in the Veyra network help each other. In the setup of a new server, <b>Take part in the Veyra network</b> is ticked, and you can untick it. A server you set up earlier asks once and changes nothing until you answer. You can change it at any time on the <b>Network</b> page.</p>
+<ul><li>Your server passes on connections for servers without open ports. It can't read them, and it uses at most 2 MB a second and 100 GB a month.</li><li>It exchanges three small lists with other servers: short names, server addresses and a count of people. Messages and members are never part of them.</li></ul>
+<p class="note care">Once your server can be reached from outside, its address is public. If you host at home, that is the internet address of your own connection.</p>
 <h2 id="reach-more">Common causes</h2>
 <details id="reach-firewall"><summary>It works at home, but not from outside</summary><div><p>Check the firewall. On Windows, allow Veyra Server on public networks if your network is marked as public. On Linux, allow the ports above.</p></div></details>
 <details id="reach-self"><summary>I can't open my own public address from home</summary><div><p>Many routers don't allow that. Use the local address yourself. Your friends outside aren't affected.</p></div></details>
@@ -574,7 +593,7 @@ sudo veyra-server status --data-dir /var/lib/veyra-server</code></pre>
 <h1>Keyboard shortcuts</h1>
 <p class="lead">Most of Veyra can be used with the keyboard. You can change the keys under Settings, Shortcuts.</p>
 <h2 id="shortcuts-1">Get around</h2>
-<dl class="caps"><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>K</kbd></span></dt><dd>Quick switcher. # finds channels, ! voice, * communities, @ people</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Up</kbd></span></dt><dd>Previous channel</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next channel</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next unread channel</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Alt</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next community</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Left</kbd></span></dt><dd>Back</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>U</kbd></span></dt><dd>Show or hide the member list</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>,</kbd></span></dt><dd>Settings</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>/</kbd></span></dt><dd>All shortcuts</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>I</kbd></span></dt><dd>Inbox, when no text is being written</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>N</kbd></span></dt><dd>Create or join a community</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>T</kbd></span></dt><dd>New group</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>\</kbd></span></dt><dd>Move to the other chat, with two side by side</dd></div></dl>
+<dl class="caps"><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>K</kbd></span></dt><dd>Quick switcher. # finds channels, ! voice, * communities, @ people</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Up</kbd></span></dt><dd>Previous channel</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next channel</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next unread channel</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Alt</kbd><i>+</i><kbd>Down</kbd></span></dt><dd>Next community</dd></div><div><dt><span class="keys"><kbd>Alt</kbd><i>+</i><kbd>Left</kbd></span></dt><dd>Back</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>U</kbd></span></dt><dd>Show or hide the member list</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>,</kbd></span></dt><dd>Settings</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>/</kbd></span></dt><dd>All shortcuts</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>I</kbd></span></dt><dd>Inbox, when no text is being written</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>N</kbd></span></dt><dd>Create or join a community</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>T</kbd></span></dt><dd>New group</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>\</kbd></span></dt><dd>Move to the other chat, with two side by side</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>1</kbd></span></dt><dd>Switch to your first account, up to 9 for the ninth</dd></div></dl>
 <h2 id="shortcuts-2">Messages</h2>
 <dl class="caps"><div><dt><span class="keys"><kbd>Enter</kbd></span></dt><dd>Send</dd></div><div><dt><span class="keys"><kbd>Shift</kbd><i>+</i><kbd>Enter</kbd></span></dt><dd>New line</dd></div><div><dt><span class="keys"><kbd>Up</kbd></span></dt><dd>Edit your last message, from an empty box</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>F</kbd></span></dt><dd>Search messages</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>E</kbd></span></dt><dd>Emoji, GIFs and stickers</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Shift</kbd><i>+</i><kbd>U</kbd></span></dt><dd>Upload a file</dd></div><div><dt><span class="keys"><kbd>Shift</kbd><i>+</i><kbd>PageUp</kbd></span></dt><dd>Jump to the first unread message</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>Up</kbd></span></dt><dd>Walk through the messages, from an empty box</dd></div><div><dt><span class="keys"><kbd>Esc</kbd></span></dt><dd>Close, or cancel a reply or edit</dd></div><div><dt><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>P</kbd></span></dt><dd>Pinned messages</dd></div></dl>
 <h2 id="shortcuts-3">Calls</h2>
@@ -592,6 +611,7 @@ sudo veyra-server status --data-dir /var/lib/veyra-server</code></pre>
 <details id="fix-server"><summary>I can't connect to a server</summary><div><p>Veyra keeps trying by itself, and <b>Retry now</b> tries at once. What you write waits and is sent later. If nobody can connect, the server is probably off, or its owner should look at <a href="#reach">Help friends reach your server</a>.</p></div></details>
 <details id="fix-invite"><summary>An invite doesn't work</summary><div><p>It may have expired, been used up or been paused. Ask for a new one.</p></div></details>
 <details id="fix-list"><summary>It says the server list was damaged</summary><div><p>Veyra keeps the damaged file, brings back the last good list and tells you. Check that your communities are all there.</p></div></details>
+<details id="fix-name"><summary>Short names are missing, or nobody is found</summary><div><p>Short names work only if one of your servers takes part in the Veyra network and can be reached right now. A friend link always works.</p></div></details>
 <h2 id="fix-write">Writing</h2>
 <details id="fix-cant"><summary>I can't write or see something</summary><div><p>You may still have to accept the rules, be in a waiting time, be timed out, or lack the permission. A moderator of the community can tell you.</p></div></details>
 <details id="fix-spell"><summary>Spell check does nothing on Linux</summary><div><p>Install a Hunspell dictionary for your language, then restart Veyra.</p></div></details>
@@ -613,7 +633,7 @@ sudo veyra-server status --data-dir /var/lib/veyra-server</code></pre>
 <article id="words" data-keys="glossary meaning definition">
 <h1>Words explained</h1>
 <p class="lead">Short explanations of the terms used in Veyra and in this guide.</p>
-<dl class="words"><div id="word-backup-file"><dt>Backup file</dt><dd>A file with your account in it, protected by a password you choose.</dd></div><div id="word-cgnat"><dt>CGNAT</dt><dd>When an internet provider shares one public address between many homes. A server at home can't be reached directly then.</dd></div><div id="word-community"><dt>Community</dt><dd>A group with its own channels, roles and members. It lives on someone's server.</dd></div><div id="word-direct-message"><dt>Direct message</dt><dd>A private chat between two people.</dd></div><div id="word-end-to-end-encrypted"><dt>End-to-end encrypted</dt><dd>Only the people in the chat or call can read or hear it. The server passes it on without being able to open it.</dd></div><div id="word-invite"><dt>Invite</dt><dd>A link that lets someone join a community.</dd></div><div id="word-mls"><dt>MLS</dt><dd>The open internet standard Veyra uses for encrypted chats and groups.</dd></div><div id="word-port-forwarding"><dt>Port forwarding</dt><dd>A router setting that lets people outside your home reach a program on your computer.</dd></div><div id="word-relay"><dt>Relay</dt><dd>A server that passes connections along without being able to read them.</dd></div><div id="word-role"><dt>Role</dt><dd>A label with permissions, given to members of a community.</dd></div><div id="word-safety-number"><dt>Safety number</dt><dd>A number that two people compare to be sure nobody sits between them.</dd></div><div id="word-server"><dt>Server</dt><dd>The program that runs one or more communities. Anyone can run one.</dd></div><div id="word-stage"><dt>Stage</dt><dd>A voice channel where a few people speak and the rest listen.</dd></div><div id="word-storage-node"><dt>Storage node</dt><dd>Your own file storage. Files you share stay on your computer instead of the community's server.</dd></div><div id="word-veyra-id"><dt>Veyra ID</dt><dd>The public name of your account key. Friends can use it to add you.</dd></div></dl>
+<dl class="words"><div id="word-backup-file"><dt>Backup file</dt><dd>A file with your account in it, protected by a password you choose.</dd></div><div id="word-cgnat"><dt>CGNAT</dt><dd>When an internet provider shares one public address between many homes. A server at home can't be reached directly then.</dd></div><div id="word-community"><dt>Community</dt><dd>A group with its own channels, roles and members. It lives on someone's server.</dd></div><div id="word-direct-message"><dt>Direct message</dt><dd>A private chat between two people.</dd></div><div id="word-end-to-end-encrypted"><dt>End-to-end encrypted</dt><dd>Only the people in the chat or call can read or hear it. The server passes it on without being able to open it.</dd></div><div id="word-invite"><dt>Invite</dt><dd>A link that lets someone join a community.</dd></div><div id="word-mls"><dt>MLS</dt><dd>The open internet standard Veyra uses for encrypted chats and groups.</dd></div><div id="word-port-forwarding"><dt>Port forwarding</dt><dd>A router setting that lets people outside your home reach a program on your computer.</dd></div><div id="word-relay"><dt>Relay</dt><dd>A server that passes connections along without being able to read them.</dd></div><div id="word-role"><dt>Role</dt><dd>A label with permissions, given to members of a community.</dd></div><div id="word-safety-number"><dt>Safety number</dt><dd>A number that two people compare to be sure nobody sits between them.</dd></div><div id="word-short-name"><dt>Short name</dt><dd>An optional public name such as salty#K7M2QX that helps friends find you.</dd></div><div id="word-server"><dt>Server</dt><dd>The program that runs one or more communities. Anyone can run one.</dd></div><div id="word-stage"><dt>Stage</dt><dd>A voice channel where a few people speak and the rest listen.</dd></div><div id="word-storage-node"><dt>Storage node</dt><dd>Your own file storage. Files you share stay on your computer instead of the community's server.</dd></div><div id="word-veyra-id"><dt>Veyra ID</dt><dd>The public name of your account key. Friends can use it to add you.</dd></div></dl>
 </article>
 
 <nav class="turn" id="turn" aria-label="More pages"></nav>
@@ -621,7 +641,7 @@ sudo veyra-server status --data-dir /var/lib/veyra-server</code></pre>
 <aside class="toc" id="toc" aria-label="On this page"></aside>
 </div>
 
-<footer><div class="wrap"><p>Written for the development version of 23 December 2026. Veyra is experimental, and its security has not been audited.</p><ul><li><a href="../">Veyra</a></li><li><a href="../#roadmap">Roadmap</a></li></ul></div></footer>
+<footer><div class="wrap"><p>Written for the development version of 24 December 2026. Veyra is experimental, and its security has not been audited.</p><ul><li><a href="../">Veyra</a></li><li><a href="../#roadmap">Roadmap</a></li></ul></div></footer>
 <script src="help.js"></script>
 </body>
 </html>
