@@ -4,9 +4,6 @@
 Veyra
 = Veyra
 
-Veyra is a desktop chat app where every community runs on its own server, with end-to-end encrypted private chats. In development.
-= Veyra ist eine Chat-App für den Desktop, in der jede Community auf ihrem eigenen Server läuft, mit Ende-zu-Ende-verschlüsselten privaten Chats. In Entwicklung.
-
 A desktop chat app where every community runs on its own server. In development.
 = Eine Chat-App für den Desktop, in der jede Community auf ihrem eigenen Server läuft. In Entwicklung.
 
@@ -45,12 +42,6 @@ Night
 
 Your group, on its own island
 = Deine Gruppe auf ihrer eigenen Insel
-
-Veyra is a desktop chat app with voice, video and screen sharing. Every community runs on its own server, and you visit them all from one window.
-= Veyra ist eine Chat-App für den Desktop mit Sprachkanälen, Video und Bildschirmübertragung. Jede Community läuft auf ihrem eigenen Server, und du hast sie alle in einem Fenster.
-
-<a class="btn dark" href="#roadmap">Follow the voyage</a><a class="btn light" href="#servers">See how it works</a>
-= <a class="btn dark" href="#roadmap">Zur Roadmap</a><a class="btn light" href="#servers">So funktioniert's</a>
 
 In development. There's no public download yet.
 = In Entwicklung. Es gibt noch keinen öffentlichen Download.
@@ -229,9 +220,6 @@ The strongest setting takes out typing, fans and street noise. It runs on your o
 Share your screen, look closer
 = Bildschirm teilen, genauer hinsehen
 
-A window or a whole screen, with its sound, at up to full resolution and 60 frames per second. Anyone watching can zoom in as far as eight times.
-= Teile ein Fenster oder den ganzen Bildschirm, mit Ton, in voller Auflösung und mit bis zu 60 Bildern pro Sekunde. Wer zuschaut, kann bis zu achtfach hineinzoomen.
-
 Zoom
 = Zoom
 
@@ -268,9 +256,6 @@ Communities add emoji, stickers and GIFs, animated ones included. Custom emoji w
 Plan something
 = Plant etwas zusammen
 
-Events show in everyone's own time zone, and your computer reminds you when it's time.
-= Alle sehen Events in ihrer eigenen Zeitzone, und dein Computer erinnert dich rechtzeitig daran.
-
 Fri
 = Fr
 
@@ -294,9 +279,6 @@ You can take access back later. People who already saved a copy keep it.
 
 Bots you can write yourself
 = Bots, die du selbst schreibst
-
-They answer slash commands with cards, buttons and forms. A bot only hears what's meant for it, unless someone lets it read along.
-= Sie beantworten Slash-Befehle mit Karten, Buttons und Formularen. Ein Bot sieht nur, was für ihn bestimmt ist, es sei denn, jemand lässt ihn mitlesen.
 
 Run it your way
 = Deine Community, deine Regeln
@@ -415,9 +397,6 @@ Your chats on a new device
 Export or delete your data
 = Daten exportieren oder löschen
 
-Rattle makes the decisions, Rust does the work
-= Rattle entscheidet, Rust erledigt die Arbeit
-
 Veyra is also an experiment with Rattle, a new research language from Anthropic. It looks a lot like Rust, but its compiler can check a mathematical proof that a function does what it promises.
 = Veyra ist auch ein Experiment mit Rattle, einer neuen Forschungssprache von Anthropic. Sie sieht Rust sehr ähnlich, aber ihr Compiler kann mathematische Beweise dafür prüfen, dass eine Funktion hält, was sie verspricht.
 
@@ -438,12 +417,6 @@ May Jonah write in #general?
 
 In Veyra, the server is written in Rust and asks Rattle questions like this one. This demo copies the rule in JavaScript.
 = In Veyra ist der Server in Rust geschrieben und stellt Rattle Fragen wie diese. Für diese Demo ist die Regel in JavaScript nachgebaut.
-
-About 4,600 lines, plus 4,000 lines of contracts and proofs
-= Rund 4.600 Zeilen, dazu 4.000 Zeilen Verträge und Beweise
-
-Fifteen sets of rules cover permissions, roles, moderation, safety, word filters, messages, threads, reactions, private chats, events, bots, voice, files, the relay and the server network. Some of what's proved about them:
-= Fünfzehn Regelwerke decken Berechtigungen, Rollen, Moderation, Sicherheit, Wortfilter, Nachrichten, Threads, Reaktionen, private Chats, Events, Bots, Sprache, Dateien, das Relay und das Servernetzwerk ab. Unter anderem ist bewiesen:
 
 Nobody can hand out a permission they don't have.
 = Niemand kann eine Berechtigung vergeben, die er selbst nicht hat.
@@ -472,17 +445,11 @@ Uploads can't push storage past its limit.
 Rust
 = Rust
 
-About 370,000 lines
-= Rund 370.000 Zeilen
-
 Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.
 = Rust übernimmt alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.
 
 The proofs cover the rules, not this part. The Rust code is checked with ordinary tests.
 = Die Beweise gelten für die Regeln, nicht für diesen Teil. Der Rust-Code wird mit gewöhnlichen Tests geprüft.
-
-Rattle only runs on 64-bit Intel and AMD Linux for now. Servers on Windows use a Rust copy of the same rules, and tests compare the two on thousands of random cases.
-= Rattle läuft bisher nur unter Linux mit 64-Bit-Prozessoren von Intel und AMD. Server unter Windows verwenden eine Rust-Kopie derselben Regeln, und Tests vergleichen beide anhand tausender zufälliger Fälle.
 
 Rattle on GitHub
 = Rattle auf GitHub
@@ -583,9 +550,6 @@ Testing and refinement
 Testing the newest features on Windows and Linux
 = Die neuesten Funktionen unter Windows und Linux testen
 
-Refining calls, bots and server backups
-= Anrufe, Bots und Server-Backups verfeinern
-
 Testing the optional encryption for text channels
 = Die optionale Verschlüsselung für Textkanäle testen
 
@@ -645,9 +609,6 @@ No cookies or trackers here. Hosted on GitHub Pages. The people and communities 
 
 Veyra Help
 = Veyra-Hilfe
-
-Help for Veyra: joining a community, private chats, calls, backups, and running your own server.
-= Hilfe zu Veyra: Communitys beitreten, private Chats, Anrufe, Backups und der Betrieb eines eigenen Servers.
 
 Short guides for using Veyra and running your own server.
 = Kurze Anleitungen für Veyra und den eigenen Server.
@@ -1435,9 +1396,6 @@ If the community has added sounds, the <b>Soundboard</b> button plays them for e
 Calls between different home networks have not been fully tested yet. If a call doesn't connect, please see <a href='#fix-voice'>voice problems</a>.
 = Anrufe zwischen verschiedenen Heimnetzen sind noch nicht vollständig getestet. Kommt ein Anruf nicht zustande, sieh bei <a href='#fix-voice'>Sprache und Anrufe</a> nach.
 
-stream live window monitor fps blurry lag zoom quality
-= stream live fenster monitor fps unscharf ruckeln verzögerung zoom qualität übertragung
-
 Show a window or a whole screen, and watch what others share.
 = Teile ein Fenster oder den ganzen Bildschirm und sieh dir an, was andere teilen.
 
@@ -2071,17 +2029,11 @@ Announcements
 <b>Publish</b> sends a message from an announcement channel to everyone who follows it. <b>Followed channels</b>, under <b>More</b> in a text channel's menu, shows what arrives there and lets you stop it.
 = Mit <b>Veröffentlichen</b> schickst du eine Nachricht aus einem Ankündigungskanal an alle, die ihm folgen. Unter <b>Gefolgte Kanäle</b>, im Menü eines Textkanals unter <b>Mehr</b>, siehst du, was dort ankommt, und kannst das Folgen beenden.
 
-bot command slash token developer
-= bot befehl slash token entwickler programmieren
-
 A bot is a program someone runs that answers commands in a community.
 = Ein Bot ist ein Programm, das jemand betreibt und das in einer Community auf Befehle antwortet.
 
 Use a bot
 = Einen Bot verwenden
-
-Type <code>/</code> in a channel, pick a command and fill in what it asks for. Some answers are visible only to you.
-= Tippe in einem Kanal <code>/</code>, wähle einen Befehl und fülle die Felder aus. Manche Antworten siehst nur du.
 
 A bot normally gets only its own commands, buttons and mentions. If it says <b>can read messages here</b>, it sees everything written in that channel. Bots can't read private chats.
 = Ein Bot bekommt normalerweise nur seine eigenen Befehle, Buttons und Erwähnungen. Steht bei ihm <b>Kann hier mitlesen</b>, sieht er alles, was in diesem Kanal geschrieben wird. Private Chats können Bots nicht lesen.
@@ -2092,23 +2044,8 @@ Never type a password into a bot's form.
 Add a bot
 = Einen Bot hinzufügen
 
-Get the bot's ID from the person who made it. You need the <b>Manage bots</b> permission.
-= Lass dir die ID des Bots von der Person geben, die ihn erstellt hat. Du brauchst die Berechtigung <b>Bots verwalten</b>.
-
-Open <b>Community settings</b>, then <b>Bots</b>, and paste the ID.
-= Öffne die <b>Community-Einstellungen</b>, dann <b>Bots</b>, und füge die ID ein.
-
-Choose what it may do and press <b>Add bot</b>. Leave <b>Let it read messages</b> off unless it needs that.
-= Lege fest, was er darf, und drücke <b>Bot hinzufügen</b>. Schalte <b>Nachrichten lesen lassen</b> nur ein, wenn er das wirklich braucht.
-
-You can only give a bot permissions you have yourself, and no bot can be an admin.
-= Du kannst einem Bot nur Berechtigungen geben, die du selbst hast, und kein Bot kann Admin sein.
-
 Make your own
 = Einen eigenen Bot erstellen
-
-Open <b>Settings</b>, <b>My bots</b>, <b>Make a bot</b>, then copy the token for your program. Whoever has the token controls the bot. <b>New token</b> replaces one that got out. <b>Anyone may add it</b> lets others add your bot to their communities.
-= Öffne <b>Einstellungen</b>, <b>Meine Bots</b>, <b>Bot erstellen</b> und kopiere das Token für dein Programm. Wer das Token hat, kontrolliert den Bot. Ist es in falsche Hände geraten, ersetzt du es mit <b>Neues Token</b>. Mit <b>Alle dürfen ihn hinzufügen</b> können andere deinen Bot in ihre Communitys einladen.
 
 server selfhost self-host install own pc owner link firewall
 = server selbst hosten betreiben installieren eigener pc besitzer link firewall
@@ -2652,9 +2589,6 @@ More pages
 
 On this page
 = Auf dieser Seite
-
-Written for the development version of 24 December 2026. Veyra is experimental, and its security has not been audited.
-= Stand: Entwicklungsversion vom 24. Dezember 2026. Veyra ist experimentell, und die Sicherheit wurde nicht unabhängig geprüft.
 
 general
 = allgemein
@@ -3420,3 +3354,446 @@ In <b>Edit channel</b> or <b>Create channel</b>, switch on <b>Age-restricted (18
 
 This is each person's own word and not an age check. Veyra doesn't know how old anybody is. You can take your answer back under <b>Settings</b>, <b>Privacy &amp; safety</b>.
 = Das ist eine eigene Angabe und keine Alterskontrolle. Veyra weiß nicht, wie alt jemand ist. Unter <b>Einstellungen</b>, <b>Privatsphäre &amp; Sicherheit</b> kannst du deine Angabe zurücknehmen.
+
+## Bot examples and community help
+
+Veyra — Self-hosted community chat
+= Veyra — Community-Chat zum Selbsthosten
+
+Host your own community on Windows or Linux. Explore Veyra’s voice calls, screen sharing, encrypted private chats and bots in interactive demos.
+= Hoste deine Community unter Windows oder Linux. Probiere Sprachanrufe, Bildschirmfreigabe, verschlüsselte private Chats und Bots in interaktiven Demos aus.
+
+Menu
+= Menü
+
+Bots
+= Bots
+
+Chat, call and share your screen. Each community chooses where to host its server. You visit them all from one desktop app.
+= Chatte, telefoniere und teile deinen Bildschirm. Jede Community entscheidet selbst, wo ihr Server läuft. Du erreichst alle in einer Desktop-App.
+
+<a class="btn dark" href="#bots">Try Ticket Desk</a><a class="btn light" href="#servers">See how it works</a>
+= <a class="btn dark" href="#bots">Ticket Desk testen</a><a class="btn light" href="#servers">So geht’s</a>
+
+Share a window, your whole screen or just a rectangle you draw. Trim it to 16:9, 4:3 or a square. Viewers can zoom in up to eight times.
+= Teile ein Fenster, deinen ganzen Bildschirm oder einen selbst gewählten Ausschnitt. Schneide ihn auf 16:9, 4:3 oder ein Quadrat zu. Zuschauer können bis zu achtfach hineinzoomen.
+
+See events in your own time zone. Set a reminder for half an hour or a day before the start.
+= Sieh Termine in deiner Zeitzone und lass dich eine halbe Stunde oder einen Tag vorher erinnern.
+
+Try a slash command below. Bots can also suggest answers as you type, open forms and reply privately. <a href="#bots">Try the support bot</a>.
+= Probiere unten einen Slash-Befehl aus. Bots können beim Tippen Vorschläge machen, Formulare öffnen und privat antworten. <a href="#bots">Teste den Support-Bot</a>.
+
+Hide poll results on your screen
+= Umfrageergebnisse für dich ausblenden
+
+Search inside text files
+= Textdateien durchsuchen
+
+Tagged media
+= Medien mit Schlagwörtern
+
+A helping hand for your crew
+= Hilfe für deine Crew
+
+A member needs help. Who’s on it? Try both sides of a support ticket, from the first question to the team’s reply.
+= Ein Mitglied braucht Hilfe. Wer kümmert sich darum? Probiere beide Seiten eines Supporttickets aus, von der ersten Frage bis zur Antwort des Teams.
+
+Write a bot in Python or Rust and run it on a PC, NAS or VPS. You can close Veyra and the bot stays on duty.
+= Schreib einen Bot in Python oder Rust und lass ihn auf einem PC, NAS oder VPS laufen. Auch wenn du Veyra schließt, bleibt der Bot im Dienst.
+
+<a href="help/#tickets">Set up Ticket Desk</a><a href="help/#bots-make">Build a bot</a>
+= <a href="help/#tickets">Ticket Desk einrichten</a><a href="help/#bots-make">Bot erstellen</a>
+
+Interactive bot examples
+= Interaktive Bot-Beispiele
+
+Night Owls <span>Local demo</span>
+= Nachteulen <span>Lokale Demo</span>
+
+Choose a demo
+= Demo auswählen
+
+Ticket Desk
+= Ticket Desk
+
+/guide
+= /guide
+
+Permissions
+= Berechtigungen
+
+How tickets work
+= So funktionieren Tickets
+
+A manager posts a ticket panel in a channel. Members can open a request from it, and staff can claim it, reply and read the transcript.
+= Die Community-Leitung veröffentlicht eine Karte in einem Kanal. Darüber können Mitglieder eine Anfrage stellen. Das Team kann sie übernehmen, antworten und den Verlauf lesen.
+
+Each community chooses which permissions to grant. Ticket Desk can work with general message access turned off.
+= Jede Community vergibt ihre eigenen Berechtigungen. Ticket Desk funktioniert auch ohne allgemeinen Zugriff auf Nachrichten.
+
+This demo runs in your browser. Nothing goes to a bot.
+= Diese Demo läuft im Browser. Nichts gelangt an einen Bot.
+
+How Veyra checks its rules
+= Wie Veyra seine Regeln prüft
+
+About 4,850 lines, plus 4,000 lines of contracts and proofs
+= Rund 4.850 Zeilen und weitere 4.000 Zeilen für Verträge und Beweise
+
+Sixteen sets of rules cover permissions, roles, moderation, safety, word filters, messages, threads, reactions, private chats, mailboxes, events, bots, voice, files, relays and the server network. The compiler checks promises like these.
+= 16 Regelwerke betreffen Berechtigungen, Rollen, Moderation, Sicherheit, Wortfilter, Nachrichten, Threads, Reaktionen, private Chats, Postfächer, Termine, Bots, Sprache, Dateien, Relays und das Servernetz. Der Compiler prüft unter anderem folgende Zusagen.
+
+About 385,000 lines of Rust, excluding comments and blank lines
+= Rund 385.000 Zeilen Rust ohne Kommentare und Leerzeilen
+
+The Rattle engine runs on 64-bit Intel and AMD Linux. Windows servers and some Linux builds use the Rust version of the rules. Tests compare the two on thousands of random cases.
+= Die Rattle-Engine läuft unter Linux auf 64-Bit-Prozessoren von Intel und AMD. Windows-Server und einige Linux-Versionen verwenden die Rust-Version der Regeln. Tests vergleichen beide anhand Tausender Zufallsfälle.
+
+25 December, morning
+= 25. Dezember, morgens
+
+Less digging through menus
+= Weniger Suchen in Menüs
+
+Search reports and scheduled messages, test a filter before saving it, and find text inside attachments. A ticket bot gives support teams a shared queue.
+= Durchsuche Meldungen und geplante Nachrichten, teste Filter vor dem Speichern und finde Text in Anhängen. Ein Ticket-Bot bringt Supportanfragen in eine gemeinsame Warteschlange.
+
+25 December
+= 25. Dezember
+
+From a question to a ticket
+= Von der Frage zum Ticket
+
+Live command suggestions, permission reviews and a Python starter for bot authors. Ticket Desk adds transcripts and a local dashboard.
+= Live-Vorschläge für Befehle, eine Berechtigungsübersicht und ein Python-Beispiel für Bot-Entwickler. Ticket Desk bekommt Gesprächsverläufe und ein lokales Dashboard.
+
+Try the bot demos
+= Bot-Demos ausprobieren
+
+Checking bot permissions and ticket privacy across communities
+= Bot-Berechtigungen und den Schutz von Tickets zwischen Communities prüfen
+
+Learn how to join a community, start calls, share a screen, set up bots, answer tickets and run your own Veyra server.
+= Erfahre, wie du einer Community beitrittst, anrufst, den Bildschirm teilst, Bots einrichtest, Tickets beantwortest und deinen eigenen Veyra-Server betreibst.
+
+Search scheduled messages in <b>Inbox</b> under <b>Later</b>. If a send is overdue when you start Veyra, check its destination and time before rescheduling.
+= Durchsuche geplante Nachrichten im <b>Posteingang</b> unter <b>Später</b>. Ist beim Start von Veyra eine Nachricht überfällig, prüfe vor dem Neuplanen das Ziel und die Uhrzeit.
+
+In a text attachment, search for a matching line. For saved media, search by tag or filename, filter by type or find untagged files.
+= In Textanhängen kannst du nach passenden Zeilen suchen. Durchsuche gespeicherte Medien nach Schlagwort oder Dateiname, filtere nach Typ oder finde Dateien ohne Schlagwörter.
+
+Search the stage for someone or cancel an invitation to speak. Ending the stage asks for confirmation.
+= Durchsuche die Bühne nach einer Person oder ziehe eine Einladung zum Sprechen zurück. Vor dem Beenden der Bühne fragt Veyra noch einmal nach.
+
+Filter for unread posts, your own posts, pinned posts or questions with no replies.
+= Filtere nach ungelesenen, eigenen oder angehefteten Beiträgen oder nach Fragen ohne Antwort.
+
+Under <b>Show poll results</b>, choose <b>After I vote</b> or <b>When the poll closes</b>. This changes only your view. Use <b>Show results</b> to peek early. In private chats both settings reveal results after your vote.
+= Wähle unter <b>Umfrageergebnisse anzeigen</b> die Option <b>Nach meiner Abstimmung</b> oder <b>Am Ende der Umfrage</b>. Das ändert nur deine Ansicht. Mit <b>Ergebnisse anzeigen</b> kannst du vorzeitig nachsehen. In privaten Chats zeigen beide Optionen die Ergebnisse nach deiner Abstimmung an.
+
+Filter events to see what’s live or what you set reminders for. You can ask for a reminder 30 minutes or a day ahead.
+= Filtere Termine danach, was gerade läuft oder wofür du eine Erinnerung gesetzt hast. Lass dich 30 Minuten oder einen Tag vorher erinnern.
+
+Search by name and copy the GitHub, Slack or standard address for your service. The address stays hidden on screen.
+= Suche nach dem Namen und kopiere die GitHub-, Slack- oder Standardadresse für deinen Dienst. Die Adresse bleibt auf dem Bildschirm verborgen.
+
+Test a draft word filter locally before saving. Search the roles and channels that should be exempt. You can also search reports by person, text or filename and review older reports first.
+= Teste den Entwurf eines Wortfilters vor dem Speichern lokal. Suche nach Rollen und Kanälen für Ausnahmen. Durchsuche Meldungen nach Person, Text oder Dateiname und sieh dir zuerst die ältesten an.
+
+Search the entries already loaded or filter by reason. For a temporary ban, look up the person by name or ID and check the reason before lifting it.
+= Durchsuche die bereits geladenen Einträge oder filtere nach dem Grund. Bei einer vorübergehenden Sperre kannst du die Person über Namen oder ID finden und vor dem Aufheben den Grund prüfen.
+
+bot command slash token developer autocomplete Python Rust permissions
+= Bot Befehl Slash Token Entwickler Autovervollständigung Python Rust Berechtigungen
+
+Type <code>/</code> in a channel and pick a command. If several bots offer similar commands, type the bot name first, as in <code>/desk:open</code>.
+= Tippe <code>/</code> in einem Kanal und wähle einen Befehl. Bieten mehrere Bots ähnliche Befehle an, gib zuerst den Bot-Namen ein, etwa <code>/desk:open</code>.
+
+Some fields have <b>Find suggestions</b>. Try <code>/guide</code> with the Python example and search for <code>pol</code>. Pick <b>Polls</b>, then send the command. The bot gets your search as you type in that field. Your unsent chat draft stays on your device.
+= Bei manchen Feldern gibt es <b>Vorschläge suchen</b>. Probiere im Python-Beispiel <code>/guide</code> aus und suche nach <code>pol</code>. Wähle <b>Polls</b> und sende dann den Befehl. Der Bot erhält beim Tippen deine Suche in diesem Feld. Dein ungesendeter Chatentwurf bleibt auf deinem Gerät.
+
+Choose <b>Member commands</b> from a member’s menu to fill in their name. On eligible posts, <b>Message commands</b> lets you review and edit the text before you send it to the bot. This shortcut skips private chats and encrypted channels.
+= Wähle im Menü einer Person <b>Mitgliederbefehle</b>, um ihren Namen zu übernehmen. Bei passenden Beiträgen kannst du über <b>Nachrichtenbefehle</b> den Text prüfen und bearbeiten, bevor du ihn an den Bot schickst. In privaten Chats und verschlüsselten Kanälen gibt es diese Funktion nicht.
+
+Get the bot’s ID from its developer. You need <b>Manage bots</b> and the bot must be registered on your community’s host.
+= Frag die Person, die den Bot entwickelt hat, nach der Bot-ID. Du brauchst <b>Bots verwalten</b>. Der Bot muss auf dem Server deiner Community registriert sein.
+
+In <b>Community settings</b>, open <b>Bots</b>. Paste the ID and choose <b>Find bot</b>.
+= Öffne in den <b>Community-Einstellungen</b> den Bereich <b>Bots</b>. Füge die ID ein und wähle <b>Bot suchen</b>.
+
+Review what each command asks for. Select only the permissions you want to grant. Leave <b>Let it read messages</b> off unless you trust the operator and the bot needs it.
+= Prüfe, was jeder Befehl anfordert. Wähle nur die Rechte aus, die du vergeben möchtest. Aktiviere <b>Nachrichten lesen lassen</b> nur, wenn du dem Betreiber vertraust und der Bot das braucht.
+
+Choose <b>Add bot</b>. Check channel permissions if the bot needs to use a private channel.
+= Wähle <b>Bot hinzufügen</b>. Soll der Bot in einem privaten Kanal arbeiten, prüfe auch die Kanalberechtigungen.
+
+You can only grant permissions you have yourself. Bots cannot become administrators. A new request from a developer never changes your existing grant.
+= Du kannst nur Rechte vergeben, die du selbst hast. Bots können keine Administratoren werden. Neue Anfragen des Entwicklers ändern bereits erteilte Rechte nicht.
+
+In <b>Settings</b>, open <b>My bots</b> and choose the server. Give your bot a name under <b>Make a bot</b> and press <b>New bot</b>.
+= Öffne unter <b>Einstellungen</b> den Bereich <b>Meine Bots</b> und wähle den Server. Gib dem Bot unter <b>Bot erstellen</b> einen Namen und drücke <b>Neuer Bot</b>.
+
+Copy the token once. Use <b>Copy server address</b> for the HTTPS address, including the port. The Python and Rust examples read these from <code>VEYRA_TOKEN</code> and <code>VEYRA_URL</code>.
+= Kopiere das nur einmal angezeigte Token. Über <b>Serveradresse kopieren</b> bekommst du die HTTPS-Adresse samt Port. Die Beispiele in Python und Rust lesen diese Werte aus <code>VEYRA_TOKEN</code> und <code>VEYRA_URL</code>.
+
+Start the bot on a computer that can reach that address. It connects out and registers commands. You can close the desktop app. Keep the bot program running.
+= Starte den Bot auf einem Rechner, der die Adresse erreicht. Er baut selbst die Verbindung auf und registriert seine Befehle. Du kannst die Desktop-App schließen. Lass das Bot-Programm weiterlaufen.
+
+The token controls your bot. Keep it out of screenshots, chat and source code. If it leaks, choose <b>New token</b> and restart the program with the replacement.
+= Wer das Token hat, kontrolliert den Bot. Halte es aus Screenshots, Chats und Quellcode heraus. Ist es in fremde Hände geraten, wähle <b>Neues Token</b> und starte das Programm mit dem neuen Token.
+
+Let other communities install it
+= Deinen Bot für andere Communities freigeben
+
+Start the program once so managers can review its requests. Enable <b>Anyone may add it</b>, then share the bot ID. Each community on that host chooses its own permissions.
+= Starte das Programm einmal, damit die Community-Leitung die angeforderten Rechte prüfen kann. Aktiviere <b>Alle dürfen ihn hinzufügen</b> und teile dann die Bot-ID. Jede Community auf diesem Server vergibt ihre eigenen Rechte.
+
+For another independent host, register the bot there and run a separate copy with its own address, token and data folder. Never send one server’s token to another.
+= Registriere den Bot für einen anderen, unabhängigen Server dort erneut. Starte eine eigene Kopie mit separater Adresse, eigenem Token und Datenordner. Sende das Token eines Servers niemals an einen anderen.
+
+Try the <a href="../#bots">interactive bot demos</a> or <a href="#tickets">set up Ticket Desk</a>.
+= Probiere die <a href="../#bots">interaktiven Bot-Demos</a> aus oder <a href="#tickets">richte Ticket Desk ein</a>.
+
+ticket support desk staff queue transcript dashboard retention export
+= Ticket Support Hilfe Team Warteschlange Verlauf Transkript Dashboard Aufbewahrung Export
+
+Ask for help without posting the question in a channel. Ticket Desk is an example bot that a community can install.
+= Bitte um Hilfe, ohne deine Frage in einem Kanal zu veröffentlichen. Ticket Desk ist ein Beispiel-Bot, den eine Community installieren kann.
+
+Open a ticket
+= Ein Ticket öffnen
+
+Choose <b>Open ticket</b> on the panel or type <code>/ticket</code>. Enter a subject and a message. You can have one open ticket per community. Use <b>Refresh</b> or <code>/ticket</code> to check for a reply. The desk does not send automatic DMs.
+= Wähle auf der Karte <b>Open ticket</b> oder tippe <code>/ticket</code>. Gib einen Betreff und eine Nachricht ein. Pro Community kannst du ein offenes Ticket haben. Mit <b>Refresh</b> oder <code>/ticket</code> siehst du nach, ob es eine Antwort gibt. Der Bot verschickt keine automatischen Direktnachrichten.
+
+The requester, support team, server operator and bot operator can read ticket messages. Tickets have no end-to-end encryption. Keep passwords, keys and tokens out of them.
+= Die anfragende Person, das Supportteam sowie die Betreiber von Server und Bot können die Nachrichten lesen. Tickets sind nicht Ende-zu-Ende verschlüsselt. Schicke keine Passwörter, Schlüssel oder Tokens mit.
+
+Set up the desk
+= Ticket Desk einrichten
+
+<a href="#bots-make">Register a dedicated bot</a> and start the Ticket Desk example. It replaces that bot’s command list.
+= <a href="#bots-make">Registriere einen eigenen Bot für den Support</a> und starte das Beispiel Ticket Desk. Es ersetzt die Befehlsliste dieses Bots.
+
+<a href="#bots-add">Add the bot</a> with <b>View channels</b> and <b>Send messages</b> in the support channel. Leave <b>Let it read messages</b> off.
+= <a href="#bots-add">Füge den Bot hinzu</a> und erlaube im Supportkanal <b>Kanäle ansehen</b> und <b>Nachrichten senden</b>. Lass <b>Nachrichten lesen lassen</b> ausgeschaltet.
+
+As a manager, post <code>/ticketpanel</code> in a channel members can see. The panel is public. Questions and replies stay out of channel history.
+= Veröffentliche als Community-Leitung mit <code>/ticketpanel</code> eine Karte in einem Kanal, den Mitglieder sehen. Die Karte ist öffentlich. Fragen und Antworten erscheinen nicht im Kanalverlauf.
+
+Managers can answer tickets. Use <code>/ticketsetup</code> to choose an extra staff role and an alert channel. That role can read every ticket in the community, including closed ones. Alerts show the ticket number only. Each setup replaces both choices.
+= Die Community-Leitung kann Tickets beantworten. Wähle mit <code>/ticketsetup</code> eine zusätzliche Teamrolle und einen Benachrichtigungskanal. Diese Rolle kann alle Tickets der Community lesen, auch geschlossene. Benachrichtigungen zeigen nur die Ticketnummer. Jede Einrichtung ersetzt beide Einstellungen.
+
+Claim and reply
+= Übernehmen und antworten
+
+Open <code>/tickets</code>. Use <b>Needs reply</b> to find unanswered questions or <b>Unassigned</b> to pick up a new case. Choose <b>Claim</b> and then <b>Reply</b>. Claiming marks who is handling it. Other staff still have access.
+= Öffne <code>/tickets</code>. Unter <b>Needs reply</b> findest du offene Fragen, unter <b>Unassigned</b> noch nicht übernommene Fälle. Wähle <b>Claim</b> und dann <b>Reply</b>. So sieht das Team, wer sich kümmert. Die anderen behalten Zugriff.
+
+Find your work under <b>Assigned to me</b>. If the ticket changed while you were typing, choose <b>View ticket</b> and check the newest reply before sending again.
+= Unter <b>Assigned to me</b> findest du deine Fälle. Hat sich das Ticket beim Schreiben geändert, wähle <b>View ticket</b> und prüfe vor dem erneuten Senden die neueste Nachricht.
+
+Read a transcript
+= Verlauf lesen
+
+Open a ticket and choose <b>Transcript</b>. Messages appear in time order. To find a finished case, open <code>/tickets</code> and choose <b>Closed</b>. A reopened ticket goes back to the team unassigned.
+= Öffne ein Ticket und wähle <b>Transcript</b>. Die Nachrichten stehen in zeitlicher Reihenfolge. Abgeschlossene Fälle findest du unter <code>/tickets</code> über <b>Closed</b>. Neu geöffnete Tickets gehen ohne Zuweisung ans Team zurück.
+
+The bot keeps an unencrypted SQLite database. Closed tickets stay there by default. Operators can set <code>VEYRA_TICKET_RETENTION_DAYS</code> to expire them. Stop the bot and back up the database privately before updating.
+= Der Bot verwendet eine unverschlüsselte SQLite-Datenbank. Geschlossene Tickets bleiben standardmäßig erhalten. Betreiber können die Aufbewahrungsdauer mit <code>VEYRA_TICKET_RETENTION_DAYS</code> begrenzen. Stoppe vor einem Update den Bot und sichere die Datenbank an einem geschützten Ort.
+
+For a local export, point <code>VEYRA_TICKET_DB</code> at that file and run <code>./tickets --transcript 42</code> on Linux or <code>.\tickets.exe --transcript 42</code> on Windows. Replace 42 with the ticket number. Protect any saved copy separately.
+= Setze für einen lokalen Export <code>VEYRA_TICKET_DB</code> auf den Pfad der Datenbank und starte unter Linux <code>./tickets --transcript 42</code> oder unter Windows <code>.\tickets.exe --transcript 42</code>. Ersetze 42 durch die Ticketnummer. Schütze auch die exportierte Datei.
+
+View the operator dashboard
+= Dashboard für Betreiber öffnen
+
+With the same database path and retention settings, run <code>python3 dashboard.py</code> on Linux or <code>py -3 dashboard.py</code> on Windows. The dashboard needs Python 3.10 or newer. It has read-only access to every community in this database.
+= Verwende denselben Datenbankpfad und dieselbe Aufbewahrungsdauer. Starte unter Linux <code>python3 dashboard.py</code> oder unter Windows <code>py -3 dashboard.py</code>. Das Dashboard braucht mindestens Python 3.10 und hat Lesezugriff auf alle Communities in dieser Datenbank.
+
+For a remote host, run this on your own computer with your SSH account and server address. Keep the tunnel open.
+= Läuft der Bot auf einem entfernten Server, führe diesen Befehl mit deinem SSH-Konto und deiner Serveradresse auf deinem eigenen Rechner aus. Lass den Tunnel offen.
+
+ssh -N -L 127.0.0.1:17883:127.0.0.1:17883 user@server.example.org
+= ssh -N -L 127.0.0.1:17883:127.0.0.1:17883 user@server.example.org
+
+Open <code>http://127.0.0.1:17883/</code> in a private window and enter the code printed by the dashboard. Keep the code and port private. Reply in Veyra. Sign out and stop the dashboard with Ctrl+C when finished.
+= Öffne <code>http://127.0.0.1:17883/</code> in einem privaten Fenster und gib den Code aus dem Dashboard-Terminal ein. Halte Code und Port privat. Antworte in Veyra. Melde dich zum Schluss ab und beende das Dashboard mit Strg+C.
+
+Written for the development version of 25 December 2026. Veyra is experimental, and its security has not been audited.
+= Geschrieben für die Entwicklungsversion vom 25. Dezember 2026. Veyra ist experimentell. Seine Sicherheit wurde noch nicht unabhängig geprüft.
+
+I can’t see the voice channel
+= Ich sehe den Sprachkanal nicht
+
+Mika · Member
+= Mika · Mitglied
+
+I just joined. Where do we meet for game night?
+= Ich bin gerade beigetreten. Wo treffen wir uns zum Spieleabend?
+
+Jo · Team
+= Jo · Team
+
+Pick the Games role in the welcome guide. You’ll see the voice channel under Games.
+= Wähle in der Begrüßung die Rolle „Spiele“. Dann siehst du den Sprachkanal unter „Spiele“.
+
+Start over
+= Von vorn
+
+# support · Public panel
+= # support · Öffentliche Karte
+
+Need a hand?
+= Brauchst du Hilfe?
+
+Open a ticket to talk to the team. Your question stays out of the channel.
+= Öffne ein Ticket, um mit dem Team zu sprechen. Deine Frage erscheint nicht im Kanal.
+
+Open ticket
+= Ticket öffnen
+
+Member · Sample request
+= Mitglied · Beispielanfrage
+
+Send ticket
+= Ticket senden
+
+Team · Needs reply
+= Team · Antwort nötig
+
+Ticket #12 · Unassigned
+= Ticket Nr. 12 · Nicht zugewiesen
+
+Claim
+= Übernehmen
+
+Team · Assigned to Jo
+= Team · Jo zugewiesen
+
+Reply to Mika
+= Mika antworten
+
+Send reply
+= Antwort senden
+
+Member · Private reply
+= Mitglied · Private Antwort
+
+Jo answered ticket #12
+= Jo hat auf Ticket Nr. 12 geantwortet
+
+Transcript
+= Verlauf
+
+Ticket #12 · Transcript
+= Ticket Nr. 12 · Verlauf
+
+Close ticket
+= Ticket schließen
+
+Team · Closed
+= Team · Geschlossen
+
+Ticket #12 is closed
+= Ticket Nr. 12 ist geschlossen
+
+The conversation stays in the desk database until the operator removes it or a retention period expires.
+= Das Gespräch bleibt in der Datenbank, bis der Betreiber es entfernt oder die Aufbewahrungsfrist abläuft.
+
+Run /poll to ask a question.
+= Stelle mit /poll eine Frage.
+
+Tickets
+= Tickets
+
+Use /ticket to ask the support team for help.
+= Bitte mit /ticket das Supportteam um Hilfe.
+
+Choose Member commands from a member’s menu.
+= Wähle im Menü einer Person „Mitgliederbefehle“.
+
+Try “pol”
+= Probiere „umf“
+
+Only you · /guide
+= Nur für dich · /guide
+
+Search again
+= Erneut suchen
+
+No matches. Try a shorter search.
+= Keine Treffer. Probiere einen kürzeren Suchbegriff.
+
+Suggestions found: {0}
+= Gefundene Vorschläge: {0}
+
+Python example · /guide
+= Python-Beispiel · /guide
+
+Find suggestions
+= Vorschläge suchen
+
+Search for a help topic
+= Nach einem Hilfethema suchen
+
+View channels
+= Kanäle ansehen
+
+Send messages
+= Nachrichten senden
+
+Select View channels to let the bot see the support channel.
+= Wähle „Kanäle ansehen“, damit der Bot den Supportkanal sieht.
+
+The bot can see the channel. To post the panel it also needs Send messages.
+= Der Bot sieht den Kanal. Für die Karte braucht er auch „Nachrichten senden“.
+
+Ready to post the panel. General message access stays off.
+= Bereit für die Karte. Der allgemeine Lesezugriff bleibt aus.
+
+Manager · Ticket Desk
+= Community-Leitung · Ticket Desk
+
+Review requested permissions
+= Angeforderte Rechte prüfen
+
+Your avatar ring follows <b>Transmitting</b>, even when you hold the key in silence. For a shorter tail after you let go, lower <b>Push to talk release delay</b>. In <b>Voice activity</b> mode, the ring follows detected speech.
+= Der Ring um deinen Avatar folgt der Anzeige <b>Sendet</b>, auch wenn du die Taste ohne zu sprechen gedrückt hältst. Verkürze bei Bedarf die <b>Nachlaufzeit von Push-to-Talk</b>. Bei <b>Sprachaktivität</b> reagiert der Ring auf erkannte Sprache.
+
+Search your stored files by name and choose a different storage node for a single share. If a node is full, you can still share a file already on it.
+= Durchsuche deine gespeicherten Dateien nach Namen und wähle für eine einzelne Freigabe einen anderen Speicherknoten. Ist ein Knoten voll, kannst du dort vorhandene Dateien weiterhin teilen.
+
+Filter favourites to show only unread conversations. Check the host when two communities have the same name.
+= Filtere deine Favoriten nach ungelesenen Unterhaltungen. Prüfe bei gleichnamigen Communities, auf welchem Server sie liegen.
+
+On updated servers, the reaction list shows up to 100 people per page. Search the current page by name, nickname or ID. Refresh the list to see changes.
+= Auf aktuellen Servern zeigt die Reaktionsliste bis zu 100 Personen pro Seite. Durchsuche die aktuelle Seite nach Namen, Spitznamen oder ID. Aktualisiere die Liste, um Änderungen zu sehen.
+
+You can set a custom status for 8 or 24 hours. Open your profile card to see when it expires.
+= Du kannst einen eigenen Status für 8 oder 24 Stunden setzen. Auf deiner Profilkarte siehst du, wann er abläuft.
+
+Filter the soundboard by favourites. Each board keeps its own stars.
+= Filtere das Soundboard nach Favoriten. Jedes Soundboard hat seine eigenen Favoriten.
+
+Slash commands
+= Slash-Befehle
+
+Try Ticket Desk
+= Ticket Desk testen
+
+Share just part of a screen
+= Nur einen Ausschnitt teilen
+
+Under <b>Screens</b>, select a monitor and choose <b>Share a region</b>. Draw a rectangle on the preview. Use <b>Trim selection</b> for 16:9, 4:3 or a square. Choose <b>Share region</b> and check the sound source before going live. Anything that moves into the rectangle will be visible.
+= Wähle unter <b>Bildschirme</b> einen Monitor und dann <b>Bildschirmausschnitt teilen</b>. Ziehe in der Vorschau ein Rechteck auf. Über <b>Auswahl zuschneiden</b> wählst du 16:9, 4:3 oder ein Quadrat. Wähle <b>Ausschnitt teilen</b> und prüfe vor dem Start die Tonquelle. Alles, was in das Rechteck rückt, ist zu sehen.
+
+Add a stream delay
+= Den Stream verzögern
+
+Set <b>Stream delay</b> to 2 or 5 seconds to delay the picture and shared sound. Your microphone and camera stay live. Stopping the share discards the buffered seconds. With a delay, the stream runs at up to 960 × 540 and 15 frames per second.
+= Wähle bei <b>Stream-Verzögerung</b> 2 oder 5 Sekunden, um Bild und geteilten Ton zu verzögern. Mikrofon und Kamera bleiben live. Beim Beenden der Freigabe werden die gepufferten Sekunden verworfen. Mit Verzögerung läuft der Stream mit höchstens 960 × 540 Pixeln und 15 Bildern pro Sekunde.
+
+stream live window monitor fps blurry lag zoom quality region crop rectangle delay
+= Stream live Fenster Monitor FPS unscharf ruckeln Zoom Qualität Bereich Ausschnitt zuschneiden Rechteck Verzögerung

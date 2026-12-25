@@ -116,7 +116,9 @@ async function live() {
     const line = p.log[p.at++];
     if (i === here) {
       $('#typing').replaceChildren(el('i'), el('i'), el('i'), t('{0} is typing', t(line[0])));
-      await wait(1300); if (i === here) $('#typing').replaceChildren();
+      await wait(1300);
+      while (paused || document.hidden) await wait(400);
+      if (i === here) $('#typing').replaceChildren();
     }
     add(i, line);
     if (i !== here) { p.unread = (p.unread || 0) + 1; rail(); }
@@ -128,19 +130,75 @@ live();
 const answers = [t('ha, welcome aboard'), t('good point'), t('writing that on the wall'), t('someone pin this'), t('agreed!')];
 let said = 0;
 const roll = i => add(i, ['Dice', t('rolled {0} and {1}', 1 + (Math.random() * 6 | 0), 1 + (Math.random() * 6 | 0)), null, () => roll(i)]);
-const slash = { '/roll': t('Two dice, from a bot'), '/shrug': '¯\\_(ツ)_/¯', '/tableflip': '(╯°□°)╯︵ ┻━┻', '/unflip': '┬─┬ ノ( ゜-゜ノ)' };
+const demos = { '/ticket': 0, '/guide': 1 };
+const slash = {
+  '/ticket': t('Try Ticket Desk'), '/guide': t('Find suggestions'),
+  '/roll': t('Two dice, from a bot'), '/shrug': '¯\\_(ツ)_/¯',
+  '/tableflip': '(╯°□°)╯︵ ┻━┻', '/unflip': '┬─┬ ノ( ゜-゜ノ)'
+};
 const cmds = $('#cmds'), box = $('#msg');
+let selected = -1;
+function dismissCommands() {
+  selected = -1;
+  cmds.hidden = true;
+  box.setAttribute('aria-expanded', 'false');
+  box.removeAttribute('aria-activedescendant');
+}
 function suggest() {
+  dismissCommands();
   const hits = /^\/\S*$/.test(box.value) ? Object.keys(slash).filter(k => k.startsWith(box.value) && k !== box.value) : [];
-  cmds.hidden = !hits.length;
-  cmds.replaceChildren(...hits.map(k => el('button', { type: 'button', onclick: () => { box.value = k; cmds.hidden = true; $('#send').requestSubmit(); box.focus(); } }, el('b', { textContent: k }), el('span', { textContent: slash[k] }))));
+  if (!hits.length) return;
+  cmds.replaceChildren(...hits.map((k, i) => {
+    const option = el('button', {type: 'button', id: 'cmd-' + i, tabIndex: -1},
+      el('b', {textContent: k}), el('span', {textContent: slash[k]}));
+    option.setAttribute('role', 'option');
+    option.setAttribute('aria-selected', 'false');
+    option.onmousedown = e => e.preventDefault();
+    option.onclick = () => {
+      box.value = k;
+      box.focus({preventScroll: true});
+      $('#send').requestSubmit();
+    };
+    return option;
+  }));
+  cmds.hidden = false;
+  cmds.scrollTop = 0;
+  box.setAttribute('aria-expanded', 'true');
 }
 box.addEventListener('input', suggest);
-box.addEventListener('keydown', e => { if (e.key === 'Escape') cmds.hidden = true; });
+box.addEventListener('focus', suggest);
+box.addEventListener('keydown', e => {
+  if (e.isComposing || cmds.hidden) return;
+  if (e.key === 'Escape' || e.key === 'Tab') return dismissCommands();
+  if (e.key === 'Enter' && selected >= 0) {
+    e.preventDefault();
+    cmds.children[selected].click();
+    return;
+  }
+  if (!['ArrowDown', 'ArrowUp'].includes(e.key)) return;
+  e.preventDefault();
+  const count = cmds.children.length;
+  const forward = e.key === 'ArrowDown';
+  selected = selected < 0 ? (forward ? 0 : count - 1) : (selected + (forward ? 1 : -1) + count) % count;
+  [...cmds.children].forEach((option, i) => option.setAttribute('aria-selected', i === selected));
+  const active = cmds.children[selected];
+  box.setAttribute('aria-activedescendant', active.id);
+  active.scrollIntoView({block: 'nearest', behavior: 'instant'});
+});
+document.addEventListener('pointerdown', e => {
+  if (!cmds.hidden && e.target !== box && !cmds.contains(e.target)) dismissCommands();
+});
 $('#send').addEventListener('submit', async e => {
   e.preventDefault();
   let text = box.value.trim(); if (!text) return;
-  const cmd = text.split(' ')[0], i = here; box.value = ''; cmds.hidden = true;
+  const cmd = text.split(' ')[0], i = here; box.value = ''; dismissCommands();
+  if (Object.hasOwn(demos, cmd)) {
+    const mode = $$('.demo-options button')[demos[cmd]];
+    mode.click();
+    mode.focus({preventScroll: true});
+    $('.bot-demo').scrollIntoView({block: 'center'});
+    return;
+  }
   if (cmd === '/roll') return roll(i);
   if (slash[cmd]) text = `${text.slice(cmd.length).trim()} ${slash[cmd]}`.trim();
   add(i, ['You', text]);
@@ -165,6 +223,30 @@ if (document.documentElement.lang === 'en' && /^de\b/.test(navigator.language) &
 }
 
 /* ---------- the menu shows where you are ---------- */
+const nav = $('.bar'), toggle = $('#nav-toggle'), small = matchMedia('(max-width: 1050px)');
+function menu(open) {
+  toggle.setAttribute('aria-expanded', open);
+  nav.classList.toggle('expanded', open);
+}
+function resizeMenu() {
+  toggle.hidden = !small.matches;
+  menu(false);
+}
+resizeMenu();
+small.addEventListener('change', resizeMenu);
+toggle.onclick = () => menu(!nav.classList.contains('expanded'));
+document.addEventListener('click', e => {
+  if (nav.classList.contains('expanded') && !toggle.contains(e.target)) menu(false);
+});
+document.addEventListener('focusin', e => {
+  if (nav.classList.contains('expanded') && !nav.contains(e.target)) menu(false);
+});
+nav.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && nav.classList.contains('expanded')) {
+    menu(false);
+    toggle.focus();
+  }
+});
 const links = $$('.bar li a');
 const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50%' });
 $$('header[id],section[id]').forEach(x => spy.observe(x));
@@ -298,6 +380,96 @@ const tricks = {
   '/crew': (yes = 3, no = 1, mine) => card('/crew', '#4cc596', t('Who rows on Saturday?'), el('span', { textContent: t('{0} in, {1} out', yes, no) + (mine ? t('. Thanks, noted.') : '') }), el('div', { className: 'acts' }, act(t('I\'m in'), () => tricks['/crew'](4, 1, 1), 'yes'), act(t('Not this time'), () => tricks['/crew'](3, 2, 1)))),
 };
 
+/* ---------- interactive bot examples, entirely local ---------- */
+{
+  const box = $('#bot-example'), modes = $$('.demo-options button');
+  const line = text => el('p', {textContent: text});
+  const label = text => el('span', {className: 'sample-label', textContent: text});
+  const title = text => el('h3', {textContent: text, tabIndex: -1});
+  const primary = (text, click) => act(text, click, 'main-action');
+  const actions = (...items) => el('div', {className: 'sample-actions'}, ...items);
+  const row = (name, text) => el('div', {className: 'reply'}, el('b', {textContent: name}), line(text));
+  // When the control itself disappears, keep keyboard users inside the conversation.
+  function showExample(...items) {
+    const moveFocus = box.contains(document.activeElement);
+    box.replaceChildren(...items);
+    if (moveFocus) $('h3', box).focus({preventScroll: true});
+  }
+  function tickets(step = 0) {
+    const subject = t('I can’t see the voice channel');
+    const question = () => row(t('Mika · Member'), t('I just joined. Where do we meet for game night?'));
+    const reply = () => row(t('Jo · Team'), t('Pick the Games role in the welcome guide. You’ll see the voice channel under Games.'));
+    const next = text => primary(text, () => tickets(step + 1));
+    const reset = () => act(t('Start over'), () => tickets());
+    const states = [
+      () => [label(t('# support · Public panel')), title(t('Need a hand?')),
+        line(t('Open a ticket to talk to the team. Your question stays out of the channel.')),
+        actions(next(t('Open ticket')))],
+      () => [label(t('Member · Sample request')), title(subject), question(),
+        actions(next(t('Send ticket')), reset())],
+      () => [label(t('Team · Needs reply')), title(t('Ticket #12 · Unassigned')), question(),
+        actions(next(t('Claim')), reset())],
+      () => [label(t('Team · Assigned to Jo')), title(t('Reply to Mika')), reply(),
+        actions(next(t('Send reply')), reset())],
+      () => [label(t('Member · Private reply')), title(t('Jo answered ticket #12')), reply(),
+        actions(next(t('Transcript')), reset())],
+      () => [label(t('Ticket #12 · Transcript')), title(subject), question(), reply(),
+        actions(next(t('Close ticket')), reset())],
+      () => [label(t('Team · Closed')), title(t('Ticket #12 is closed')),
+        line(t('The conversation stays in the desk database until the operator removes it or a retention period expires.')),
+        actions(reset())]
+    ];
+    showExample(...states[step]());
+  }
+  function guide() {
+    const topics = [
+      [t('Polls'), t('Run /poll to ask a question.'), 'polls'],
+      [t('Tickets'), t('Use /ticket to ask the support team for help.'), 'tickets'],
+      [t('Members'), t('Choose Member commands from a member’s menu.'), 'members']
+    ];
+    const input = el('input', {type: 'search', id: 'guide-query', maxLength: 48, autocomplete: 'off', placeholder: t('Try “pol”')});
+    const list = actions(), status = el('span', {className:'vh', role:'status'});
+    const update = () => {
+      const query = input.value.trim().toLowerCase();
+      const matches = topics.filter(([name, , original]) => name.toLowerCase().includes(query) || original.includes(query));
+      list.replaceChildren(...matches.map(([name, answer]) => act(name, () =>
+        showExample(label(t('Only you · /guide')), title(name), line(answer), actions(primary(t('Search again'), guide))))));
+      if (!matches.length) list.append(line(t('No matches. Try a shorter search.')));
+      status.textContent = t('Suggestions found: {0}', matches.length);
+    };
+    input.oninput = update;
+    input.onkeydown = e => {
+      if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); $('button', list)?.click(); }
+    };
+    update();
+    showExample(label(t('Python example · /guide')), title(t('Find suggestions')),
+      el('label', {htmlFor: input.id, textContent: t('Search for a help topic')}), input, status, list);
+  }
+  function permissions() {
+    const choices = [t('View channels'), t('Send messages')].map(text =>
+      el('label', {className: 'grant'}, el('input', {type: 'checkbox'}), text));
+    const note = line('');
+    note.setAttribute('role', 'status');
+    const update = () => {
+      const [view, send] = choices.map(c => $('input', c).checked);
+      note.textContent = !view ? t('Select View channels to let the bot see the support channel.') :
+        !send ? t('The bot can see the channel. To post the panel it also needs Send messages.') :
+        t('Ready to post the panel. General message access stays off.');
+      note.classList.toggle('ready', view && send);
+    };
+    choices.forEach(c => c.onchange = update);
+    update();
+    showExample(label(t('Manager · Ticket Desk')), title(t('Review requested permissions')), ...choices, note);
+  }
+  const examples = [tickets, guide, permissions];
+  modes.forEach((button, index) => button.onclick = () => {
+    modes.forEach(b => b.setAttribute('aria-pressed', b === button));
+    examples[index]();
+  });
+  $('.demo-options').hidden = false;
+  tickets();
+}
+
 const mini = $('#mini');
 function choices(box, list, label, pick) {
   box.append(...list.map((x, i) => {
@@ -377,6 +549,12 @@ const resized = new ResizeObserver(chart); resized.observe(route);
 /* ---------- pause ---------- */
 const still = $('#still');
 const setStill = v => { paused = v; document.documentElement.classList.toggle('still', v); still.setAttribute('aria-pressed', v); still.textContent = v ? t('Play animations') : t('Pause animations'); };
-still.addEventListener('click', () => setStill(!paused));
-if (calm.matches) still.hidden = true;
+let manualPause = false;
+function syncMotion() {
+  still.hidden = calm.matches;
+  setStill(calm.matches || manualPause);
+}
+still.onclick = () => { manualPause = !manualPause; syncMotion(); };
+calm.addEventListener('change', syncMotion);
+syncMotion();
 }

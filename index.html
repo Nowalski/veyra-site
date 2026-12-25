@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Veyra</title>
-<meta name="description" content="Veyra is a desktop chat app where every community runs on its own server, with end-to-end encrypted private chats. In development.">
+<title>Veyra — Self-hosted community chat</title>
+<meta name="description" content="Host your own community on Windows or Linux. Explore Veyra’s voice calls, screen sharing, encrypted private chats and bots in interactive demos.">
 <meta property="og:title" content="Veyra">
 <meta property="og:description" content="A desktop chat app where every community runs on its own server. In development.">
 <meta property="og:type" content="website">
@@ -105,8 +105,9 @@
 
 <nav class="bar" aria-label="Main">
 <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="36" height="36">Veyra</a>
-<ul>
-<li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#code">Rattle</a></li><li><a href="help/">Help</a></li><li><a class="go" href="#roadmap">Roadmap</a></li>
+<button type="button" id="nav-toggle" aria-expanded="false" aria-controls="navigation" hidden><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menu</button>
+<ul id="navigation">
+<li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#bots">Bots</a></li><li><a href="#code">Rattle</a></li><li><a href="help/">Help</a></li><li><a class="go" href="#roadmap">Roadmap</a></li>
 </ul>
 <div class="tongue" role="group" aria-label="Language"><b aria-label="English, selected">EN</b><a href="de/" lang="de" hreflang="de" aria-label="Deutsch">DE</a></div>
 <button type="button" class="lamp" id="lamp" aria-pressed="false" aria-label="Night"><i></i></button>
@@ -118,8 +119,8 @@
 <div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div><div class="cloud c3" aria-hidden="true"></div>
 <div class="intro">
 <h1>Your group, on its own island</h1>
-<p>Veyra is a desktop chat app with voice, video and screen sharing. Every community runs on its own server, and you visit them all from one window.</p>
-<p class="cta"><a class="btn dark" href="#roadmap">Follow the voyage</a><a class="btn light" href="#servers">See how it works</a></p>
+<p>Chat, call and share your screen. Each community chooses where to host its server. You visit them all from one desktop app.</p>
+<p class="cta"><a class="btn dark" href="#bots">Try Ticket Desk</a><a class="btn light" href="#servers">See how it works</a></p>
 <p class="small">In development. There's no public download yet.</p>
 </div>
 <div class="scene">
@@ -136,8 +137,8 @@
 <div class="top"><span id="chan"># general</span><button type="button" id="join">Join voice</button></div>
 <div class="msgs" id="msgs"></div>
 <div class="typing" id="typing"></div>
-<div class="cmds" id="cmds" hidden></div>
-<form id="send"><label class="vh" for="msg">Message</label><input id="msg" maxlength="140" autocomplete="off" placeholder="Write something, or type /"><button aria-label="Send">➤</button></form>
+<div class="cmds" id="cmds" role="listbox" aria-label="Slash commands" hidden></div>
+<form id="send"><label class="vh" for="msg">Message</label><input id="msg" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cmds" maxlength="140" autocomplete="off" placeholder="Write something, or type /"><button aria-label="Send">➤</button></form>
 </div>
 <div class="members" id="members"></div>
 <div class="room" id="room" hidden></div>
@@ -263,7 +264,7 @@
 <label class="flip"><input type="checkbox" id="r-noise"><i></i>Noise removal</label>
 </article>
 <article class="t-share">
-<div><h3>Share your screen, look closer</h3><p>A window or a whole screen, with its sound, at up to full resolution and 60 frames per second. Anyone watching can zoom in as far as eight times.</p>
+<div><h3>Share your screen, look closer</h3><p>Share a window, your whole screen or just a rectangle you draw. Trim it to 16:9, 4:3 or a square. Viewers can zoom in up to eight times.</p>
 <label class="zoom" for="zoom">Zoom <output id="times" for="zoom">1×</output><input type="range" id="zoom" min="1" max="8" step="0.1" value="1"></label></div>
 <div class="screen" id="screen"><svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A shared screen showing islands at sunset, with a tiny note on the lighthouse door.">
 <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#8585ff"/><stop offset=".65" stop-color="#ffc9a8"/></linearGradient><path d="M0 0h640v400H0z" fill="url(#dusk)"/><circle cx="450" cy="230" r="96" fill="#ffe9c4"/>
@@ -282,7 +283,7 @@
 <div class="react" id="react"></div>
 </article>
 <article class="t-event">
-<h3>Plan something</h3><p>Events show in everyone's own time zone, and your computer reminds you when it's time.</p>
+<h3>Plan something</h3><p>See events in your own time zone. Set a reminder for half an hour or a day before the start.</p>
 <div class="ticket" id="ticket"><div class="leaf"><small>Fri</small><b>20:00</b></div><div><b>Night swim</b><span id="going">4 people are interested</span></div><button type="button" id="keen" aria-pressed="false">I'm interested</button></div>
 <svg class="dip" viewBox="0 0 360 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0h360v150H0z" fill="#17174d"/><circle cx="276" cy="44" r="24" fill="#fff4d6"/><g fill="#fff"><circle cx="40" cy="26" r="2"/><circle cx="104" cy="50" r="1.500"/><circle cx="176" cy="22" r="2"/><circle cx="222" cy="60" r="1.500"/><circle cx="330" cy="22" r="1.500"/></g><g class="swim"><circle cx="92" cy="86" r="13" fill="#ffd0ad"/><path d="M79 84a13 13 0 0 1 26 0Z" fill="#ff7d92"/></g><g class="swim s2"><circle cx="150" cy="90" r="11" fill="#8c5a4e"/><path d="M139 88a11 11 0 0 1 22 0Z" fill="#ffc04a"/></g><path d="M0 92c30-9 60-9 90 0s60 9 90 0 60-9 90 0 60 9 90 0v58H0Z" fill="#4a4ad4" opacity=".92"/><path d="M0 118c30-9 60-9 90 0s60 9 90 0 60-9 90 0 60 9 90 0v32H0Z" fill="#3636ac"/><path d="M250 100h52v4h-52zM258 112h36v4h-36zM266 124h20v4h-20z" fill="#fff4d6" opacity=".35"/></svg>
 </article>
@@ -291,7 +292,7 @@
 <div><h3>Keep files on your own PC</h3><p>Turn on one switch and what you share is stored on your computer instead of the community's server. A NAS, an S3 bucket or WebDAV works too.</p><p>You can take access back later. People who already saved a copy keep it.</p></div>
 </article>
 <article class="t-bots">
-<h3>Bots you can write yourself</h3><p>They answer slash commands with cards, buttons and forms. A bot only hears what's meant for it, unless someone lets it read along.</p>
+<h3>Bots you can write yourself</h3><p>Try a slash command below. Bots can also suggest answers as you type, open forms and reply privately. <a href="#bots">Try the support bot</a>.</p>
 <div class="pick" id="tricks"></div>
 <div class="bot" id="bot" aria-live="polite"></div>
 </article>
@@ -301,15 +302,55 @@
 <div class="self" id="self"></div>
 </article>
 <article class="t-more"><h3>And the everyday things</h3>
-<ul class="wall"><li>Replies</li><li>Reactions</li><li>Polls</li><li>Threads</li><li>Two chats side by side</li><li>Several accounts on one PC</li><li>Forum channels</li><li>Voice messages</li><li>Announcement channels</li><li>Stage channels</li><li>Search</li><li>Inbox for mentions</li><li>Scheduled messages</li><li>Reminders on any message</li><li>Drafts</li><li>Undo in every text box</li><li>Saved messages</li><li>Forwarding</li><li>Pins</li><li>Profiles and badges</li><li>See which friends are in voice</li><li>Message requests</li><li>Short names for finding friends</li><li>Your own typing style</li><li>Group pictures</li><li>Spell check</li><li>Read aloud</li><li>High contrast</li><li>In English and German</li><li>Right-click menus everywhere</li><li>Bigger text</li><li>Full keyboard control</li><li>Streamer mode</li><li>Webhooks</li><li>18+ channels</li><li>Community templates</li><li>Approve new members</li><li>Server folders</li><li>Your chats on a new device</li><li>Export or delete your data</li></ul></article>
+<ul class="wall"><li>Replies</li><li>Reactions</li><li>Hide poll results on your screen</li><li>Search inside text files</li><li>Tagged media</li><li>Threads</li><li>Two chats side by side</li><li>Several accounts on one PC</li><li>Forum channels</li><li>Voice messages</li><li>Announcement channels</li><li>Stage channels</li><li>Search</li><li>Inbox for mentions</li><li>Scheduled messages</li><li>Reminders on any message</li><li>Drafts</li><li>Undo in every text box</li><li>Saved messages</li><li>Forwarding</li><li>Pins</li><li>Profiles and badges</li><li>See which friends are in voice</li><li>Message requests</li><li>Short names for finding friends</li><li>Your own typing style</li><li>Group pictures</li><li>Spell check</li><li>Read aloud</li><li>High contrast</li><li>In English and German</li><li>Right-click menus everywhere</li><li>Bigger text</li><li>Full keyboard control</li><li>Streamer mode</li><li>Webhooks</li><li>18+ channels</li><li>Community templates</li><li>Approve new members</li><li>Server folders</li><li>Your chats on a new device</li><li>Export or delete your data</li></ul></article>
 </div>
 </div>
+</section>
+
+<section class="bot-bay" id="bots" aria-labelledby="bots-title">
+<div class="wrap">
+<div class="bot-copy">
+<svg class="buoy" viewBox="0 0 182 120" aria-hidden="true">
+<ellipse cx="88" cy="107" rx="58" ry="7" fill="#4444b9" opacity=".17"/>
+<g class="bob">
+<path fill="#ff7887" d="M24 50a11 11 0 0 1 11-11h112a11 11 0 0 1 11 11v15a11 11 0 0 1-11 11H35a11 11 0 0 1-11-11z"/>
+<rect x="35" y="19" width="112" height="78" rx="31" fill="#9695ff"/>
+<rect x="35" y="16" width="112" height="74" rx="31" fill="#fff"/>
+<rect x="46" y="33" width="90" height="47" rx="21" fill="#17174d"/>
+<g class="blink" fill="#7ef4cb"><rect x="64" y="45" width="9" height="17" rx="4.5"/><rect x="109" y="45" width="9" height="17" rx="4.5"/></g>
+<path d="M84 62q7 9 14 0" fill="none" stroke="#7ef4cb" stroke-width="4" stroke-linecap="round"/>
+<path d="M57 27Q55 1 89 1q25 0 29 23z" fill="#ffb936"/><rect x="52" y="19" width="71" height="12" rx="6" fill="#ff9047"/>
+</g>
+<path fill="#5858d7" d="M12 18q1 10 10 11-9 1-10 11Q10 30 2 29q9-1 10-11M162 83q1 8 9 9-8 1-9 9-1-8-9-9 8-1 9-9"/>
+<path fill="#fff" d="M161 5q1 13 14 14-13 1-14 14-2-13-14-14 12-1 14-14"/>
+</svg>
+<h2 id="bots-title">A helping hand for your crew</h2>
+<p>A member needs help. Who’s on it? Try both sides of a support ticket, from the first question to the team’s reply.</p>
+<p>Write a bot in Python or Rust and run it on a PC, NAS or VPS. You can close Veyra and the bot stays on duty.</p>
+<div class="bot-links"><a href="help/#tickets">Set up Ticket Desk</a><a href="help/#bots-make">Build a bot</a></div>
+</div>
+<div class="bot-demo" role="group" aria-label="Interactive bot examples">
+<div class="demo-brand"><img src="assets/icon.svg" alt="" width="27" height="27">Night Owls <span>Local demo</span></div>
+<div class="demo-options" role="group" aria-label="Choose a demo" hidden>
+<button type="button" aria-pressed="true">Ticket Desk</button>
+<button type="button" aria-pressed="false">/guide</button>
+<button type="button" aria-pressed="false">Permissions</button>
+</div>
+<div id="bot-example">
+<h3>How tickets work</h3>
+<p>A manager posts a ticket panel in a channel. Members can open a request from it, and staff can claim it, reply and read the transcript.</p>
+<p>Each community chooses which permissions to grant. Ticket Desk can work with general message access turned off.</p>
+</div>
+<div class="demo-note">This demo runs in your browser. Nothing goes to a bot.</div>
+</div>
+</div>
+<i class="wave" aria-hidden="true"></i>
 </section>
 
 <section class="amber" id="code">
 <div class="wrap">
 <div class="head">
-<h2>Rattle makes the decisions, Rust does the work</h2>
+<h2>How Veyra checks its rules</h2>
 <p>Veyra is also an experiment with Rattle, a new research language from Anthropic. It looks a lot like Rust, but its compiler can check a mathematical proof that a function does what it promises.</p>
 </div>
 <div class="pick asks" id="asks"></div>
@@ -326,8 +367,8 @@
 <div class="langs">
 <div>
 <h3>Rattle</h3>
-<p class="size">About 4,600 lines, plus 4,000 lines of contracts and proofs</p>
-<p>Fifteen sets of rules cover permissions, roles, moderation, safety, word filters, messages, threads, reactions, private chats, events, bots, voice, files, the relay and the server network. Some of what's proved about them:</p>
+<p class="size">About 4,850 lines, plus 4,000 lines of contracts and proofs</p>
+<p>Sixteen sets of rules cover permissions, roles, moderation, safety, word filters, messages, threads, reactions, private chats, mailboxes, events, bots, voice, files, relays and the server network. The compiler checks promises like these.</p>
 <ul>
 <li>Nobody can hand out a permission they don't have.</li>
 <li>No bot can ever become an admin.</li>
@@ -341,10 +382,10 @@
 </div>
 <div>
 <h3>Rust</h3>
-<p class="size">About 370,000 lines</p>
+<p class="size">About 385,000 lines of Rust, excluding comments and blank lines</p>
 <p>Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.</p>
 <p>The proofs cover the rules, not this part. The Rust code is checked with ordinary tests.</p>
-<p>Rattle only runs on 64-bit Intel and AMD Linux for now. Servers on Windows use a Rust copy of the same rules, and tests compare the two on thousands of random cases.</p>
+<p>The Rattle engine runs on 64-bit Intel and AMD Linux. Windows servers and some Linux builds use the Rust version of the rules. Tests compare the two on thousands of random cases.</p>
 <p><a href="https://github.com/anthropics/rattle">Rattle on GitHub</a></p>
 </div>
 </div>
@@ -375,7 +416,9 @@
 <li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-23">23 December, evening</time><h3>Two chats at a glance</h3><p>Two chats next to each other, several accounts on one PC, servers at home that friends can reach without open ports, server pages in German, more speed in big communities, and an optional trial of encrypted text channels.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-24">24 December, night</time><h3>Servers that help each other</h3><p>Short names for finding friends, servers that pass on connections for each other, faster account switching, your own typing style, notices when an event starts, join alerts, and many more tools for moderators.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-24">24 December, morning</time><h3>Calmer from the first click</h3><p>A calmer first start, shorter menus, an audit log that shows exactly what changed, 18+ channels, a check for your account backup, faster big communities, and calls through relays as an early option.</p></div></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Right now</time><h3>Testing and refinement</h3><ul><li>Testing the newest features on Windows and Linux</li><li>Refining calls, bots and server backups</li><li>Testing the optional encryption for text channels</li><li>Testing calls through relays</li></ul></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-25">25 December, morning</time><h3>Less digging through menus</h3><p>Search reports and scheduled messages, test a filter before saving it, and find text inside attachments. A ticket bot gives support teams a shared queue.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-25">25 December</time><h3>From a question to a ticket</h3><p>Live command suggestions, permission reviews and a Python starter for bot authors. Ticket Desk adds transcripts and a local dashboard.</p><a href="#bots">Try the bot demos</a></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Right now</time><h3>Testing and refinement</h3><ul><li>Testing the newest features on Windows and Linux</li><li>Checking bot permissions and ticket privacy across communities</li><li>Testing the optional encryption for text channels</li><li>Testing calls through relays</li></ul></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Next in sight</time><h3>Private chats that don't need the same server</h3><p>Friends should be able to keep writing when the only server they share is off. Other servers would carry the messages, without being able to read them.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Further out</time><h3>Encryption for every channel</h3><p>Encryption for text channels by default, once somebody outside the project has reviewed it, and the app in more languages.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>The installer and signed updates are built. A release date hasn't been set.</p></div></li>
@@ -396,7 +439,7 @@
 <footer>
 <div class="wrap">
 <p>Veyra is an independent project by <a href="https://github.com/Nowalski">Nowalski</a>.</p>
-<ul><li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#code">Rattle and Rust</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="help/">Help</a></li></ul>
+<ul><li><a href="#servers">Servers</a></li><li><a href="#private">Private chats</a></li><li><a href="#features">Features</a></li><li><a href="#bots">Bots</a></li><li><a href="#code">Rattle and Rust</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="help/">Help</a></li></ul>
 <button type="button" id="still" aria-pressed="false">Pause animations</button>
 <p>No cookies or trackers here. Hosted on GitHub Pages. The people and communities shown are made up.</p>
 </div>

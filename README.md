@@ -33,3 +33,9 @@ Everything that moves has to stop with the pause button and with reduced motion,
 - The names in bold are the labels in the app, in both languages. Check them when the app changes, and update the version date in the footer.
 
 Fonts: Gabarito and Inter, both under the SIL Open Font License (see `assets/`).
+
+## Checking a change
+
+After generating the German pages, run `python3 tools/check.py` to check local links, article order, duplicate IDs and matching English and German anchors. Run `node --check site.js` and `node --check help/help.js` for script syntax.
+
+Try the homepage at phone and desktop widths in both languages. In the example chat type `/ti` or `/gu`, press the down arrow and Enter. Follow a ticket to the transcript, search for a help topic, then try granting and removing each permission. These examples run locally and should never ask for credentials or contact a bot. Check Escape in the mobile menu, the animation pause control and reduced motion. In Help, search for `ticketpanel` and open the matching section.
