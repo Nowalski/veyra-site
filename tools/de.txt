@@ -3372,8 +3372,8 @@ Bots
 Chat, call and share your screen. Each community chooses where to host its server. You visit them all from one desktop app.
 = Chatte, telefoniere und teile deinen Bildschirm. Jede Community entscheidet selbst, wo ihr Server läuft. Du erreichst alle in einer Desktop-App.
 
-<a class="btn dark" href="#bots">Try Ticket Desk</a><a class="btn light" href="#servers">See how it works</a>
-= <a class="btn dark" href="#bots">Ticket Desk testen</a><a class="btn light" href="#servers">So geht’s</a>
+<a class="btn dark" href="#bots">Explore bots</a><a class="btn light" href="#servers">See how it works</a>
+= <a class="btn dark" href="#bots">Bots entdecken</a><a class="btn light" href="#servers">So geht’s</a>
 
 Share a window, your whole screen or just a rectangle you draw. Trim it to 16:9, 4:3 or a square. Viewers can zoom in up to eight times.
 = Teile ein Fenster, deinen ganzen Bildschirm oder einen selbst gewählten Ausschnitt. Schneide ihn auf 16:9, 4:3 oder ein Quadrat zu. Zuschauer können bis zu achtfach hineinzoomen.
@@ -3381,8 +3381,8 @@ Share a window, your whole screen or just a rectangle you draw. Trim it to 16:9,
 See events in your own time zone. Set a reminder for half an hour or a day before the start.
 = Sieh Termine in deiner Zeitzone und lass dich eine halbe Stunde oder einen Tag vorher erinnern.
 
-Try a slash command below. Bots can also suggest answers as you type, open forms and reply privately. <a href="#bots">Try the support bot</a>.
-= Probiere unten einen Slash-Befehl aus. Bots können beim Tippen Vorschläge machen, Formulare öffnen und privat antworten. <a href="#bots">Teste den Support-Bot</a>.
+Try a slash command below. Bots can also suggest answers as you type, open forms and reply privately. <a href="#bots">Browse the demo directory</a>.
+= Probiere unten einen Slash-Befehl aus. Bots können beim Tippen Vorschläge machen, Formulare öffnen und privat antworten. <a href="#bots">Öffne das Demo-Verzeichnis</a>.
 
 Hide poll results on your screen
 = Umfrageergebnisse für dich ausblenden
@@ -3395,15 +3395,6 @@ Tagged media
 
 A helping hand for your crew
 = Hilfe für deine Crew
-
-A member needs help. Who’s on it? Try both sides of a support ticket, from the first question to the team’s reply.
-= Ein Mitglied braucht Hilfe. Wer kümmert sich darum? Probiere beide Seiten eines Supporttickets aus, von der ersten Frage bis zur Antwort des Teams.
-
-Write a bot in Python or Rust and run it on a PC, NAS or VPS. You can close Veyra and the bot stays on duty.
-= Schreib einen Bot in Python oder Rust und lass ihn auf einem PC, NAS oder VPS laufen. Auch wenn du Veyra schließt, bleibt der Bot im Dienst.
-
-<a href="help/#tickets">Set up Ticket Desk</a><a href="help/#bots-make">Build a bot</a>
-= <a href="help/#tickets">Ticket Desk einrichten</a><a href="help/#bots-make">Bot erstellen</a>
 
 Interactive bot examples
 = Interaktive Bot-Beispiele
@@ -3419,9 +3410,6 @@ Ticket Desk
 
 /guide
 = /guide
-
-Permissions
-= Berechtigungen
 
 How tickets work
 = So funktionieren Tickets
@@ -3443,9 +3431,6 @@ About 4,850 lines, plus 4,000 lines of contracts and proofs
 
 Sixteen sets of rules cover permissions, roles, moderation, safety, word filters, messages, threads, reactions, private chats, mailboxes, events, bots, voice, files, relays and the server network. The compiler checks promises like these.
 = 16 Regelwerke betreffen Berechtigungen, Rollen, Moderation, Sicherheit, Wortfilter, Nachrichten, Threads, Reaktionen, private Chats, Postfächer, Termine, Bots, Sprache, Dateien, Relays und das Servernetz. Der Compiler prüft unter anderem folgende Zusagen.
-
-About 385,000 lines of Rust, excluding comments and blank lines
-= Rund 385.000 Zeilen Rust ohne Kommentare und Leerzeilen
 
 The Rattle engine runs on 64-bit Intel and AMD Linux. Windows servers and some Linux builds use the Rust version of the rules. Tests compare the two on thousands of random cases.
 = Die Rattle-Engine läuft unter Linux auf 64-Bit-Prozessoren von Intel und AMD. Windows-Server und einige Linux-Versionen verwenden die Rust-Version der Regeln. Tests vergleichen beide anhand Tausender Zufallsfälle.
@@ -3470,9 +3455,6 @@ Live command suggestions, permission reviews and a Python starter for bot author
 
 Try the bot demos
 = Bot-Demos ausprobieren
-
-Checking bot permissions and ticket privacy across communities
-= Bot-Berechtigungen und den Schutz von Tickets zwischen Communities prüfen
 
 Learn how to join a community, start calls, share a screen, set up bots, answer tickets and run your own Veyra server.
 = Erfahre, wie du einer Community beitrittst, anrufst, den Bildschirm teilst, Bots einrichtest, Tickets beantwortest und deinen eigenen Veyra-Server betreibst.
@@ -3504,9 +3486,6 @@ Test a draft word filter locally before saving. Search the roles and channels th
 Search the entries already loaded or filter by reason. For a temporary ban, look up the person by name or ID and check the reason before lifting it.
 = Durchsuche die bereits geladenen Einträge oder filtere nach dem Grund. Bei einer vorübergehenden Sperre kannst du die Person über Namen oder ID finden und vor dem Aufheben den Grund prüfen.
 
-bot command slash token developer autocomplete Python Rust permissions
-= Bot Befehl Slash Token Entwickler Autovervollständigung Python Rust Berechtigungen
-
 Type <code>/</code> in a channel and pick a command. If several bots offer similar commands, type the bot name first, as in <code>/desk:open</code>.
 = Tippe <code>/</code> in einem Kanal und wähle einen Befehl. Bieten mehrere Bots ähnliche Befehle an, gib zuerst den Bot-Namen ein, etwa <code>/desk:open</code>.
 
@@ -3515,15 +3494,6 @@ Some fields have <b>Find suggestions</b>. Try <code>/guide</code> with the Pytho
 
 Choose <b>Member commands</b> from a member’s menu to fill in their name. On eligible posts, <b>Message commands</b> lets you review and edit the text before you send it to the bot. This shortcut skips private chats and encrypted channels.
 = Wähle im Menü einer Person <b>Mitgliederbefehle</b>, um ihren Namen zu übernehmen. Bei passenden Beiträgen kannst du über <b>Nachrichtenbefehle</b> den Text prüfen und bearbeiten, bevor du ihn an den Bot schickst. In privaten Chats und verschlüsselten Kanälen gibt es diese Funktion nicht.
-
-Get the bot’s ID from its developer. You need <b>Manage bots</b> and the bot must be registered on your community’s host.
-= Frag die Person, die den Bot entwickelt hat, nach der Bot-ID. Du brauchst <b>Bots verwalten</b>. Der Bot muss auf dem Server deiner Community registriert sein.
-
-In <b>Community settings</b>, open <b>Bots</b>. Paste the ID and choose <b>Find bot</b>.
-= Öffne in den <b>Community-Einstellungen</b> den Bereich <b>Bots</b>. Füge die ID ein und wähle <b>Bot suchen</b>.
-
-Review what each command asks for. Select only the permissions you want to grant. Leave <b>Let it read messages</b> off unless you trust the operator and the bot needs it.
-= Prüfe, was jeder Befehl anfordert. Wähle nur die Rechte aus, die du vergeben möchtest. Aktiviere <b>Nachrichten lesen lassen</b> nur, wenn du dem Betreiber vertraust und der Bot das braucht.
 
 Choose <b>Add bot</b>. Check channel permissions if the bot needs to use a private channel.
 = Wähle <b>Bot hinzufügen</b>. Soll der Bot in einem privaten Kanal arbeiten, prüfe auch die Kanalberechtigungen.
@@ -3545,12 +3515,6 @@ The token controls your bot. Keep it out of screenshots, chat and source code. I
 
 Let other communities install it
 = Deinen Bot für andere Communities freigeben
-
-Start the program once so managers can review its requests. Enable <b>Anyone may add it</b>, then share the bot ID. Each community on that host chooses its own permissions.
-= Starte das Programm einmal, damit die Community-Leitung die angeforderten Rechte prüfen kann. Aktiviere <b>Alle dürfen ihn hinzufügen</b> und teile dann die Bot-ID. Jede Community auf diesem Server vergibt ihre eigenen Rechte.
-
-For another independent host, register the bot there and run a separate copy with its own address, token and data folder. Never send one server’s token to another.
-= Registriere den Bot für einen anderen, unabhängigen Server dort erneut. Starte eine eigene Kopie mit separater Adresse, eigenem Token und Datenordner. Sende das Token eines Servers niemals an einen anderen.
 
 Try the <a href="../#bots">interactive bot demos</a> or <a href="#tickets">set up Ticket Desk</a>.
 = Probiere die <a href="../#bots">interaktiven Bot-Demos</a> aus oder <a href="#tickets">richte Ticket Desk ein</a>.
@@ -3747,18 +3711,6 @@ Send messages
 Select View channels to let the bot see the support channel.
 = Wähle „Kanäle ansehen“, damit der Bot den Supportkanal sieht.
 
-The bot can see the channel. To post the panel it also needs Send messages.
-= Der Bot sieht den Kanal. Für die Karte braucht er auch „Nachrichten senden“.
-
-Ready to post the panel. General message access stays off.
-= Bereit für die Karte. Der allgemeine Lesezugriff bleibt aus.
-
-Manager · Ticket Desk
-= Community-Leitung · Ticket Desk
-
-Review requested permissions
-= Angeforderte Rechte prüfen
-
 Your avatar ring follows <b>Transmitting</b>, even when you hold the key in silence. For a shorter tail after you let go, lower <b>Push to talk release delay</b>. In <b>Voice activity</b> mode, the ring follows detected speech.
 = Der Ring um deinen Avatar folgt der Anzeige <b>Sendet</b>, auch wenn du die Taste ohne zu sprechen gedrückt hältst. Verkürze bei Bedarf die <b>Nachlaufzeit von Push-to-Talk</b>. Bei <b>Sprachaktivität</b> reagiert der Ring auf erkannte Sprache.
 
@@ -3797,3 +3749,153 @@ Set <b>Stream delay</b> to 2 or 5 seconds to delay the picture and shared sound.
 
 stream live window monitor fps blurry lag zoom quality region crop rectangle delay
 = Stream live Fenster Monitor FPS unscharf ruckeln Zoom Qualität Bereich Ausschnitt zuschneiden Rechteck Verzögerung
+
+Pick a bot from another server and decide what it can do. Then try both sides of a support ticket or look up a command.
+= Wähle einen Bot von einem anderen Server und entscheide, was er darf. Probiere dann beide Seiten eines Supporttickets aus oder schlage einen Befehl nach.
+
+Run a Python or Rust bot on a PC, NAS or VPS. Share an install link with friends or list it in your server’s public directory.
+= Betreibe einen Python- oder Rust-Bot auf einem PC, NAS oder VPS. Teile einen Installationslink mit Freunden oder zeige den Bot im öffentlichen Verzeichnis deines Servers.
+
+<a href="help/#tickets">Set up Ticket Desk</a><a href="help/#bots-make">Build a bot</a><a href="help/#bots-add">Install a bot</a>
+= <a href="help/#tickets">Ticket Desk einrichten</a><a href="help/#bots-make">Bot erstellen</a><a href="help/#bots-add">Bot installieren</a>
+
+Directory
+= Verzeichnis
+
+About 390,000 lines of Rust, excluding comments and blank lines
+= Rund 390.000 Zeilen Rust ohne Kommentare und Leerzeilen
+
+Bots across servers
+= Bots auf mehreren Servern
+
+Browse a server’s public bot directory and review access before adding a bot. One Ticket Desk can now serve several independent servers with separate ticket databases.
+= Durchsuche das öffentliche Bot-Verzeichnis eines Servers und prüfe die Rechte, bevor du einen Bot hinzufügst. Ein Ticket Desk kann jetzt mehrere unabhängige Server mit getrennten Ticketdatenbanken betreuen.
+
+Share your bot
+= Deinen Bot teilen
+
+Testing bot installs, removal and reconnection across servers
+= Installation, Entfernung und erneute Verbindung von Bots über mehrere Server testen
+
+bot command slash token developer autocomplete Python Rust permissions directory install link
+= Bot Befehl Slash Token Entwickler Autovervollständigung Python Rust Rechte Verzeichnis Installationslink
+
+You need <b>Manage bots</b>. Open <b>Community settings</b> and choose <b>Bots</b>.
+= Du brauchst das Recht <b>Bots verwalten</b>. Öffne die <b>Community-Einstellungen</b> und wähle <b>Bots</b>.
+
+Paste an install link or a local bot ID and choose <b>Find bot</b>. Opening a link in a browser only shows instructions.
+= Füge einen Installationslink oder eine lokale Bot-ID ein und wähle <b>Bot suchen</b>. Im Browser zeigt der Link nur eine Anleitung an.
+
+To search instead, choose <b>Browse bot directory</b>. Leave the address blank for this server or enter the publisher’s HTTPS address. Search by name or description and select <b>Review access</b>.
+= Über <b>Bot-Verzeichnis durchsuchen</b> kannst du auch direkt suchen. Lass die Adresse für diesen Server leer oder gib die HTTPS-Adresse des Anbieters ein. Suche nach Name oder Beschreibung und wähle <b>Zugriff prüfen</b>.
+
+Check the publisher’s address. Review what each command asks for. Select only the permissions you want to grant. Leave <b>Let it read messages</b> off unless you trust the operator and the bot needs it.
+= Überprüfe die Adresse des Anbieters. Prüfe, was jeder Befehl anfordert. Wähle nur die Rechte aus, die du vergeben möchtest. Aktiviere <b>Nachrichten lesen lassen</b> nur, wenn du dem Betreiber vertraust und der Bot das braucht.
+
+A listing is no guarantee of trust. A remote search shares your query and your server’s public address with the publisher. Choose <b>Report listing</b> to send a concern and your name to your own server.
+= Ein Eintrag ist keine Empfehlung. Bei einer Suche auf einem anderen Server erhält der Anbieter deine Suchanfrage und die öffentliche Adresse deines Servers. Über <b>Eintrag melden</b> gehen deine Meldung und dein Name an deinen eigenen Server.
+
+Start the program once to publish its requests. In <b>My bots</b>, turn on <b>Anyone may add it</b>. Managers on the same server can use the bot ID.
+= Starte das Programm einmal, um die angeforderten Rechte zu veröffentlichen. Aktiviere unter <b>Meine Bots</b> die Option <b>Alle dürfen ihn hinzufügen</b>. Auf demselben Server kann die Community-Leitung die Bot-ID verwenden.
+
+To serve other hosts, configure the Python example or Rust Ticket Desk with the exact HTTPS addresses you trust in <code>VEYRA_INSTALL_ORIGINS</code> and a private folder in <code>VEYRA_INSTALL_DIR</code>. Restart the bot, refresh <b>My bots</b> and choose <b>Copy install link</b>. Share only the link. Each destination issues its own credential.
+= Für andere Server gibst du beim Python-Beispiel oder beim Rust-Bot Ticket Desk unter <code>VEYRA_INSTALL_ORIGINS</code> die genauen HTTPS-Adressen vertrauenswürdiger Server und unter <code>VEYRA_INSTALL_DIR</code> einen privaten Ordner an. Starte den Bot neu, aktualisiere <b>Meine Bots</b> und wähle <b>Installationslink kopieren</b>. Teile nur den Link. Jeder Zielserver stellt eigene Zugangsdaten aus.
+
+For a public listing, also enable <b>List in the public bot directory</b>. Anyone can browse your server’s <code>/veyra/bots</code> page. Leave listing off to share by link alone.
+= Aktiviere für einen öffentlichen Eintrag zusätzlich <b>Im öffentlichen Bot-Verzeichnis anzeigen</b>. Jeder kann die Seite <code>/veyra/bots</code> deines Servers aufrufen. Wenn du den Bot nur per Link teilen möchtest, lass diese Option aus.
+
+Turning off sharing stops new installs. To revoke existing access, a manager must remove the bot from that community. The operator may still have stored data.
+= Wenn du die Freigabe beendest, sind keine neuen Installationen mehr möglich. Um bestehenden Zugriff zu widerrufen, muss die Community-Leitung den Bot entfernen. Der Betreiber kann weiterhin gespeicherte Daten haben.
+
+With <a href="#bots-share">cross-server installs</a>, each remote installation has its own database. Set up the staff role and panel in each community. Removing the bot leaves its tickets on the operator’s machine. Check the staff role again before reinstalling.
+= Bei <a href="#bots-share">serverübergreifenden Installationen</a> hat jede externe Installation ihre eigene Datenbank. Richte die Teamrolle und das Panel in jeder Community ein. Beim Entfernen des Bots bleiben die Tickets beim Betreiber. Prüfe vor einer erneuten Installation die Teamrolle.
+
+Try “support”
+= Probiere „Support“
+
+A support queue for your team
+= Supportanfragen für dein Team
+
+Find help with chat commands
+= Hilfe zu Chatbefehlen finden
+
+Results: {0}
+= Treffer: {0}
+
+No matching bots. Try a shorter search.
+= Keine passenden Bots. Probiere einen kürzeren Suchbegriff.
+
+Public directory · harbour.example
+= Öffentliches Verzeichnis · harbour.example
+
+Choose a bot to review
+= Wähle einen Bot zur Prüfung
+
+Search bots by name or description
+= Bots nach Name oder Beschreibung suchen
+
+Add to Night Owls
+= Zu Nachteulen hinzufügen
+
+Night Owls · Demo
+= Nachteulen · Demo
+
+{0} is ready
+= {0} ist bereit
+
+You can now try the bot. General message access is still off.
+= Du kannst den Bot jetzt ausprobieren. Der allgemeine Zugriff auf Nachrichten bleibt aus.
+
+Select Send messages so the bot can reply.
+= Wähle „Nachrichten senden“, damit der Bot antworten kann.
+
+General message access stays off.
+= Der allgemeine Zugriff auf Nachrichten bleibt aus.
+
+Publisher · harbour.example
+= Anbieter · harbour.example
+
+Review access for {0}
+= Zugriff für {0} prüfen
+
+Back to results
+= Zurück zu den Treffern
+
+Text channel
+= Textkanal
+
+the bridge lasted a whole four seconds
+= die Brücke hat ganze vier Sekunden gehalten
+
+three more than last time
+= drei mehr als letztes Mal
+
+Fixed the bridge!
+= Brücke repariert!
+
+please see the clips channel
+= bitte einmal in den Clips-Kanal schauen
+
+Saw an otter past the bend today
+= Hinter der Biegung war heute ein Otter
+
+It overtook us.
+= Er hat uns überholt.
+
+Wind from the west tomorrow
+= Morgen kommt der Wind aus Westen
+
+Let’s stay on the sheltered side.
+= Bleiben wir auf der windgeschützten Seite.
+
+I found the negatives!
+= Ich hab die Negative gefunden!
+
+That little camera still works.
+= Die kleine Kamera funktioniert immer noch.
+
+Does anyone remember the secret ingredient?
+= Weiß noch jemand, was die geheime Zutat war?
+
+A little lemon zest.
+= Etwas Zitronenabrieb.

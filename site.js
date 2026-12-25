@@ -46,7 +46,30 @@ const places = [
     [MUM, t('Lovely. Bring a coat, the garden is cold')],
   ] },
 ];
-places.forEach(p => { p.at = 5; p.mine = []; p.shown = p.log.slice(0, 5).map(x => ({ line: x })); });
+// Keep the live script in #general. Each other channel has its own short conversation.
+const conversations = [
+  [
+    [['Sam', t('the bridge lasted a whole four seconds')], ['Jo', t('three more than last time'), {'😂': 2}]],
+    [['Mika', t('Fixed the bridge!')], ['Sam', t('please see the clips channel'), {'👀': 3}]],
+  ],
+  [
+    [['Ava', t('Saw an otter past the bend today')], ['Ben', t('It overtook us.'), {'🦦': 3}]],
+    [['Finn', t('Wind from the west tomorrow')], ['Ava', t('Let’s stay on the sheltered side.'), {'👍': 2}]],
+  ],
+  [
+    [['Leo', t('I found the negatives!')], [MUM, t('That little camera still works.'), {'📷': 1}]],
+    [['Nina', t('Does anyone remember the secret ingredient?')], [MUM, t('A little lemon zest.'), {'🍋': 2}]],
+  ],
+];
+places.forEach((p, i) => {
+  p.at = 5;
+  p.active = 0;
+  p.rooms = [p.log.slice(0, 5), ...conversations[i]].map(lines => ({
+    shown: lines.map(line => ({ line })), draft: '', unread: 0,
+  }));
+});
+const cmds = $('#cmds'), box = $('#msg');
+let selected = -1;
 let here = 0;
 const lock = () => { const n = el('span'); n.innerHTML = '<svg aria-hidden="true"><use href="#lock"/></svg>'; return n.firstChild; };
 // True while a part of the page is on screen and animations may run, so nothing works for nobody.
@@ -65,21 +88,61 @@ function message([who, text, rx, again], fresh) {
   if (again) row.append(el('button', { type: 'button', className: 'again', textContent: t('Roll again'), onclick: again }));
   return row;
 }
-function add(i, line) {
-  const p = places[i], item = { line, node: message(line, true) };
-  p.shown.push(item); if (p.shown.length > 14) p.shown.shift();
-  if (i === here) $('#msgs').append(item.node);
-  while ($('#msgs').children.length > 14) $('#msgs').firstChild.remove();
+function markUnread() {
+  const p = places[here];
+  p.rooms.forEach((room, k) => {
+    const count = room.unread ? t(', {0} new', room.unread) : '';
+    const button = $('#chans').children[k];
+    button.classList.toggle('unread', !!count);
+    button.ariaLabel = p.chans[k] + count;
+    $('#chan').options[k].textContent = '# ' + p.chans[k] + count;
+  });
+  rail();
 }
-function show(i) {
+function add(i, line, channel = 0) {
+  const room = places[i].rooms[channel], item = { line, node: message(line, true) };
+  room.shown.push(item);
+  if (room.shown.length > 14) room.shown.shift();
+  if (i === here && channel === places[i].active) {
+    $('#msgs').append(item.node);
+    if ($('#msgs').children.length > 14) $('#msgs').firstChild.remove();
+  } else {
+    room.unread++;
+    markUnread();
+  }
+}
+function show(i, channel = places[i].active) {
   if (i !== here && joined) call(false);
-  here = i; const p = places[i]; p.unread = 0;
+  const previous = places[here];
+  if (i !== here || previous.active !== channel) {
+    previous.rooms[previous.active].draft = box.value;
+    dismissCommands();
+    box.value = places[i].rooms[channel].draft;
+  }
+  here = i;
+  const p = places[i], room = p.rooms[channel];
+  p.active = channel;
+  room.unread = 0;
   $('#cname').textContent = p.name;
-  $('#chans').replaceChildren(...p.chans.map((c, k) => el('span', { className: k ? '' : 'on', textContent: '# ' + c })), el('button', { type: 'button', className: 'vc', textContent: t('🔊 Voice'), onclick: () => call(!joined) }), ...[...p.voice, ...(joined ? ['You'] : [])].map((v, k) => el('small', {}, face(v, !k), t(v))));
+  $('#chan').replaceChildren(...p.chans.map((c, k) => new Option('# ' + c, k)));
+  $('#chan').value = channel;
+  const channels = p.chans.map((c, k) => {
+    const button = el('button', {className: 'channel', type: 'button', textContent: '# ' + c});
+    button.setAttribute('aria-pressed', k === channel);
+    button.onclick = () => {
+      show(i, k);
+      $('#chans').children[k].focus({preventScroll: true});
+    };
+    return button;
+  });
+  const voice = el('button', { type: 'button', className: 'vc', textContent: t('🔊 Voice'), onclick: () => call(!joined) });
+  $('#chans').replaceChildren(...channels, voice, ...[...p.voice, ...(joined ? ['You'] : [])].map((v, k) => el('small', {}, face(v, !k), t(v))));
   $('#members').replaceChildren(t('Online'), ...p.who.map(w => el('div', {}, face(w), t(w))));
-  $('#msgs').replaceChildren(...p.shown.map(s => s.node ||= message(s.line)));
-  $('#typing').replaceChildren(); rail();
+  $('#msgs').replaceChildren(...room.shown.map(s => s.node ||= message(s.line)));
+  $('#typing').replaceChildren();
+  markUnread();
 }
+$('#chan').onchange = e => show(here, e.target.selectedIndex);
 // Joining the voice channel opens a small call window over the chat.
 let joined = false, muted = false;
 function call(on) {
@@ -98,7 +161,13 @@ $('#join').onclick = () => call(!joined);
 const appSeen = watch($('#app'));
 setInterval(() => { if (!joined || !appSeen()) return; const all = $$('#room li'), k = Math.random() * (muted ? 2 : 3) | 0; all.forEach((n, i) => n.classList.toggle('talks', i === k)); }, 1500);
 function rail() {
-  $$('#rail button').forEach((b, k) => { b.setAttribute('aria-pressed', k === here); const n = places[k].unread || 0; b.classList.toggle('new', n > 0); b.dataset.n = n; b.ariaLabel = places[k].name + (n ? t(', {0} new', n) : ''); });
+  $$('#rail button').forEach((b, k) => {
+    b.setAttribute('aria-pressed', k === here);
+    const n = places[k].rooms.reduce((sum, room) => sum + room.unread, 0);
+    b.classList.toggle('new', n > 0);
+    b.dataset.n = n;
+    b.ariaLabel = places[k].name + (n ? t(', {0} new', n) : '');
+  });
 }
 $('#rail').append(...places.map((p, i) => { const b = el('button', { type: 'button', textContent: p.id, onclick: () => show(i) }); b.style.setProperty('--c', p.color); return b; }));
 show(0);
@@ -114,30 +183,27 @@ async function live() {
     const i = turn % 4 === 3 ? (here + 1 + (turn >> 2) % 2) % 3 : here, p = places[i];
     if (p.at >= p.log.length) { if (places.every(q => q.at >= q.log.length)) return; continue; }
     const line = p.log[p.at++];
-    if (i === here) {
+    if (i === here && p.active === 0) {
       $('#typing').replaceChildren(el('i'), el('i'), el('i'), t('{0} is typing', t(line[0])));
       await wait(1300);
       while (paused || document.hidden) await wait(400);
       if (i === here) $('#typing').replaceChildren();
     }
     add(i, line);
-    if (i !== here) { p.unread = (p.unread || 0) + 1; rail(); }
   }
 }
-if (paused) { places[0].shown = places[0].log.map(line => ({ line })); places[0].at = 99; show(0); }
+if (paused) { places[0].rooms[0].shown = places[0].log.map(line => ({ line })); places[0].at = 99; show(0); }
 live();
 
 const answers = [t('ha, welcome aboard'), t('good point'), t('writing that on the wall'), t('someone pin this'), t('agreed!')];
 let said = 0;
-const roll = i => add(i, ['Dice', t('rolled {0} and {1}', 1 + (Math.random() * 6 | 0), 1 + (Math.random() * 6 | 0)), null, () => roll(i)]);
-const demos = { '/ticket': 0, '/guide': 1 };
+const roll = (i, channel) => add(i, ['Dice', t('rolled {0} and {1}', 1 + (Math.random() * 6 | 0), 1 + (Math.random() * 6 | 0)), null, () => roll(i, channel)], channel);
+const demos = { '/ticket': 1, '/guide': 2 };
 const slash = {
   '/ticket': t('Try Ticket Desk'), '/guide': t('Find suggestions'),
   '/roll': t('Two dice, from a bot'), '/shrug': '¯\\_(ツ)_/¯',
   '/tableflip': '(╯°□°)╯︵ ┻━┻', '/unflip': '┬─┬ ノ( ゜-゜ノ)'
 };
-const cmds = $('#cmds'), box = $('#msg');
-let selected = -1;
 function dismissCommands() {
   selected = -1;
   cmds.hidden = true;
@@ -191,7 +257,7 @@ document.addEventListener('pointerdown', e => {
 $('#send').addEventListener('submit', async e => {
   e.preventDefault();
   let text = box.value.trim(); if (!text) return;
-  const cmd = text.split(' ')[0], i = here; box.value = ''; dismissCommands();
+  const cmd = text.split(' ')[0], i = here, channel = places[i].active; box.value = ''; dismissCommands();
   if (Object.hasOwn(demos, cmd)) {
     const mode = $$('.demo-options button')[demos[cmd]];
     mode.click();
@@ -199,10 +265,10 @@ $('#send').addEventListener('submit', async e => {
     $('.bot-demo').scrollIntoView({block: 'center'});
     return;
   }
-  if (cmd === '/roll') return roll(i);
+  if (cmd === '/roll') return roll(i, channel);
   if (slash[cmd]) text = `${text.slice(cmd.length).trim()} ${slash[cmd]}`.trim();
-  add(i, ['You', text]);
-  await wait(1500); add(i, [places[i].who[said % 3], answers[said++ % answers.length]]);
+  add(i, ['You', text], channel);
+  await wait(1500); add(i, [places[i].who[said % 3], answers[said++ % answers.length]], channel);
 });
 
 /* ---------- day and night ---------- */
@@ -445,29 +511,72 @@ const tricks = {
     showExample(label(t('Python example · /guide')), title(t('Find suggestions')),
       el('label', {htmlFor: input.id, textContent: t('Search for a help topic')}), input, status, list);
   }
-  function permissions() {
-    const choices = [t('View channels'), t('Send messages')].map(text =>
+  function directory(query = '') {
+    const search = el('input', {type: 'search', id: 'bot-query', value: query,
+      placeholder: t('Try “support”'), maxLength: 80, autocomplete: 'off'});
+    const results = el('div', {className: 'listings'});
+    const status = el('span', {className: 'vh'});
+    status.setAttribute('role', 'status');
+    const bots = [
+      ['Ticket Desk', t('A support queue for your team'), 'ticket-icon', 1],
+      ['Guide', t('Find help with chat commands'), 'guide-icon', 2],
+    ];
+    function filter() {
+      const term = search.value.trim().toLowerCase();
+      const matches = bots.filter(([name, desc]) => (name + ' ' + desc).toLowerCase().includes(term));
+      status.textContent = matches.length ? t('Results: {0}', matches.length) : t('No matching bots. Try a shorter search.');
+      status.className = matches.length ? 'vh' : '';
+      results.replaceChildren(...matches.map(([name, desc, icon, mode]) => {
+        const badge = el('span', {className: 'bot-mark ' + icon, textContent: mode === 1 ? '#' : '/'});
+        badge.setAttribute('aria-hidden', 'true');
+        const button = act('', () => review(name, mode, search.value), 'listing');
+        button.append(badge, el('span', {}, el('b', {textContent: name}), el('small', {textContent: desc})));
+        return button;
+      }));
+    }
+    search.oninput = filter;
+    search.onkeydown = event => {
+      if (event.key === 'Enter' && !event.isComposing) $('button', results)?.click();
+    };
+    filter();
+    showExample(label(t('Public directory · harbour.example')), title(t('Choose a bot to review')),
+      el('label', {htmlFor: search.id, className: 'vh', textContent: t('Search bots by name or description')}),
+      search, status, results);
+  }
+  function review(name, mode, query) {
+    const permissions = [t('View channels')];
+    if (mode === 1) permissions.push(t('Send messages'));
+    const choices = permissions.map(text =>
       el('label', {className: 'grant'}, el('input', {type: 'checkbox'}), text));
     const note = line('');
     note.setAttribute('role', 'status');
+    const add = primary(t('Add to Night Owls'), () => {
+      showExample(label(t('Night Owls · Demo')), title(t('{0} is ready', name)),
+        line(t('You can now try the bot. General message access is still off.')),
+        actions(primary(mode === 1 ? t('Try Ticket Desk') : t('Find suggestions'), () => {
+          modes[mode].click();
+        }), act(t('Start over'), () => directory())));
+    });
     const update = () => {
-      const [view, send] = choices.map(c => $('input', c).checked);
+      const [view, send = true] = choices.map(c => $('input', c).checked);
+      add.disabled = !view || !send;
       note.textContent = !view ? t('Select View channels to let the bot see the support channel.') :
-        !send ? t('The bot can see the channel. To post the panel it also needs Send messages.') :
-        t('Ready to post the panel. General message access stays off.');
-      note.classList.toggle('ready', view && send);
+        !send ? t('Select Send messages so the bot can reply.') :
+        t('General message access stays off.');
+      note.classList.toggle('ready', !add.disabled);
     };
     choices.forEach(c => c.onchange = update);
     update();
-    showExample(label(t('Manager · Ticket Desk')), title(t('Review requested permissions')), ...choices, note);
+    showExample(label(t('Publisher · harbour.example')), title(t('Review access for {0}', name)), ...choices, note,
+      actions(add, act(t('Back to results'), () => directory(query))));
   }
-  const examples = [tickets, guide, permissions];
+  const examples = [directory, tickets, guide];
   modes.forEach((button, index) => button.onclick = () => {
     modes.forEach(b => b.setAttribute('aria-pressed', b === button));
     examples[index]();
   });
   $('.demo-options').hidden = false;
-  tickets();
+  directory();
 }
 
 const mini = $('#mini');

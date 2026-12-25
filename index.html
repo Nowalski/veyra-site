@@ -120,7 +120,7 @@
 <div class="intro">
 <h1>Your group, on its own island</h1>
 <p>Chat, call and share your screen. Each community chooses where to host its server. You visit them all from one desktop app.</p>
-<p class="cta"><a class="btn dark" href="#bots">Try Ticket Desk</a><a class="btn light" href="#servers">See how it works</a></p>
+<p class="cta"><a class="btn dark" href="#bots">Explore bots</a><a class="btn light" href="#servers">See how it works</a></p>
 <p class="small">In development. There's no public download yet.</p>
 </div>
 <div class="scene">
@@ -134,7 +134,7 @@
 <div class="rail" id="rail"></div>
 <div class="side"><strong id="cname">Night Owls</strong><div id="chans"></div></div>
 <div class="chat">
-<div class="top"><span id="chan"># general</span><button type="button" id="join">Join voice</button></div>
+<div class="top"><select id="chan" aria-label="Text channel"><option># general</option></select><button type="button" id="join">Join voice</button></div>
 <div class="msgs" id="msgs"></div>
 <div class="typing" id="typing"></div>
 <div class="cmds" id="cmds" role="listbox" aria-label="Slash commands" hidden></div>
@@ -292,7 +292,7 @@
 <div><h3>Keep files on your own PC</h3><p>Turn on one switch and what you share is stored on your computer instead of the community's server. A NAS, an S3 bucket or WebDAV works too.</p><p>You can take access back later. People who already saved a copy keep it.</p></div>
 </article>
 <article class="t-bots">
-<h3>Bots you can write yourself</h3><p>Try a slash command below. Bots can also suggest answers as you type, open forms and reply privately. <a href="#bots">Try the support bot</a>.</p>
+<h3>Bots you can write yourself</h3><p>Try a slash command below. Bots can also suggest answers as you type, open forms and reply privately. <a href="#bots">Browse the demo directory</a>.</p>
 <div class="pick" id="tricks"></div>
 <div class="bot" id="bot" aria-live="polite"></div>
 </article>
@@ -325,16 +325,16 @@
 <path fill="#fff" d="M161 5q1 13 14 14-13 1-14 14-2-13-14-14 12-1 14-14"/>
 </svg>
 <h2 id="bots-title">A helping hand for your crew</h2>
-<p>A member needs help. Who’s on it? Try both sides of a support ticket, from the first question to the team’s reply.</p>
-<p>Write a bot in Python or Rust and run it on a PC, NAS or VPS. You can close Veyra and the bot stays on duty.</p>
-<div class="bot-links"><a href="help/#tickets">Set up Ticket Desk</a><a href="help/#bots-make">Build a bot</a></div>
+<p>Pick a bot from another server and decide what it can do. Then try both sides of a support ticket or look up a command.</p>
+<p>Run a Python or Rust bot on a PC, NAS or VPS. Share an install link with friends or list it in your server’s public directory.</p>
+<div class="bot-links"><a href="help/#tickets">Set up Ticket Desk</a><a href="help/#bots-make">Build a bot</a><a href="help/#bots-add">Install a bot</a></div>
 </div>
 <div class="bot-demo" role="group" aria-label="Interactive bot examples">
 <div class="demo-brand"><img src="assets/icon.svg" alt="" width="27" height="27">Night Owls <span>Local demo</span></div>
 <div class="demo-options" role="group" aria-label="Choose a demo" hidden>
-<button type="button" aria-pressed="true">Ticket Desk</button>
+<button type="button" aria-pressed="true">Directory</button>
+<button type="button" aria-pressed="false">Ticket Desk</button>
 <button type="button" aria-pressed="false">/guide</button>
-<button type="button" aria-pressed="false">Permissions</button>
 </div>
 <div id="bot-example">
 <h3>How tickets work</h3>
@@ -382,7 +382,7 @@
 </div>
 <div>
 <h3>Rust</h3>
-<p class="size">About 385,000 lines of Rust, excluding comments and blank lines</p>
+<p class="size">About 390,000 lines of Rust, excluding comments and blank lines</p>
 <p>Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.</p>
 <p>The proofs cover the rules, not this part. The Rust code is checked with ordinary tests.</p>
 <p>The Rattle engine runs on 64-bit Intel and AMD Linux. Windows servers and some Linux builds use the Rust version of the rules. Tests compare the two on thousands of random cases.</p>
@@ -418,7 +418,8 @@
 <li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-24">24 December, morning</time><h3>Calmer from the first click</h3><p>A calmer first start, shorter menus, an audit log that shows exactly what changed, 18+ channels, a check for your account backup, faster big communities, and calls through relays as an early option.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-25">25 December, morning</time><h3>Less digging through menus</h3><p>Search reports and scheduled messages, test a filter before saving it, and find text inside attachments. A ticket bot gives support teams a shared queue.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-25">25 December</time><h3>From a question to a ticket</h3><p>Live command suggestions, permission reviews and a Python starter for bot authors. Ticket Desk adds transcripts and a local dashboard.</p><a href="#bots">Try the bot demos</a></div></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Right now</time><h3>Testing and refinement</h3><ul><li>Testing the newest features on Windows and Linux</li><li>Checking bot permissions and ticket privacy across communities</li><li>Testing the optional encryption for text channels</li><li>Testing calls through relays</li></ul></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-25">25 December</time><h3>Bots across servers</h3><p>Browse a server’s public bot directory and review access before adding a bot. One Ticket Desk can now serve several independent servers with separate ticket databases.</p><a href="help/#bots-share">Share your bot</a></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Right now</time><h3>Testing and refinement</h3><ul><li>Testing the newest features on Windows and Linux</li><li>Testing bot installs, removal and reconnection across servers</li><li>Testing the optional encryption for text channels</li><li>Testing calls through relays</li></ul></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Next in sight</time><h3>Private chats that don't need the same server</h3><p>Friends should be able to keep writing when the only server they share is off. Other servers would carry the messages, without being able to read them.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Further out</time><h3>Encryption for every channel</h3><p>Encryption for text channels by default, once somebody outside the project has reviewed it, and the app in more languages.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>The harbour</time><h3>A first public download</h3><p>The installer and signed updates are built. A release date hasn't been set.</p></div></li>

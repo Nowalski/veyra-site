@@ -530,7 +530,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <h2 id="moderate-announce">Ankündigungen</h2>
 <p>Mit <b>Veröffentlichen</b> schickst du eine Nachricht aus einem Ankündigungskanal an alle, die ihm folgen. Unter <b>Gefolgte Kanäle</b>, im Menü eines Textkanals unter <b>Mehr</b>, siehst du, was dort ankommt, und kannst das Folgen beenden.</p>
 </article>
-<article id="bots" data-keys="Bot Befehl Slash Token Entwickler Autovervollständigung Python Rust Berechtigungen">
+<article id="bots" data-keys="Bot Befehl Slash Token Entwickler Autovervollständigung Python Rust Rechte Verzeichnis Installationslink">
 <h1>Bots und Slash-Befehle</h1>
 <p class="lead">Ein Bot ist ein Programm, das jemand betreibt und das in einer Community auf Befehle antwortet.</p>
 <h2 id="bots-use">Einen Bot verwenden</h2>
@@ -540,14 +540,17 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>Ein Bot bekommt normalerweise nur seine eigenen Befehle, Buttons und Erwähnungen. Steht bei ihm <b>Kann hier mitlesen</b>, sieht er alles, was in diesem Kanal geschrieben wird. Private Chats können Bots nicht lesen.</p>
 <p class="note care">Gib nie ein Passwort in das Formular eines Bots ein.</p>
 <h2 id="bots-add">Einen Bot hinzufügen</h2>
-<ol class="steps"><li>Frag die Person, die den Bot entwickelt hat, nach der Bot-ID. Du brauchst <b>Bots verwalten</b>. Der Bot muss auf dem Server deiner Community registriert sein.</li><li>Öffne in den <b>Community-Einstellungen</b> den Bereich <b>Bots</b>. Füge die ID ein und wähle <b>Bot suchen</b>.</li><li>Prüfe, was jeder Befehl anfordert. Wähle nur die Rechte aus, die du vergeben möchtest. Aktiviere <b>Nachrichten lesen lassen</b> nur, wenn du dem Betreiber vertraust und der Bot das braucht.</li><li>Wähle <b>Bot hinzufügen</b>. Soll der Bot in einem privaten Kanal arbeiten, prüfe auch die Kanalberechtigungen.</li></ol>
+<ol class="steps"><li>Du brauchst das Recht <b>Bots verwalten</b>. Öffne die <b>Community-Einstellungen</b> und wähle <b>Bots</b>.</li><li>Füge einen Installationslink oder eine lokale Bot-ID ein und wähle <b>Bot suchen</b>. Im Browser zeigt der Link nur eine Anleitung an.</li><li>Über <b>Bot-Verzeichnis durchsuchen</b> kannst du auch direkt suchen. Lass die Adresse für diesen Server leer oder gib die HTTPS-Adresse des Anbieters ein. Suche nach Name oder Beschreibung und wähle <b>Zugriff prüfen</b>.</li><li>Überprüfe die Adresse des Anbieters. Prüfe, was jeder Befehl anfordert. Wähle nur die Rechte aus, die du vergeben möchtest. Aktiviere <b>Nachrichten lesen lassen</b> nur, wenn du dem Betreiber vertraust und der Bot das braucht.</li><li>Wähle <b>Bot hinzufügen</b>. Soll der Bot in einem privaten Kanal arbeiten, prüfe auch die Kanalberechtigungen.</li></ol>
+<p class="note care">Ein Eintrag ist keine Empfehlung. Bei einer Suche auf einem anderen Server erhält der Anbieter deine Suchanfrage und die öffentliche Adresse deines Servers. Über <b>Eintrag melden</b> gehen deine Meldung und dein Name an deinen eigenen Server.</p>
 <p>Du kannst nur Rechte vergeben, die du selbst hast. Bots können keine Administratoren werden. Neue Anfragen des Entwicklers ändern bereits erteilte Rechte nicht.</p>
 <h2 id="bots-make">Einen eigenen Bot erstellen</h2>
 <ol class="steps"><li>Öffne unter <b>Einstellungen</b> den Bereich <b>Meine Bots</b> und wähle den Server. Gib dem Bot unter <b>Bot erstellen</b> einen Namen und drücke <b>Neuer Bot</b>.</li><li>Kopiere das nur einmal angezeigte Token. Über <b>Serveradresse kopieren</b> bekommst du die HTTPS-Adresse samt Port. Die Beispiele in Python und Rust lesen diese Werte aus <code>VEYRA_TOKEN</code> und <code>VEYRA_URL</code>.</li><li>Starte den Bot auf einem Rechner, der die Adresse erreicht. Er baut selbst die Verbindung auf und registriert seine Befehle. Du kannst die Desktop-App schließen. Lass das Bot-Programm weiterlaufen.</li></ol>
 <p class="note care">Wer das Token hat, kontrolliert den Bot. Halte es aus Screenshots, Chats und Quellcode heraus. Ist es in fremde Hände geraten, wähle <b>Neues Token</b> und starte das Programm mit dem neuen Token.</p>
 <h2 id="bots-share">Deinen Bot für andere Communities freigeben</h2>
-<p>Starte das Programm einmal, damit die Community-Leitung die angeforderten Rechte prüfen kann. Aktiviere <b>Alle dürfen ihn hinzufügen</b> und teile dann die Bot-ID. Jede Community auf diesem Server vergibt ihre eigenen Rechte.</p>
-<p>Registriere den Bot für einen anderen, unabhängigen Server dort erneut. Starte eine eigene Kopie mit separater Adresse, eigenem Token und Datenordner. Sende das Token eines Servers niemals an einen anderen.</p>
+<p>Starte das Programm einmal, um die angeforderten Rechte zu veröffentlichen. Aktiviere unter <b>Meine Bots</b> die Option <b>Alle dürfen ihn hinzufügen</b>. Auf demselben Server kann die Community-Leitung die Bot-ID verwenden.</p>
+<p>Für andere Server gibst du beim Python-Beispiel oder beim Rust-Bot Ticket Desk unter <code>VEYRA_INSTALL_ORIGINS</code> die genauen HTTPS-Adressen vertrauenswürdiger Server und unter <code>VEYRA_INSTALL_DIR</code> einen privaten Ordner an. Starte den Bot neu, aktualisiere <b>Meine Bots</b> und wähle <b>Installationslink kopieren</b>. Teile nur den Link. Jeder Zielserver stellt eigene Zugangsdaten aus.</p>
+<p>Aktiviere für einen öffentlichen Eintrag zusätzlich <b>Im öffentlichen Bot-Verzeichnis anzeigen</b>. Jeder kann die Seite <code>/veyra/bots</code> deines Servers aufrufen. Wenn du den Bot nur per Link teilen möchtest, lass diese Option aus.</p>
+<p>Wenn du die Freigabe beendest, sind keine neuen Installationen mehr möglich. Um bestehenden Zugriff zu widerrufen, muss die Community-Leitung den Bot entfernen. Der Betreiber kann weiterhin gespeicherte Daten haben.</p>
 <p>Probiere die <a href="../#bots">interaktiven Bot-Demos</a> aus oder <a href="#tickets">richte Ticket Desk ein</a>.</p>
 </article>
 <article id="tickets" data-keys="Ticket Support Hilfe Team Warteschlange Verlauf Transkript Dashboard Aufbewahrung Export">
@@ -564,6 +567,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>Unter <b>Assigned to me</b> findest du deine Fälle. Hat sich das Ticket beim Schreiben geändert, wähle <b>View ticket</b> und prüfe vor dem erneuten Senden die neueste Nachricht.</p>
 <h2 id="tickets-transcript">Verlauf lesen</h2>
 <p>Öffne ein Ticket und wähle <b>Transcript</b>. Die Nachrichten stehen in zeitlicher Reihenfolge. Abgeschlossene Fälle findest du unter <code>/tickets</code> über <b>Closed</b>. Neu geöffnete Tickets gehen ohne Zuweisung ans Team zurück.</p>
+<p>Bei <a href="#bots-share">serverübergreifenden Installationen</a> hat jede externe Installation ihre eigene Datenbank. Richte die Teamrolle und das Panel in jeder Community ein. Beim Entfernen des Bots bleiben die Tickets beim Betreiber. Prüfe vor einer erneuten Installation die Teamrolle.</p>
 <p>Der Bot verwendet eine unverschlüsselte SQLite-Datenbank. Geschlossene Tickets bleiben standardmäßig erhalten. Betreiber können die Aufbewahrungsdauer mit <code>VEYRA_TICKET_RETENTION_DAYS</code> begrenzen. Stoppe vor einem Update den Bot und sichere die Datenbank an einem geschützten Ort.</p>
 <p>Setze für einen lokalen Export <code>VEYRA_TICKET_DB</code> auf den Pfad der Datenbank und starte unter Linux <code>./tickets --transcript 42</code> oder unter Windows <code>.\tickets.exe --transcript 42</code>. Ersetze 42 durch die Ticketnummer. Schütze auch die exportierte Datei.</p>
 <h2 id="tickets-dashboard">Dashboard für Betreiber öffnen</h2>

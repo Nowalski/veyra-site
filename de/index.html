@@ -121,7 +121,7 @@
 <div class="intro">
 <h1>Deine Gruppe auf ihrer eigenen Insel</h1>
 <p>Chatte, telefoniere und teile deinen Bildschirm. Jede Community entscheidet selbst, wo ihr Server läuft. Du erreichst alle in einer Desktop-App.</p>
-<p class="cta"><a class="btn dark" href="#bots">Ticket Desk testen</a><a class="btn light" href="#servers">So geht’s</a></p>
+<p class="cta"><a class="btn dark" href="#bots">Bots entdecken</a><a class="btn light" href="#servers">So geht’s</a></p>
 <p class="small">In Entwicklung. Es gibt noch keinen öffentlichen Download.</p>
 </div>
 <div class="scene">
@@ -135,7 +135,7 @@
 <div class="rail" id="rail"></div>
 <div class="side"><strong id="cname">Nachteulen</strong><div id="chans"></div></div>
 <div class="chat">
-<div class="top"><span id="chan"># allgemein</span><button type="button" id="join">Sprachkanal beitreten</button></div>
+<div class="top"><select id="chan" aria-label="Textkanal"><option># allgemein</option></select><button type="button" id="join">Sprachkanal beitreten</button></div>
 <div class="msgs" id="msgs"></div>
 <div class="typing" id="typing"></div>
 <div class="cmds" id="cmds" role="listbox" aria-label="Slash-Befehle" hidden></div>
@@ -293,7 +293,7 @@
 <div><h3>Dateien auf dem eigenen PC speichern</h3><p>Ein Schalter genügt, und was du teilst, wird auf deinem Computer gespeichert statt auf dem Server der Community. Ein NAS, ein S3-Bucket oder WebDAV funktionieren auch.</p><p>Du kannst den Zugriff später wieder entziehen. Wer schon eine Kopie gespeichert hat, behält sie.</p></div>
 </article>
 <article class="t-bots">
-<h3>Bots, die du selbst schreibst</h3><p>Probiere unten einen Slash-Befehl aus. Bots können beim Tippen Vorschläge machen, Formulare öffnen und privat antworten. <a href="#bots">Teste den Support-Bot</a>.</p>
+<h3>Bots, die du selbst schreibst</h3><p>Probiere unten einen Slash-Befehl aus. Bots können beim Tippen Vorschläge machen, Formulare öffnen und privat antworten. <a href="#bots">Öffne das Demo-Verzeichnis</a>.</p>
 <div class="pick" id="tricks"></div>
 <div class="bot" id="bot" aria-live="polite"></div>
 </article>
@@ -326,16 +326,16 @@
 <path fill="#fff" d="M161 5q1 13 14 14-13 1-14 14-2-13-14-14 12-1 14-14"/>
 </svg>
 <h2 id="bots-title">Hilfe für deine Crew</h2>
-<p>Ein Mitglied braucht Hilfe. Wer kümmert sich darum? Probiere beide Seiten eines Supporttickets aus, von der ersten Frage bis zur Antwort des Teams.</p>
-<p>Schreib einen Bot in Python oder Rust und lass ihn auf einem PC, NAS oder VPS laufen. Auch wenn du Veyra schließt, bleibt der Bot im Dienst.</p>
-<div class="bot-links"><a href="help/#tickets">Ticket Desk einrichten</a><a href="help/#bots-make">Bot erstellen</a></div>
+<p>Wähle einen Bot von einem anderen Server und entscheide, was er darf. Probiere dann beide Seiten eines Supporttickets aus oder schlage einen Befehl nach.</p>
+<p>Betreibe einen Python- oder Rust-Bot auf einem PC, NAS oder VPS. Teile einen Installationslink mit Freunden oder zeige den Bot im öffentlichen Verzeichnis deines Servers.</p>
+<div class="bot-links"><a href="help/#tickets">Ticket Desk einrichten</a><a href="help/#bots-make">Bot erstellen</a><a href="help/#bots-add">Bot installieren</a></div>
 </div>
 <div class="bot-demo" role="group" aria-label="Interaktive Bot-Beispiele">
 <div class="demo-brand"><img src="../assets/icon.svg" alt="" width="27" height="27">Nachteulen <span>Lokale Demo</span></div>
 <div class="demo-options" role="group" aria-label="Demo auswählen" hidden>
-<button type="button" aria-pressed="true">Ticket Desk</button>
+<button type="button" aria-pressed="true">Verzeichnis</button>
+<button type="button" aria-pressed="false">Ticket Desk</button>
 <button type="button" aria-pressed="false">/guide</button>
-<button type="button" aria-pressed="false">Berechtigungen</button>
 </div>
 <div id="bot-example">
 <h3>So funktionieren Tickets</h3>
@@ -383,7 +383,7 @@
 </div>
 <div>
 <h3>Rust</h3>
-<p class="size">Rund 385.000 Zeilen Rust ohne Kommentare und Leerzeilen</p>
+<p class="size">Rund 390.000 Zeilen Rust ohne Kommentare und Leerzeilen</p>
 <p>Rust übernimmt alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.</p>
 <p>Die Beweise gelten für die Regeln, nicht für diesen Teil. Der Rust-Code wird mit gewöhnlichen Tests geprüft.</p>
 <p>Die Rattle-Engine läuft unter Linux auf 64-Bit-Prozessoren von Intel und AMD. Windows-Server und einige Linux-Versionen verwenden die Rust-Version der Regeln. Tests vergleichen beide anhand Tausender Zufallsfälle.</p>
@@ -419,7 +419,8 @@
 <li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-24">24. Dezember, morgens</time><h3>Übersichtlicher vom ersten Klick an</h3><p>Ein ruhigerer Einstieg, kürzere Menüs, ein Audit-Log, das genau zeigt, was geändert wurde, Kanäle ab 18, eine Prüfung für dein Konto-Backup, mehr Tempo in großen Communitys und Anrufe über Relays als frühe Option.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-25">25. Dezember, morgens</time><h3>Weniger Suchen in Menüs</h3><p>Durchsuche Meldungen und geplante Nachrichten, teste Filter vor dem Speichern und finde Text in Anhängen. Ein Ticket-Bot bringt Supportanfragen in eine gemeinsame Warteschlange.</p></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-25">25. Dezember</time><h3>Von der Frage zum Ticket</h3><p>Live-Vorschläge für Befehle, eine Berechtigungsübersicht und ein Python-Beispiel für Bot-Entwickler. Ticket Desk bekommt Gesprächsverläufe und ein lokales Dashboard.</p><a href="#bots">Bot-Demos ausprobieren</a></div></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Tests und Feinschliff</h3><ul><li>Die neuesten Funktionen unter Windows und Linux testen</li><li>Bot-Berechtigungen und den Schutz von Tickets zwischen Communities prüfen</li><li>Die optionale Verschlüsselung für Textkanäle testen</li><li>Anrufe über Relays testen</li></ul></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-25">25. Dezember</time><h3>Bots auf mehreren Servern</h3><p>Durchsuche das öffentliche Bot-Verzeichnis eines Servers und prüfe die Rechte, bevor du einen Bot hinzufügst. Ein Ticket Desk kann jetzt mehrere unabhängige Server mit getrennten Ticketdatenbanken betreuen.</p><a href="help/#bots-share">Deinen Bot teilen</a></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Tests und Feinschliff</h3><ul><li>Die neuesten Funktionen unter Windows und Linux testen</li><li>Installation, Entfernung und erneute Verbindung von Bots über mehrere Server testen</li><li>Die optionale Verschlüsselung für Textkanäle testen</li><li>Anrufe über Relays testen</li></ul></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Als Nächstes in Sicht</time><h3>Private Chats ohne gemeinsamen Server</h3><p>Freunde sollen sich weiter schreiben können, wenn ihr einziger gemeinsamer Server aus ist. Andere Server geben die Nachrichten dann weiter, ohne sie lesen zu können.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Weiter draußen</time><h3>Verschlüsselung für jeden Kanal</h3><p>Textkanäle, die von Anfang an verschlüsselt sind, sobald jemand außerhalb des Projekts die Verschlüsselung geprüft hat, und die App in weiteren Sprachen.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>Der Hafen</time><h3>Ein erster öffentlicher Download</h3><p>Das Installationsprogramm und signierte Updates sind fertig. Einen Termin für die Veröffentlichung gibt es noch nicht.</p></div></li>

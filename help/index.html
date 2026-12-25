@@ -529,7 +529,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <h2 id="moderate-announce">Announcements</h2>
 <p><b>Publish</b> sends a message from an announcement channel to everyone who follows it. <b>Followed channels</b>, under <b>More</b> in a text channel's menu, shows what arrives there and lets you stop it.</p>
 </article>
-<article id="bots" data-keys="bot command slash token developer autocomplete Python Rust permissions">
+<article id="bots" data-keys="bot command slash token developer autocomplete Python Rust permissions directory install link">
 <h1>Bots and slash commands</h1>
 <p class="lead">A bot is a program someone runs that answers commands in a community.</p>
 <h2 id="bots-use">Use a bot</h2>
@@ -539,14 +539,17 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>A bot normally gets only its own commands, buttons and mentions. If it says <b>can read messages here</b>, it sees everything written in that channel. Bots can't read private chats.</p>
 <p class="note care">Never type a password into a bot's form.</p>
 <h2 id="bots-add">Add a bot</h2>
-<ol class="steps"><li>Get the bot’s ID from its developer. You need <b>Manage bots</b> and the bot must be registered on your community’s host.</li><li>In <b>Community settings</b>, open <b>Bots</b>. Paste the ID and choose <b>Find bot</b>.</li><li>Review what each command asks for. Select only the permissions you want to grant. Leave <b>Let it read messages</b> off unless you trust the operator and the bot needs it.</li><li>Choose <b>Add bot</b>. Check channel permissions if the bot needs to use a private channel.</li></ol>
+<ol class="steps"><li>You need <b>Manage bots</b>. Open <b>Community settings</b> and choose <b>Bots</b>.</li><li>Paste an install link or a local bot ID and choose <b>Find bot</b>. Opening a link in a browser only shows instructions.</li><li>To search instead, choose <b>Browse bot directory</b>. Leave the address blank for this server or enter the publisher’s HTTPS address. Search by name or description and select <b>Review access</b>.</li><li>Check the publisher’s address. Review what each command asks for. Select only the permissions you want to grant. Leave <b>Let it read messages</b> off unless you trust the operator and the bot needs it.</li><li>Choose <b>Add bot</b>. Check channel permissions if the bot needs to use a private channel.</li></ol>
+<p class="note care">A listing is no guarantee of trust. A remote search shares your query and your server’s public address with the publisher. Choose <b>Report listing</b> to send a concern and your name to your own server.</p>
 <p>You can only grant permissions you have yourself. Bots cannot become administrators. A new request from a developer never changes your existing grant.</p>
 <h2 id="bots-make">Make your own</h2>
 <ol class="steps"><li>In <b>Settings</b>, open <b>My bots</b> and choose the server. Give your bot a name under <b>Make a bot</b> and press <b>New bot</b>.</li><li>Copy the token once. Use <b>Copy server address</b> for the HTTPS address, including the port. The Python and Rust examples read these from <code>VEYRA_TOKEN</code> and <code>VEYRA_URL</code>.</li><li>Start the bot on a computer that can reach that address. It connects out and registers commands. You can close the desktop app. Keep the bot program running.</li></ol>
 <p class="note care">The token controls your bot. Keep it out of screenshots, chat and source code. If it leaks, choose <b>New token</b> and restart the program with the replacement.</p>
 <h2 id="bots-share">Let other communities install it</h2>
-<p>Start the program once so managers can review its requests. Enable <b>Anyone may add it</b>, then share the bot ID. Each community on that host chooses its own permissions.</p>
-<p>For another independent host, register the bot there and run a separate copy with its own address, token and data folder. Never send one server’s token to another.</p>
+<p>Start the program once to publish its requests. In <b>My bots</b>, turn on <b>Anyone may add it</b>. Managers on the same server can use the bot ID.</p>
+<p>To serve other hosts, configure the Python example or Rust Ticket Desk with the exact HTTPS addresses you trust in <code>VEYRA_INSTALL_ORIGINS</code> and a private folder in <code>VEYRA_INSTALL_DIR</code>. Restart the bot, refresh <b>My bots</b> and choose <b>Copy install link</b>. Share only the link. Each destination issues its own credential.</p>
+<p>For a public listing, also enable <b>List in the public bot directory</b>. Anyone can browse your server’s <code>/veyra/bots</code> page. Leave listing off to share by link alone.</p>
+<p>Turning off sharing stops new installs. To revoke existing access, a manager must remove the bot from that community. The operator may still have stored data.</p>
 <p>Try the <a href="../#bots">interactive bot demos</a> or <a href="#tickets">set up Ticket Desk</a>.</p>
 </article>
 <article id="tickets" data-keys="ticket support desk staff queue transcript dashboard retention export">
@@ -563,6 +566,7 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>Find your work under <b>Assigned to me</b>. If the ticket changed while you were typing, choose <b>View ticket</b> and check the newest reply before sending again.</p>
 <h2 id="tickets-transcript">Read a transcript</h2>
 <p>Open a ticket and choose <b>Transcript</b>. Messages appear in time order. To find a finished case, open <code>/tickets</code> and choose <b>Closed</b>. A reopened ticket goes back to the team unassigned.</p>
+<p>With <a href="#bots-share">cross-server installs</a>, each remote installation has its own database. Set up the staff role and panel in each community. Removing the bot leaves its tickets on the operator’s machine. Check the staff role again before reinstalling.</p>
 <p>The bot keeps an unencrypted SQLite database. Closed tickets stay there by default. Operators can set <code>VEYRA_TICKET_RETENTION_DAYS</code> to expire them. Stop the bot and back up the database privately before updating.</p>
 <p>For a local export, point <code>VEYRA_TICKET_DB</code> at that file and run <code>./tickets --transcript 42</code> on Linux or <code>.\tickets.exe --transcript 42</code> on Windows. Replace 42 with the ticket number. Protect any saved copy separately.</p>
 <h2 id="tickets-dashboard">View the operator dashboard</h2>
