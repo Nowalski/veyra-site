@@ -3746,8 +3746,6 @@ Privacy
 Your chat.<br><span>Your server.</span>
 = Dein Chat.<br><span>Dein Server.</span>
 
-Chat, call and share your screen with friends. Host your community on Windows or Linux and visit others from the same desktop app.
-= Chatte, telefoniere und teile deinen Bildschirm. Hoste deine Community auf Windows oder Linux und besuche andere in derselben App.
 
 Try the demo</a> ⏎ <a class="btn secondary" href="#servers">How it works
 = Demo starten</a> ⏎ <a class="btn secondary" href="#servers">So geht’s
@@ -3989,8 +3987,55 @@ Lounge
 Example invite for this demo
 = Beispieleinladung für diese Demo
 
-Veyra’s chat demo above a bay with a lighthouse and sailboat
-= Veyras Chat-Demo über einer Bucht mit Leuchtturm und Segelboot
+Veyra chat and voice invitations over two floating islands at twilight
+= Veyras Einladungen zum Chat und zum Sprachkanal über zwei schwebenden Inseln in der Dämmerung
 
 Choose a <a href="help/#notifications-ring">ringtone</a> for incoming calls.
 = Wähle einen <a href="help/#notifications-ring">Klingelton</a> für eingehende Anrufe.
+
+## Twilight
+
+Self-hosted chat, voice and screen sharing. One desktop app for all your communities.
+= Chat, Anrufe und Bildschirmfreigabe auf deinem Server. Eine App für alle deine Communitys.
+
+Try the chat demo
+= Chat-Demo ausprobieren
+
+<span class="faces" aria-hidden="true"></span><span class="snippet"><b>Mika</b><span>Anyone up for a call?</span></span>
+= <span class="faces" aria-hidden="true"></span><span class="snippet"><b>Mika</b><span>Lust auf einen Anruf?</span></span>
+
+Try the voice demo
+= Sprachchat ausprobieren
+
+<span class="faces" aria-hidden="true"></span><span class="snippet"><b>Lounge</b><span>In voice</span></span> ⏎ <span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+= <span class="faces" aria-hidden="true"></span><span class="snippet"><b>Lounge</b><span>Im Anruf</span></span> ⏎ <span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+
+<span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Sound off</span>
+= <span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Ton aus</span>
+
+Meet the Night Owls
+= Lerne die Nachteulen kennen
+
+Try a conversation, join a voice channel or ask the dice bot for a roll. This demo runs in your browser.
+= Schreib eine Nachricht, tritt einem Sprachkanal bei oder lass den Bot würfeln. Diese Demo läuft in deinem Browser.
+
+Write a message
+= Nachricht schreiben
+
+Try voice
+= Anruf testen
+
+Roll the dice
+= Würfeln
+
+Sound on
+= Ton an
+
+Sound off
+= Ton aus
+
+Retry sound
+= Ton erneut starten
+
+<a href="#demo" id="descend"><span class="vh">Explore the demo</span>
+= <a href="#demo" id="descend"><span class="vh">Zur Demo</span>

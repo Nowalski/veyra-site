@@ -74,7 +74,7 @@ const face = (who, talk) => {
   if (tile) {
     n.style.background = tile.style.getPropertyValue('--c');
     n.append($('svg', tile).cloneNode(true));
-  } else if (who === 'You') n.append($('.brand img').cloneNode());
+  } else if (who === 'You') n.append($('.me img').cloneNode());
   else {
     n.style.setProperty('--c', people[who]);
     n.textContent = t(who).slice(0, 2).toUpperCase();
@@ -200,11 +200,26 @@ $('#rail').append(...places.map((p, i) => {
   return b;
 }));
 show(0);
-$('#try').onclick = e => {
-  e.preventDefault();
-  box.focus({preventScroll: true});
-  $('#app').scrollIntoView({block: 'nearest'});
+$('.message-ping .faces').append(face('Mika'));
+$('.call-ping .faces').append(face('Jo'), face('Sam'));
+
+function tryDemo(mode) {
+  if (mode === 'voice') {
+    if (!joined) call(true);
+    $('#room button').focus({preventScroll: true});
+  } else {
+    if (joined) call(false);
+    if (mode === 'roll') roll(here, places[here].active);
+    box.focus({preventScroll: true});
+  }
+  $('#app').scrollIntoView({block: 'center'});
+}
+$('#try').onclick = event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  tryDemo('chat');
 };
+for (const button of $$('[data-mode]')) button.onclick = () => tryDemo(button.dataset.mode);
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const answers = [t('ha, welcome aboard'), t('good point'), t('writing that on the wall'), t('someone pin this'), t('agreed!')];
@@ -677,13 +692,29 @@ $('.early').addEventListener('toggle', chart);
 const resized = new ResizeObserver(chart); resized.observe(route);
 
 /* ---------- pause ---------- */
+const audio = $('#ambience');
+audio.hidden = !(window.veyraAmbience && (window.AudioContext || window.webkitAudioContext));
+audio.onclick = async () => {
+  const on = audio.getAttribute('aria-pressed') !== 'true';
+  audio.setAttribute('aria-pressed', on);
+  $('span:last-child', audio).textContent = on ? t('Sound on') : t('Sound off');
+  if (!on) return window.veyraAmbience.stop();
+  try { await window.veyraAmbience.start(); }
+  catch {
+    audio.setAttribute('aria-pressed', false);
+    $('span:last-child', audio).textContent = t('Retry sound');
+  }
+};
+
 const still = $('#still'), motion = $('#motion');
 const setStill = v => { paused = v; document.documentElement.classList.toggle('still', v); still.setAttribute('aria-pressed', v); still.textContent = v ? t('Play animations') : t('Pause animations'); };
 let manualPause = false;
 function syncMotion() {
   motion.hidden = still.hidden = calm.matches;
+  // Resuming a paused scene must not replay the entrance and hide the headline.
+  if (calm.matches || manualPause) document.documentElement.classList.add('arrived');
   setStill(calm.matches || manualPause);
-  motion.ariaLabel = still.textContent;
+  motion.ariaLabel = motion.title = still.textContent;
 }
 motion.onclick = still.onclick = () => { manualPause = !manualPause; syncMotion(); };
 calm.addEventListener('change', syncMotion);

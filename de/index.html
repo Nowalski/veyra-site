@@ -13,15 +13,28 @@
 <meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share-de.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Veyras Chat-Demo über einer Bucht mit Leuchtturm und Segelboot">
+<meta property="og:image:alt" content="Veyras Einladungen zum Chat und zum Sprachkanal über zwei schwebenden Inseln in der Dämmerung">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#e5e7ff">
+<meta name="theme-color" content="#070f36">
 <link rel="alternate" hreflang="en" href="https://nowalski.github.io/veyra-site/">
 <link rel="alternate" hreflang="de" href="https://nowalski.github.io/veyra-site/de/">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="../assets/archipelago.png" media="(min-width:681px)">
+<link rel="preload" as="image" href="../assets/archipelago-tall.png" media="(max-width:680px)">
 <link rel="stylesheet" href="../style.css">
-<noscript><style>.scene,#try,#lamp{display:none}.hero{min-height:680px}</style></noscript>
+<link rel="stylesheet" href="../twilight.css">
+<link rel="stylesheet" href="../chapters.css">
+<noscript><style>
+.scene,#try,#lamp,.visitors,.demo-copy,.sky-tools,#still{display:none!important}
+@media(max-width:1050px){
+  .bar{position:absolute;flex-wrap:wrap;gap:8px}
+  .bar .tongue{margin-left:auto}
+  .bar ul{order:3;flex:1 0 100%;flex-wrap:wrap;justify-content:center;gap:0}
+  .bar li a{font-size:14px;padding:6px 8px}
+  .hero{padding-top:162px}
+}
+</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -109,27 +122,60 @@
 </svg>
 
 <nav class="bar" aria-label="Hauptmenü">
-<a class="brand" href="#top"><img src="../assets/icon.svg" alt="" width="36" height="36">Veyra</a>
+<a class="brand" href="#top"><img src="../assets/wings.svg" alt="" width="38" height="38">Veyra</a>
 <button type="button" id="nav-toggle" aria-expanded="false" aria-controls="navigation" hidden><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menü</button>
 <ul id="navigation">
 <li><a href="#servers">Server</a></li><li><a href="#private">Privatsphäre</a></li><li><a href="#features">Funktionen</a></li><li><a href="#bots">Bots</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="help/">Hilfe</a></li>
 </ul>
 <div class="tongue" role="group" aria-label="Sprache"><a href="../" lang="en" hreflang="en" aria-label="English">EN</a><b aria-label="Deutsch, ausgewählt">DE</b></div>
-<button type="button" class="lamp" id="lamp" aria-pressed="false" aria-label="Nacht"><i></i></button>
+<button type="button" class="lamp" id="lamp" aria-pressed="false" aria-label="Nacht"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13.4A9 9 0 0 1 10.6 3 9 9 0 1 0 21 13.4ZM17 2v6m-3-3h6"/><g><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g></svg></button>
+<div class="journey" aria-hidden="true"></div>
 </nav>
 
 <header class="hero" id="top">
 <div id="horizon" aria-hidden="true"></div>
-<div class="night" aria-hidden="true"><i></i></div>
-<svg class="gull g1" aria-hidden="true"><use href="#gull"/></svg><svg class="gull g2" aria-hidden="true"><use href="#gull"/></svg>
-<div class="coast" aria-hidden="true"><svg class="ferry"><use href="#boat"/></svg></div>
+<div class="vista" aria-hidden="true">
+<picture>
+<source srcset="../assets/archipelago-tall.png" media="(max-width:680px)" width="1024" height="1536">
+<img id="panorama" src="../assets/archipelago.png" width="1672" height="941" fetchpriority="high" alt="">
+</picture>
+<div class="dusk"></div>
+<canvas id="starlight"></canvas>
+</div>
 <div class="intro">
 <a class="news" href="#roadmap"><span>Private Testphase</span> Neuigkeiten</a>
 <h1>Dein Chat.<br><span>Dein Server.</span></h1>
-<p>Chatte, telefoniere und teile deinen Bildschirm. Hoste deine Community auf Windows oder Linux und besuche andere in derselben App.</p>
+<p>Chat, Anrufe und Bildschirmfreigabe auf deinem Server. Eine App für alle deine Communitys.</p>
 <div class="cta">
-<a class="btn primary" href="#app" id="try"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3.6A1.6 1.6 0 0 1 6.5 2.2L17 8.6a1.6 1.6 0 0 1 0 2.8L6.5 17.8A1.6 1.6 0 0 1 4 16.4Z"/></svg>Demo starten</a>
+<a class="btn primary" href="#demo" id="try"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3.6A1.6 1.6 0 0 1 6.5 2.2L17 8.6a1.6 1.6 0 0 1 0 2.8L6.5 17.8A1.6 1.6 0 0 1 4 16.4Z"/></svg>Demo starten</a>
 <a class="btn secondary" href="#servers">So geht’s<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
+</div>
+</div>
+<div class="visitors">
+<button type="button" class="ping message-ping" data-mode="chat" aria-label="Chat-Demo ausprobieren">
+<span class="faces" aria-hidden="true"></span><span class="snippet"><b>Mika</b><span>Lust auf einen Anruf?</span></span>
+</button>
+<button type="button" class="ping call-ping" data-mode="voice" aria-label="Sprachchat ausprobieren">
+<span class="faces" aria-hidden="true"></span><span class="snippet"><b>Lounge</b><span>Im Anruf</span></span>
+<span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+</button>
+</div>
+<div class="sky-tools">
+<button id="ambience" type="button" aria-pressed="false" hidden><span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Ton aus</span></button>
+<a href="#demo" id="descend"><span class="vh">Zur Demo</span><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></a>
+<button id="motion" type="button" hidden aria-label="Animationen anhalten"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M5 3h3.5v14H5Zm6.5 0H15v14h-3.5Z"/><path d="M5 2v16l13-8Z"/></svg></button>
+</div>
+</header>
+
+<main id="main">
+<section id="demo">
+<div class="demo-copy">
+<h2>Lerne die Nachteulen kennen</h2>
+<p>Schreib eine Nachricht, tritt einem Sprachkanal bei oder lass den Bot würfeln. Diese Demo läuft in deinem Browser.</p>
+<div class="demo-actions">
+<button type="button" data-mode="chat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16a1 1 0 0 1 1 1v12H9l-6 4V5a1 1 0 0 1 1-1ZM8 9h8m-8 4h5"/></svg>Nachricht schreiben</button>
+<button type="button" data-mode="voice"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2M3 13h4v7H5q-2 0-2-2zM21 13h-4v7h2q2 0 2-2z"/></svg>Anruf testen</button>
+<button type="button" data-mode="roll"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M8 8h.1M12 12h.1M16 16h.1"/></svg>Würfeln</button>
 </div>
 </div>
 <div class="scene">
@@ -149,10 +195,7 @@
 <p class="under"><svg width="16" height="16" aria-hidden="true"><use href="#lock"/></svg>Demo-Nachrichten bleiben in diesem Tab</p>
 </div>
 <noscript><p>Aktiviere JavaScript, um den Chat auszuprobieren.</p></noscript>
-<button id="motion" type="button" hidden aria-label="Animationen anhalten"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M5 3h3.5v14H5Zm6.5 0H15v14h-3.5Z"/><path d="M5 2v16l13-8Z"/></svg></button>
-</header>
-
-<main id="main">
+</section>
 <section class="ocean" id="servers">
 <div class="wrap">
 <div class="head mid">
@@ -459,7 +502,9 @@
 <p>Hier gibt es keine Cookies und keine Tracker. Gehostet auf GitHub Pages. Die gezeigten Personen und Communitys sind frei erfunden.</p>
 </div>
 </footer>
+<script src="../atmosphere.js"></script>
 <script src="words.js"></script>
 <script src="../site.js"></script>
+<script src="../twilight.js"></script>
 </body>
 </html>

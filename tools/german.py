@@ -103,14 +103,15 @@ def move(html, path):
     """The German page lies one folder deeper and links back to the English one."""
     help_page = path.startswith('help')
     html = html.replace('<html lang="en">', '<html lang="de">')
-    html = re.sub(r'((?:href|src)=")(\.\./)?assets/', r'\1../\2assets/', html)
+    html = re.sub(r'((?:href|src|srcset)=")(\.\./)?assets/', r'\1../\2assets/', html)
     html = html.replace('veyra-site/assets/share.png', 'veyra-site/assets/share-de.png')
     if help_page:
         html = html.replace('href="help.css"', 'href="../../help/help.css"')
         html = html.replace('<script src="help.js">', '<script src="words.js"></script>\n<script src="../../help/help.js">')
         html = html.replace('veyra-site/help/">', 'veyra-site/de/help/">', 1)
     else:
-        html = html.replace('href="style.css"', 'href="../style.css"')
+        for name in ('style.css', 'chapters.css', 'twilight.css', 'atmosphere.js', 'twilight.js'):
+            html = html.replace(f'"{name}"', f'"../{name}"')
         html = html.replace('<script src="site.js">', '<script src="words.js"></script>\n<script src="../site.js">')
         html = html.replace('property="og:url" content="https://nowalski.github.io/veyra-site/"', 'property="og:url" content="https://nowalski.github.io/veyra-site/de/"')
     english = '../../help/' if help_page else '../'

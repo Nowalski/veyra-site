@@ -41,7 +41,7 @@ class Page(HTMLParser):
             self.articles.append('#' + anchor)
         if tag == 'a' and self.in_topics:
             self.topics.append(fields.get('href'))
-        for key in ('href', 'src'):
+        for key in ('href', 'src', 'srcset'):
             if fields.get(key):
                 self.links.append(fields[key])
 

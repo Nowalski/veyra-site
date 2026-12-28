@@ -237,6 +237,9 @@ window.words = {
  "Quack.": "Quak.",
  "Yes": "Ja",
  "No": "Nein",
+ "Sound on": "Ton an",
+ "Sound off": "Ton aus",
+ "Retry sound": "Ton erneut starten",
  "Play animations": "Animationen starten",
  "Pause animations": "Animationen anhalten"
 };

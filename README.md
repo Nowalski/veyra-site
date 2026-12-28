@@ -1,6 +1,32 @@
-# Veyra website
+# Veyra website · Blood experiment
 
-The public page for Veyra, a chat app in development. Static pages without a build step: `index.html`, `style.css` and `site.js`, and the same in German under `de/`. Pushing to `main` updates the site.
+This branch adds an interactive twilight sky to the Veyra homepage. The English and German pages still run on static hosting, including GitHub Pages. Publishing to `main` updates the public site.
+
+## Try it locally
+
+Run `python3 -m http.server 8080 --bind 127.0.0.1` from this directory and visit [localhost:8080](http://127.0.0.1:8080/). The compiled sky ships in `assets/sky.wasm`. No compiler or package install is needed to view it.
+
+Move your pointer to form constellations, tap the sky for sparks or select one of the floating chat and voice invitations. On smaller screens, **Try the demo** leads to the same controls. Sound starts off. **Sound off** switches on the locally generated waves and chimes. The pause button controls visual motion, independently of the sound.
+
+For a copy that opens from disk, run `python3 tools/portable.py ../Veyra-Blood.zip`. Extract the archive and open `index.html`. The exporter embeds the Wasm module and fonts and rewrites directory links for local browsing.
+
+## Change the sky
+
+[Blood](https://github.com/anomalyco/blood) drives the animation. The frame function in [sky/main.blood](sky/main.blood) computes the lights, beam, flock, paper plane, pointer connections and tap effects. [twilight.js](twilight.js) supplies five Canvas 2D primitives, passes in the rendered illustration bounds and pauses the frame loop offscreen or in hidden tabs. Reduced motion keeps the scene still. If Wasm is unavailable, the artwork, page and demos continue to work. [atmosphere.js](atmosphere.js) handles optional Web Audio separately.
+
+To change this code, use Blood 0.0.26 with Clang and wasm-ld (tested with LLVM 19). Follow the [Blood skill](https://github.com/anomalyco/blood/blob/main/skills/blood/SKILL.md) for setup. If needed, set `BLOOD_CC` and `BLOOD_WASM_LD` to the compiler and linker paths. From the site root, run
+
+```sh
+cd sky
+blood test --engine vm
+blood check
+blood lint
+blood build sky.frame --target wasm32-unknown-unknown --emit cdylib -o ../assets/sky.wasm
+cd ..
+node sky/smoke.mjs
+```
+
+The VM tests exercise the calculations. The Node smoke test checks the actual browser module, including its imports, finite coordinates, beam alignment in both layouts, pointer lines and tap burst. Keep the emitted Wasm and Blood source together in the same change. The linker allows unresolved symbols for the five host functions, so check the import list before shipping.
 
 ## German
 
@@ -34,13 +60,13 @@ Everything that moves has to stop with the pause button and with reduced motion,
 
 ## Artwork
 
-The coast and campsite are drawn in `assets/coast.svg` and `assets/camp.svg`. When the demo changes, refresh the 1200 × 630 link previews in `assets/share.png` and `assets/share-de.png`. Check the logo, headline and conversation in each language.
+The original AI-generated landscape and portrait illustrations are `assets/archipelago.png` and `assets/archipelago-tall.png`. If the lighthouse moves, update its lens position in the Blood source and the smoke test. The chat attachment is `assets/camp.svg`. When the hero changes, refresh the 1200 × 630 link previews in `assets/share.png` and `assets/share-de.png`. Check the logo, headline and invitations in each language.
 
 Gabarito and Inter are both under the SIL Open Font License (see `assets/`).
 
 ## Checking a change
 
-After generating the German pages, run `python3 tools/check.py` to check local links, language-specific social cards, article order, duplicate IDs and matching English and German anchors. Run `node --check site.js` and `node --check help/help.js` for script syntax.
+After generating the German pages, run `python3 tools/check.py` to check local links, language-specific social cards, article order, duplicate IDs and matching English and German anchors. Check the scripts with `node --check` on `site.js`, `twilight.js`, `atmosphere.js` and `help/help.js`.
 
 Try the homepage at phone and desktop widths in both languages. In the example chat, start a draft, switch channels, and return to check it. Send a message, immediately select another channel, then verify the delayed reply and unread count belong to the original one. Try the channel selector on a narrow screen. In the bot directory, search for a missing name and then for Ticket Desk. Check that Back keeps the query. Guide requests one permission and Ticket Desk requests two.
 
