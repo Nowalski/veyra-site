@@ -74,7 +74,7 @@ class Translator:
     def attributes(self, tag):
         def change(m):
             wanted = m[1] in ATTRIBUTES and re.search(r'[^\W\d_]', m[2])
-            if m[1] == 'content' and not re.search(r'(name|property)="(description|og:title|og:description)"', tag):
+            if m[1] == 'content' and not re.search(r'(name|property)="(description|og:title|og:description|og:image:alt)"', tag):
                 wanted = False
             return f' {m[1]}="{self.text(m[2])}"' if wanted else m[0]
         return re.sub(r' ([\w-]+)="([^"]*)"', change, tag)
@@ -104,6 +104,7 @@ def move(html, path):
     help_page = path.startswith('help')
     html = html.replace('<html lang="en">', '<html lang="de">')
     html = re.sub(r'((?:href|src)=")(\.\./)?assets/', r'\1../\2assets/', html)
+    html = html.replace('veyra-site/assets/share.png', 'veyra-site/assets/share-de.png')
     if help_page:
         html = html.replace('href="help.css"', 'href="../../help/help.css"')
         html = html.replace('<script src="help.js">', '<script src="words.js"></script>\n<script src="../../help/help.js">')

@@ -14,6 +14,7 @@ class Page(HTMLParser):
         self.path = path
         self.ids = set()
         self.links = []
+        self.preview = None
         self.articles = []
         self.topics = []
         self.in_topics = False
@@ -25,6 +26,8 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
+        if fields.get('property') == 'og:image':
+            self.preview = fields.get('content')
         anchor = fields.get('id')
         if anchor:
             if anchor in self.ids:
@@ -47,6 +50,10 @@ class Page(HTMLParser):
             self.in_topics = False
 
     def check(self, pages):
+        # Social cards need an absolute URL, so the local link checks skip them.
+        card = 'share-de.png' if 'de' in self.path.relative_to(ROOT).parts else 'share.png'
+        if self.preview != f'https://nowalski.github.io/veyra-site/assets/{card}' or not (ROOT / 'assets' / card).is_file():
+            self.error(f'expected a localised link preview using {card}')
         if self.topics != self.articles:
             self.error('check the article order and links in #topics')
         for link in self.links:

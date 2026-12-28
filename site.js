@@ -10,23 +10,17 @@ let paused = calm.matches;
 /* ---------- the little app ---------- */
 const MUM = t('Mum'); // the one name that differs in German
 const people = {
-  Mika: '#5b8def', Jo: '#ec6a8c', Sam: '#e8a33d', Ava: '#3fae86', Ben: '#5b8def', Finn: '#e0643f',
+  Mika: '#bbb2ff', Jo: '#ffcf74', Sam: '#ff98b3', Ava: '#3fae86', Ben: '#5b8def', Finn: '#e0643f',
   [MUM]: '#c05ac8', Leo: '#e8a33d', Nina: '#3fae86', You: '#8585ff', Dice: '#5b5be4',
 };
-// Each script line is [who, text, reactions].
+// Each message is [who, text, reactions, replay, time, image].
 const places = [
-  { id: t('NO'), name: t('Night Owls'), color: '#6464d8', chans: [t('general'), t('clips'), t('patch-notes')], voice: ['Jo', 'Sam'], who: ['Mika', 'Jo', 'Sam'], log: [
-    ['Sam', t('who had the clip of the bridge falling down')],
-    ['Jo', t('which time'), { '😂': 4 }],
-    ['Mika', t('all of them, please')],
-    ['Jo', t('server is back up, I moved it to the PC in the hallway')],
-    ['Sam', t('so if your mum vacuums we all lose')],
-    ['Mika', t('raid at nine?'), { '👍': 2 }],
-    ['Jo', t('I\'m in, hop into voice'), { '🔥': 1 }],
-    ['Sam', t('let me find my headset first')],
-    ['Mika', t('found it on your head again?'), { '😂': 3 }],
+  { name: t('Night Owls'), color: '#6464d8', chans: [t('general'), t('clips'), t('patch-notes')], voice: ['Jo', 'Sam'], who: ['Mika', 'Jo', 'Sam'], log: [
+    ['Mika', t('Camping this weekend?'), null, null, '18:42'],
+    ['Jo', t('Found the perfect spot!'), { '🔥': 4, '❤️': 2 }, null, '18:43', 'camp.svg'],
+    ['Sam', t('I’ll bring the marshmallows!'), null, null, '18:45'],
   ] },
-  { id: t('RC'), name: t('Rowing club'), color: '#d97a26', chans: [t('general'), t('trip-reports'), t('weather')], voice: [], who: ['Ava', 'Ben', 'Finn'], log: [
+  { name: t('Rowing club'), color: '#26899e', chans: [t('general'), t('trip-reports'), t('weather')], voice: [], who: ['Ava', 'Ben', 'Finn'], log: [
     ['Ben', t('Boat two is back in the water'), { '🚣': 4 }],
     ['Finn', t('And it floats?')],
     ['Ben', t('Mostly')],
@@ -36,7 +30,7 @@ const places = [
     ['Ava', t('We have a new hook?'), { '🎉': 3 }],
     ['Finn', t('Bringing biscuits to see the hook')],
   ] },
-  { id: t('FA'), name: t('Family'), color: '#c05a86', chans: [t('general'), t('photos'), t('recipes')], voice: [MUM], who: [MUM, 'Leo', 'Nina'], log: [
+  { name: t('Family'), color: '#de775d', chans: [t('general'), t('photos'), t('recipes')], voice: [MUM], who: [MUM, 'Leo', 'Nina'], log: [
     ['Leo', t('found the old photos from the lake')],
     ['Nina', t('please not the one with the duck'), { '🦆': 2 }],
     ['Leo', t('especially the one with the duck')],
@@ -46,7 +40,7 @@ const places = [
     [MUM, t('Lovely. Bring a coat, the garden is cold')],
   ] },
 ];
-// Keep the live script in #general. Each other channel has its own short conversation.
+// Each channel has its own history, draft and pending replies.
 const conversations = [
   [
     [['Sam', t('the bridge lasted a whole four seconds')], ['Jo', t('three more than last time'), {'😂': 2}]],
@@ -62,10 +56,9 @@ const conversations = [
   ],
 ];
 places.forEach((p, i) => {
-  p.at = 5;
   p.active = 0;
-  p.rooms = [p.log.slice(0, 5), ...conversations[i]].map(lines => ({
-    shown: lines.map(line => ({ line })), draft: '', unread: 0,
+  p.rooms = [p.log, ...conversations[i]].map(lines => ({
+    shown: lines.map(line => ({ line })), draft: '', unread: 0, pending: [],
   }));
 });
 const cmds = $('#cmds'), box = $('#msg');
@@ -74,16 +67,33 @@ let here = 0;
 const lock = () => { const n = el('span'); n.innerHTML = '<svg aria-hidden="true"><use href="#lock"/></svg>'; return n.firstChild; };
 // True while a part of the page is on screen and animations may run, so nothing works for nobody.
 const watch = node => { let near = false; new IntersectionObserver(([e]) => near = e.isIntersecting).observe(node); return () => near && !paused && !document.hidden; };
-const face = (who, talk) => { const n = el('span', { className: 'av' + (talk ? ' talk' : ''), textContent: t(who).slice(0, 2).toUpperCase() }); n.style.setProperty('--c', people[who]); n.ariaHidden = 'true'; return n; };
+const portraits = $$('#talkers .tile');
+const face = (who, talk) => {
+  const n = el('span', { className: 'av' + (talk ? ' talk' : ''), ariaHidden: 'true' });
+  const tile = portraits[places[0].who.indexOf(who)];
+  if (tile) {
+    n.style.background = tile.style.getPropertyValue('--c');
+    n.append($('svg', tile).cloneNode(true));
+  } else if (who === 'You') n.append($('.brand img').cloneNode());
+  else {
+    n.style.setProperty('--c', people[who]);
+    n.textContent = t(who).slice(0, 2).toUpperCase();
+  }
+  return n;
+};
 
 function reaction(sym, n) {
   const b = el('button', { type: 'button' }); let on = false;
   const paint = () => { b.textContent = `${sym} ${n + on}`; b.setAttribute('aria-pressed', on); };
   b.onclick = () => { on = !on; paint(); }; paint(); return b;
 }
-function message([who, text, rx, again], fresh) {
-  const name = el('b', { textContent: t(who) }, ...(who === 'Dice' ? [el('span', { className: 'tag', textContent: t('BOT') })] : []), el('small', { textContent: fresh ? t('just now') : t('today') })); name.style.setProperty('--c', people[who]);
+function message([who, text, rx, again, time, image], fresh) {
+  const name = el('b', { textContent: t(who) }, ...(who === 'Dice' ? [el('span', { className: 'tag', textContent: t('BOT') })] : []), el('small', { textContent: time || (fresh ? t('just now') : t('today')) })); name.style.setProperty('--c', people[who]);
   const row = el('div', { className: 'm' + (fresh ? ' in' : '') }, face(who), name, el('p', { textContent: text }));
+  if (image) $('p', row).append(el('img', {
+    src: new URL(image, $('.brand img').src).href, width: 350, height: 134,
+    alt: t('A tent and a campfire by a mountain lake at sunset'),
+  }));
   if (rx) row.append(el('div', { className: 'rx' }, ...Object.entries(rx).map(([s, n]) => reaction(s, n))));
   if (again) row.append(el('button', { type: 'button', className: 'again', textContent: t('Roll again'), onclick: again }));
   return row;
@@ -104,12 +114,20 @@ function add(i, line, channel = 0) {
   room.shown.push(item);
   if (room.shown.length > 14) room.shown.shift();
   if (i === here && channel === places[i].active) {
-    $('#msgs').append(item.node);
-    if ($('#msgs').children.length > 14) $('#msgs').firstChild.remove();
+    const list = $('#msgs'), follow = list.scrollHeight - list.scrollTop - list.clientHeight < 24;
+    list.append(item.node);
+    if (list.children.length > 14) list.firstChild.remove();
+    if (follow || line[0] === 'You' || line[0] === 'Dice') list.scrollTop = list.scrollHeight;
   } else {
     room.unread++;
     markUnread();
   }
+}
+function typing(room) {
+  if (room !== places[here].rooms[places[here].active]) return;
+  const indicator = $('#typing');
+  indicator.replaceChildren();
+  if (room.pending.length) indicator.append(el('i'), el('i'), el('i'), t('{0} is typing', t(room.pending[0])));
 }
 function show(i, channel = places[i].active) {
   if (i !== here && joined) call(false);
@@ -135,11 +153,11 @@ function show(i, channel = places[i].active) {
     };
     return button;
   });
-  const voice = el('button', { type: 'button', className: 'vc', textContent: t('🔊 Voice'), onclick: () => call(!joined) });
-  $('#chans').replaceChildren(...channels, voice, ...[...p.voice, ...(joined ? ['You'] : [])].map((v, k) => el('small', {}, face(v, !k), t(v))));
-  $('#members').replaceChildren(t('Online'), ...p.who.map(w => el('div', {}, face(w), t(w))));
+  const voice = el('button', { type: 'button', className: 'vc', textContent: t('Lounge'), onclick: () => call(!joined) });
+  $('#chans').replaceChildren(...channels, el('div', {className: 'group', textContent: t('Voice channels')}), voice, ...[...p.voice, ...(joined ? ['You'] : [])].map((v, k) => el('small', {}, face(v, !k), t(v))));
   $('#msgs').replaceChildren(...room.shown.map(s => s.node ||= message(s.line)));
-  $('#typing').replaceChildren();
+  $('#msgs').scrollTop = $('#msgs').scrollHeight;
+  typing(room);
   markUnread();
 }
 $('#chan').onchange = e => show(here, e.target.selectedIndex);
@@ -169,32 +187,26 @@ function rail() {
     b.ariaLabel = places[k].name + (n ? t(', {0} new', n) : '');
   });
 }
-$('#rail').append(...places.map((p, i) => { const b = el('button', { type: 'button', textContent: p.id, onclick: () => show(i) }); b.style.setProperty('--c', p.color); return b; }));
+// Static inline artwork. Only the labels and unread counts change.
+const badges = [
+  '<path fill="#fff1ba" d="M14 4a13 13 0 1 0 14 16A12 12 0 0 1 14 4"/><path fill="white" d="m22 3 1.6 5.4L29 10l-5.4 1.6L22 17l-1.6-5.4L15 10l5.4-1.6Z"/>',
+  '<use href="#boat"/>',
+  '<path fill="#fff3dd" d="M5 15 16 5l11 10v12H19v-8h-6v8H5Z"/><path d="M3 16 16 4l13 12" stroke="#fff3dd" stroke-width="3" fill="none" stroke-linecap="round"/>',
+];
+$('#rail').append(...places.map((p, i) => {
+  const b = el('button', { type: 'button', onclick: () => show(i), title: p.name });
+  b.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true">' + badges[i] + '</svg>';
+  b.style.setProperty('--c', p.color);
+  return b;
+}));
 show(0);
+$('#try').onclick = e => {
+  e.preventDefault();
+  box.focus({preventScroll: true});
+  $('#app').scrollIntoView({block: 'nearest'});
+};
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
-let onScreen = true;
-const seen = new IntersectionObserver(([e]) => onScreen = e.isIntersecting); seen.observe($('#app'));
-async function live() {
-  for (let turn = 0; ; turn++) {
-    await wait(1700);
-    while (paused || !onScreen || document.hidden) await wait(400);
-    // Every fourth line arrives somewhere else, so the other communities show new messages.
-    const i = turn % 4 === 3 ? (here + 1 + (turn >> 2) % 2) % 3 : here, p = places[i];
-    if (p.at >= p.log.length) { if (places.every(q => q.at >= q.log.length)) return; continue; }
-    const line = p.log[p.at++];
-    if (i === here && p.active === 0) {
-      $('#typing').replaceChildren(el('i'), el('i'), el('i'), t('{0} is typing', t(line[0])));
-      await wait(1300);
-      while (paused || document.hidden) await wait(400);
-      if (i === here) $('#typing').replaceChildren();
-    }
-    add(i, line);
-  }
-}
-if (paused) { places[0].rooms[0].shown = places[0].log.map(line => ({ line })); places[0].at = 99; show(0); }
-live();
-
 const answers = [t('ha, welcome aboard'), t('good point'), t('writing that on the wall'), t('someone pin this'), t('agreed!')];
 let said = 0;
 const roll = (i, channel) => add(i, ['Dice', t('rolled {0} and {1}', 1 + (Math.random() * 6 | 0), 1 + (Math.random() * 6 | 0)), null, () => roll(i, channel)], channel);
@@ -266,9 +278,15 @@ $('#send').addEventListener('submit', async e => {
     return;
   }
   if (cmd === '/roll') return roll(i, channel);
-  if (slash[cmd]) text = `${text.slice(cmd.length).trim()} ${slash[cmd]}`.trim();
+  if (Object.hasOwn(slash, cmd)) text = `${text.slice(cmd.length).trim()} ${slash[cmd]}`.trim();
   add(i, ['You', text], channel);
-  await wait(1500); add(i, [places[i].who[said % 3], answers[said++ % answers.length]], channel);
+  const room = places[i].rooms[channel], who = places[i].who[said % 3], answer = answers[said++ % answers.length];
+  room.pending.push(who);
+  typing(room);
+  await wait(1500);
+  room.pending.shift();
+  typing(room);
+  add(i, [who, answer], channel);
 });
 
 /* ---------- day and night ---------- */
@@ -290,6 +308,8 @@ if (document.documentElement.lang === 'en' && /^de\b/.test(navigator.language) &
 
 /* ---------- the menu shows where you are ---------- */
 const nav = $('.bar'), toggle = $('#nav-toggle'), small = matchMedia('(max-width: 1050px)');
+const topEdge = new IntersectionObserver(([e]) => nav.classList.toggle('scrolled', !e.isIntersecting));
+topEdge.observe($('#horizon'));
 function menu(open) {
   toggle.setAttribute('aria-expanded', open);
   nav.classList.toggle('expanded', open);
@@ -343,10 +363,10 @@ isles.forEach(li => $('button', li).setAttribute('aria-describedby', ($('h3', li
       option('radio', way === 2, t('I\'ll set it up myself'), t('For a VPN, a tunnel or your home network.'), () => way = 2)],
     () => [el('h4', { textContent: t('Voice and storage') }), option('checkbox', voice, t('Voice channels'), t('On from the start.'), v => voice = v), option('checkbox', files, t('Keep my own files here'), t('Share from this computer, take access back later.'), v => files = v), option('checkbox', helps, t('Help other servers'), t('Pass on connections for servers without open ports. Others can then see your server\'s address.'), v => helps = v)],
     () => {
-      const link = `veyra://join/${name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'home'}`;
+      const link = `veyra://join/chat.example.org/invite/${name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'home'}`;
       const copy = el('button', { type: 'button', textContent: t('Copy'), onclick: async () => { try { await navigator.clipboard.writeText(link); copy.textContent = t('Copied'); } catch { copy.textContent = t('Select it'); } } });
       const state = (on, text) => el('li', { className: on ? 'ok' : '', textContent: text });
-      return [el('h4', { textContent: t('{0} is online', name) }), el('p', { textContent: t('Send your friends the invite:') }), el('div', { className: 'invite' }, el('code', { textContent: link }), copy),
+      return [el('h4', { textContent: t('{0} is online', name) }), el('p', { textContent: t('Example invite for this demo') }), el('div', { className: 'invite' }, el('code', { textContent: link }), copy),
         el('ul', { className: 'states' }, state(true, t('Server running')), state(voice, voice ? t('Voice channels ready') : t('Voice channels off')), state(files, files ? t('Your files stay on this computer') : t('Personal file storage off'))),
         el('p', { textContent: t('An encrypted backup can run every night, and the same file moves the server to another computer.') })];
     },
@@ -653,17 +673,19 @@ function draw() {
 let last = 0;
 function sail(now) { const gone = Math.min(now - last, 200); last = now; at += (goal - at) * (paused ? 1 : 1 - .88 ** (Math.max(gone, 1) / 16.7)); draw(); if (Math.abs(goal - at) > .5) requestAnimationFrame(sail); else moving = false; }
 addEventListener('scroll', () => { steer(); if (!moving) { moving = true; requestAnimationFrame(sail); } }, { passive: true });
+$('.early').addEventListener('toggle', chart);
 const resized = new ResizeObserver(chart); resized.observe(route);
 
 /* ---------- pause ---------- */
-const still = $('#still');
+const still = $('#still'), motion = $('#motion');
 const setStill = v => { paused = v; document.documentElement.classList.toggle('still', v); still.setAttribute('aria-pressed', v); still.textContent = v ? t('Play animations') : t('Pause animations'); };
 let manualPause = false;
 function syncMotion() {
-  still.hidden = calm.matches;
+  motion.hidden = still.hidden = calm.matches;
   setStill(calm.matches || manualPause);
+  motion.ariaLabel = still.textContent;
 }
-still.onclick = () => { manualPause = !manualPause; syncMotion(); };
+motion.onclick = still.onclick = () => { manualPause = !manualPause; syncMotion(); };
 calm.addEventListener('change', syncMotion);
 syncMotion();
 }

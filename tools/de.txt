@@ -40,12 +40,6 @@ Language
 Night
 = Nacht
 
-Your group, on its own island
-= Deine Gruppe auf ihrer eigenen Insel
-
-In development. There's no public download yet.
-= In Entwicklung. Es gibt noch keinen öffentlichen Download.
-
 A small working model of the Veyra app
 = Ein kleines Modell der Veyra-App zum Ausprobieren
 
@@ -56,25 +50,13 @@ Night Owls
 = # allgemein
 
 Join voice
-= Sprachkanal beitreten
+= Zum Anruf
 
 Message
 = Nachricht
 
-Write something, or type /
-= Nachricht oder /
-
 Send
 = Senden
-
-This is a small model of the app. Click around, join the call, type if you like. Nothing you write leaves this page.
-= Das ist ein kleines Modell der App. Klick dich durch, tritt dem Anruf bei oder schreib etwas. Nichts davon verlässt diese Seite.
-
-One goes dark, the rest carry on
-= Einer fällt aus, die anderen laufen weiter
-
-Your app connects to each community directly. There's no central account either: your identity is a key made on your own device, so you don't need an email address or phone number. Try switching a server off.
-= Deine App verbindet sich direkt mit jeder Community. Auch ein zentrales Konto gibt es nicht: Deine Identität ist ein Schlüssel, der auf deinem eigenen Gerät erstellt wird. Du brauchst also weder E-Mail-Adresse noch Telefonnummer. Probier es aus und schalte einen Server ab.
 
 Your app
 = Deine App
@@ -100,9 +82,6 @@ on a rented Linux server
 All three are online.
 = Alle drei sind online.
 
-Put up your own
-= Bau deine eigene Insel
-
 The server app is one program with a setup page. It asks four short things:
 = Die Server-App ist ein einziges Programm mit einer Einrichtungsseite. In vier kurzen Schritten ist alles bereit:
 
@@ -124,12 +103,6 @@ An island at night with a house, a lighthouse, speakers and a boathouse, and two
 Night Swimmers
 = Nachtschwimmer
 
-The server carries your message. It can't read it.
-= Der Server überträgt deine Nachricht. Lesen kann er sie nicht.
-
-Direct messages, private groups, their files and their calls are end-to-end encrypted with MLS, an open internet standard. There is no master key. If a server goes offline, messages between two people take another server they share.
-= Direktnachrichten, private Gruppen, ihre Dateien und ihre Anrufe sind Ende-zu-Ende-verschlüsselt, mit dem offenen Internetstandard MLS. Einen Generalschlüssel gibt es nicht. Fällt ein Server aus, laufen Nachrichten zwischen zwei Personen über einen anderen gemeinsamen Server.
-
 You write
 = Du schreibst
 
@@ -145,17 +118,11 @@ Meet at the shed at 6?
 <b>Ben reads</b><span id="plain">Meet at the shed at 6?</span>
 = <b>Ben liest</b><span id="plain">Um 6 am Schuppen?</span>
 
-A drawing of the idea, not real encryption.
-= Nur zur Veranschaulichung, keine echte Verschlüsselung.
-
 The door code is 4471
 = Der Türcode ist 4471
 
 Messages that disappear
 = Nachrichten, die verschwinden
-
-Set a private chat to forget after anything from an hour to four weeks. Every device deletes its copy.
-= Du bestimmst, wann Nachrichten in einem privaten Chat verschwinden, nach einer Stunde bis zu vier Wochen. Jedes Gerät löscht dann seine Kopie.
 
 <span>📍 Location</span><span>📷 Camera</span><span>🕑 Date</span>
 = <span>📍 Ort</span><span>📷 Kamera</span><span>🕑 Datum</span>
@@ -181,14 +148,8 @@ Community calls with a lock
 Voice channels can be end-to-end encrypted too, with camera and screen. New communities start that way. Text channels normally aren't, so whoever runs the server can read them. Encrypting those is an optional trial, off by default and not yet reviewed by anyone outside the project. <a href="help/#encryption">Who can read what</a>
 = Auch Sprachkanäle können Ende-zu-Ende-verschlüsselt sein, samt Kamera und Bildschirm. In neuen Communitys ist das von Anfang an so. Textkanäle sind es normalerweise nicht: Wer den Server betreibt, kann sie lesen. Ihre Verschlüsselung ist ein optionaler Test, der standardmäßig ausgeschaltet ist und den noch niemand außerhalb des Projekts geprüft hat. <a href="help/#encryption">Wer kann was lesen?</a>
 
-All the good stuff, none of it behind a paid plan
-= Alles, was Spaß macht, und nichts davon kostet extra
-
 Hang out in voice
 = Zusammen im Sprachkanal
-
-Camera, push to talk, a volume slider for each person and the chat open beside the call. Move the call to its own window, or keep a small list of who's talking on top of your game.
-= Mit Kamera, Push-to-Talk, eigener Lautstärke für jede Person und dem Chat direkt neben dem Anruf. Du kannst den Anruf in ein eigenes Fenster verschieben oder dir über deinem Spiel anzeigen lassen, wer gerade spricht.
 
 Jo
 = Jo
@@ -207,12 +168,6 @@ A soundboard
 
 Communities add their own short sounds, and you can pick one as your entrance. These six really play.
 = Communitys fügen eigene kurze Sounds hinzu, und du kannst dir einen als Auftrittssound aussuchen. Diese sechs kannst du wirklich abspielen.
-
-Only your voice
-= Nur deine Stimme
-
-The strongest setting takes out typing, fans and street noise. It runs on your own computer.
-= Die stärkste Stufe filtert Tastaturgeklapper, Lüfter und Straßenlärm heraus. Das passiert auf deinem eigenen Computer.
 
 <i></i>Noise removal
 = <i></i>Geräusche filtern
@@ -270,12 +225,6 @@ The message box in Veyra with a picture, a PDF, an archive, a song and a video r
 
 Keep files on your own PC
 = Dateien auf dem eigenen PC speichern
-
-Turn on one switch and what you share is stored on your computer instead of the community's server. A NAS, an S3 bucket or WebDAV works too.
-= Ein Schalter genügt, und was du teilst, wird auf deinem Computer gespeichert statt auf dem Server der Community. Ein NAS, ein S3-Bucket oder WebDAV funktionieren auch.
-
-You can take access back later. People who already saved a copy keep it.
-= Du kannst den Zugriff später wieder entziehen. Wer schon eine Kopie gespeichert hat, behält sie.
 
 Bots you can write yourself
 = Bots, die du selbst schreibst
@@ -445,20 +394,8 @@ Uploads can't push storage past its limit.
 Rust
 = Rust
 
-Rust does everything around those rules: the desktop app and its interface, the server, networking, the database, calls and encryption. The app is a native program, not a web page in a window.
-= Rust übernimmt alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.
-
-The proofs cover the rules, not this part. The Rust code is checked with ordinary tests.
-= Die Beweise gelten für die Regeln, nicht für diesen Teil. Der Rust-Code wird mit gewöhnlichen Tests geprüft.
-
 Rattle on GitHub
 = Rattle auf GitHub
-
-The voyage so far
-= Die bisherige Reise
-
-Development started on 20 December 2026. Scroll to sail from the first version to today, and on to what comes next.
-= Die Entwicklung begann am 20. Dezember 2026. Scrolle nach unten und segle von der ersten Version bis heute und weiter zu dem, was noch kommt.
 
 20 December
 = 20. Dezember
@@ -544,23 +481,8 @@ Stage channels, announcements you can follow, membership requests, private messa
 Right now
 = Jetzt gerade
 
-Testing and refinement
-= Tests und Feinschliff
-
-Testing the newest features on Windows and Linux
-= Die neuesten Funktionen unter Windows und Linux testen
-
-Testing the optional encryption for text channels
-= Die optionale Verschlüsselung für Textkanäle testen
-
 Next in sight
 = Als Nächstes in Sicht
-
-Private chats that don't need the same server
-= Private Chats ohne gemeinsamen Server
-
-Friends should be able to keep writing when the only server they share is off. Other servers would carry the messages, without being able to read them.
-= Freunde sollen sich weiter schreiben können, wenn ihr einziger gemeinsamer Server aus ist. Andere Server geben die Nachrichten dann weiter, ohne sie lesen zu können.
 
 Further out
 = Weiter draußen
@@ -577,9 +499,6 @@ The harbour
 A first public download
 = Ein erster öffentlicher Download
 
-The installer and signed updates are built. A release date hasn't been set.
-= Das Installationsprogramm und signierte Updates sind fertig. Einen Termin für die Veröffentlichung gibt es noch nicht.
-
 Beyond the map
 = Jenseits der Karte
 
@@ -588,12 +507,6 @@ Mac and phones
 
 macOS is not tested yet. Phone apps are under consideration.
 = macOS ist noch nicht getestet. Handy-Apps sind denkbar, aber noch nicht beschlossen.
-
-Still early days
-= Noch ganz am Anfang
-
-Veyra is experimental. Nobody outside the project has audited its security, so don't rely on it for anything sensitive yet. The app and the server run on Windows and Linux, and the source code is still private.
-= Veyra ist experimentell. Niemand außerhalb des Projekts hat die Sicherheit geprüft, nutze es also noch nicht für vertrauliche Dinge. App und Server laufen unter Windows und Linux, und der Quellcode ist noch nicht öffentlich.
 
 Veyra is an independent project by <a href="https://github.com/Nowalski">Nowalski</a>.
 = Veyra ist ein unabhängiges Projekt von <a href="https://github.com/Nowalski">Nowalski</a>.
@@ -1549,9 +1462,6 @@ Stop sharing a file
 <b>Revoke</b> ends the access for the places you shared a file with, and <b>Delete everywhere</b> also removes the original. People who already saved a copy keep it.
 = Mit <b>Zugriff entziehen</b> beendest du das Teilen überall, wo du die Datei geteilt hast. <b>Überall löschen</b> entfernt auch das Original. Wer schon eine Kopie gespeichert hat, behält sie.
 
-Use a NAS or a server instead
-= Ein NAS oder einen Server verwenden
-
 If you run Veyra Server on another computer, turn on <b>Personal storage node</b> there and copy its pairing link. In <b>My storage</b>, open <b>Advanced</b> and paste it under <b>Use storage on another computer of mine</b>. The server can also keep the files in an S3 bucket or on WebDAV.
 = Wenn Veyra Server auf einem anderen Computer läuft, schalte dort <b>Eigener Speicherknoten</b> ein und kopiere den Kopplungslink. Öffne dann in <b>Mein Speicher</b> den Bereich <b>Erweitert</b> und füge ihn unter <b>Speicher auf einem anderen meiner Computer nutzen</b> ein. Der Server kann die Dateien auch in einem S3-Bucket oder über WebDAV speichern.
 
@@ -1713,9 +1623,6 @@ Everything on this page is under <b>Settings</b>, <b>Your data</b>.
 
 Export
 = Exportieren
-
-<b>Export my data</b> saves your data as files you can open. The export is not encrypted, so store it somewhere safe.
-= Mit <b>Meine Daten exportieren</b> speicherst du deine Daten als Dateien, die du öffnen kannst. Der Export ist nicht verschlüsselt, bewahre ihn also sicher auf.
 
 Leave communities
 = Communitys verlassen
@@ -2109,12 +2016,6 @@ The server program has no public download yet. These steps are for people who al
 
 Open the setup page
 = Die Einrichtungsseite öffnen
-
-The installer prints a setup link. For safety the page can only be opened on the server itself. If the server is somewhere else, run this on your own computer, then open the link there:
-= Das Installationsprogramm zeigt einen Link zur Einrichtung an. Zur Sicherheit lässt sich die Seite nur auf dem Server selbst öffnen. Steht der Server woanders, führe diesen Befehl auf deinem eigenen Computer aus und öffne den Link dann dort:
-
-ssh -L 7100:127.0.0.1:7100 you@your-server
-= ssh -L 7100:127.0.0.1:7100 du@dein-server
 
 Enter the <b>Community name</b>, choose how people reach you and press <b>Start my server</b>. Become the owner with the link under <b>Become the owner</b>, which works once, then copy the invite.
 = Gib unter <b>Name der Community</b> einen Namen ein, wähle, wie dich andere erreichen, und drücke <b>Meinen Server starten</b>. Öffne den Link unter <b>Eigentümer werden</b>, der nur einmal funktioniert, und kopiere dann die Einladung.
@@ -2599,33 +2500,6 @@ clips
 patch-notes
 = patchnotes
 
-who had the clip of the bridge falling down
-= wer hat noch den clip mit der einstürzenden brücke
-
-which time
-= welchen davon
-
-all of them, please
-= alle bitte
-
-server is back up, I moved it to the PC in the hallway
-= server läuft wieder, der steht jetzt auf dem PC im flur
-
-so if your mum vacuums we all lose
-= heißt, wenn deine mutter staubsaugt, verlieren wir alle
-
-raid at nine?
-= raid um neun?
-
-I'm in, hop into voice
-= bin dabei, kommt in den sprachkanal
-
-let me find my headset first
-= muss erst mein headset finden
-
-found it on your head again?
-= hattest es wieder auf dem kopf?
-
 trip-reports
 = tourberichte
 
@@ -2695,14 +2569,8 @@ today
 Roll again
 = Noch mal würfeln
 
-🔊 Voice
-= 🔊 Sprache
-
-Online
-= Online
-
 Leave voice
-= Verlassen
+= Auflegen
 
 Unmute|button
 = Mikro an
@@ -2826,9 +2694,6 @@ Select it
 
 {0} is online
 = {0} ist online
-
-Send your friends the invite:
-= Schick deinen Freunden die Einladung:
 
 Server running
 = Server läuft
@@ -3067,15 +2932,6 @@ Nothing found for that. Try a shorter word, or look at
 Mum
 = Mama
 
-NO
-= NE
-
-RC
-= RV
-
-FA
-= FA
-
 Mute|button
 = Mikro aus
 
@@ -3226,9 +3082,6 @@ Servers that help each other
 Short names for finding friends, servers that pass on connections for each other, faster account switching, your own typing style, notices when an event starts, join alerts, and many more tools for moderators.
 = Kurznamen, um Freunde zu finden, Server, die füreinander Verbindungen weiterreichen, schnellerer Kontowechsel, eigene Tippanzeigen, Hinweise zum Start eines Events, Warnungen bei Beitrittswellen und viele neue Werkzeuge für Moderatoren.
 
-Testing calls through relays
-= Anrufe über Relays testen
-
 Help other servers
 = Anderen Servern helfen
 
@@ -3369,12 +3222,6 @@ Menu
 Bots
 = Bots
 
-Chat, call and share your screen. Each community chooses where to host its server. You visit them all from one desktop app.
-= Chatte, telefoniere und teile deinen Bildschirm. Jede Community entscheidet selbst, wo ihr Server läuft. Du erreichst alle in einer Desktop-App.
-
-<a class="btn dark" href="#bots">Explore bots</a><a class="btn light" href="#servers">See how it works</a>
-= <a class="btn dark" href="#bots">Bots entdecken</a><a class="btn light" href="#servers">So geht’s</a>
-
 Share a window, your whole screen or just a rectangle you draw. Trim it to 16:9, 4:3 or a square. Viewers can zoom in up to eight times.
 = Teile ein Fenster, deinen ganzen Bildschirm oder einen selbst gewählten Ausschnitt. Schneide ihn auf 16:9, 4:3 oder ein Quadrat zu. Zuschauer können bis zu achtfach hineinzoomen.
 
@@ -3425,9 +3272,6 @@ This demo runs in your browser. Nothing goes to a bot.
 
 How Veyra checks its rules
 = Wie Veyra seine Regeln prüft
-
-About 4,850 lines, plus 4,000 lines of contracts and proofs
-= Rund 4.850 Zeilen und weitere 4.000 Zeilen für Verträge und Beweise
 
 Sixteen sets of rules cover permissions, roles, moderation, safety, word filters, messages, threads, reactions, private chats, mailboxes, events, bots, voice, files, relays and the server network. The compiler checks promises like these.
 = 16 Regelwerke betreffen Berechtigungen, Rollen, Moderation, Sicherheit, Wortfilter, Nachrichten, Threads, Reaktionen, private Chats, Postfächer, Termine, Bots, Sprache, Dateien, Relays und das Servernetz. Der Compiler prüft unter anderem folgende Zusagen.
@@ -3584,9 +3428,6 @@ ssh -N -L 127.0.0.1:17883:127.0.0.1:17883 user@server.example.org
 
 Open <code>http://127.0.0.1:17883/</code> in a private window and enter the code printed by the dashboard. Keep the code and port private. Reply in Veyra. Sign out and stop the dashboard with Ctrl+C when finished.
 = Öffne <code>http://127.0.0.1:17883/</code> in einem privaten Fenster und gib den Code aus dem Dashboard-Terminal ein. Halte Code und Port privat. Antworte in Veyra. Melde dich zum Schluss ab und beende das Dashboard mit Strg+C.
-
-Written for the development version of 25 December 2026. Veyra is experimental, and its security has not been audited.
-= Geschrieben für die Entwicklungsversion vom 25. Dezember 2026. Veyra ist experimentell. Seine Sicherheit wurde noch nicht unabhängig geprüft.
 
 I can’t see the voice channel
 = Ich sehe den Sprachkanal nicht
@@ -3762,9 +3603,6 @@ Run a Python or Rust bot on a PC, NAS or VPS. Share an install link with friends
 Directory
 = Verzeichnis
 
-About 390,000 lines of Rust, excluding comments and blank lines
-= Rund 390.000 Zeilen Rust ohne Kommentare und Leerzeilen
-
 Bots across servers
 = Bots auf mehreren Servern
 
@@ -3773,9 +3611,6 @@ Browse a server’s public bot directory and review access before adding a bot. 
 
 Share your bot
 = Deinen Bot teilen
-
-Testing bot installs, removal and reconnection across servers
-= Installation, Entfernung und erneute Verbindung von Bots über mehrere Server testen
 
 bot command slash token developer autocomplete Python Rust permissions directory install link
 = Bot Befehl Slash Token Entwickler Autovervollständigung Python Rust Rechte Verzeichnis Installationslink
@@ -3899,3 +3734,263 @@ Does anyone remember the secret ingredient?
 
 A little lemon zest.
 = Etwas Zitronenabrieb.
+
+## Homepage and guides, December 28
+
+Privacy
+= Privatsphäre
+
+<span>Private testing</span> What’s new
+= <span>Private Testphase</span> Neuigkeiten
+
+Your chat.<br><span>Your server.</span>
+= Dein Chat.<br><span>Dein Server.</span>
+
+Chat, call and share your screen with friends. Host your community on Windows or Linux and visit others from the same desktop app.
+= Chatte, telefoniere und teile deinen Bildschirm. Hoste deine Community auf Windows oder Linux und besuche andere in derselben App.
+
+Try the demo</a> ⏎ <a class="btn secondary" href="#servers">How it works
+= Demo starten</a> ⏎ <a class="btn secondary" href="#servers">So geht’s
+
+Text channels
+= Textkanäle
+
+<b>You</b><span>Online</span>
+= <b>Du</b><span>Online</span>
+
+Message or type /
+= Nachricht oder /
+
+Demo messages stay in this tab
+= Demo-Nachrichten bleiben in diesem Tab
+
+Enable JavaScript to try the chat demo.
+= Aktiviere JavaScript, um den Chat auszuprobieren.
+
+One app, independent communities
+= Eine App, unabhängige Communitys
+
+Your device creates your identity, so you can join with an invite without giving out an email address or phone number. Each community runs its own server. Switch one off to see what stays online.
+= Dein Gerät erstellt deine Identität. Mit einer Einladung kannst du ohne E-Mail-Adresse oder Telefonnummer beitreten. Jede Community hat ihren eigenen Server. Schalte einen aus und schau, wer online bleibt.
+
+Try setting up a server
+= Probiere die Einrichtung aus
+
+This demo runs in your browser. To host a real community, open the private server panel on <a href="help/#host-windows">Windows</a> or <a href="help/#host-linux-setup">Linux</a>.
+= Diese Demo läuft in deinem Browser. Für eine echte Community öffnest du die private Serververwaltung unter <a href="help/#host-windows">Windows</a> oder <a href="help/#host-linux-setup">Linux</a>.
+
+Private chats stay between you
+= Private Chats bleiben unter euch
+
+Veyra encrypts direct messages, private group chats, their files and calls end to end. Your devices hold the keys. If a server goes offline, a direct message can travel through another server you both use.
+= Veyra verschlüsselt Direktnachrichten, private Gruppenchats, die zugehörigen Dateien und Anrufe von Ende zu Ende. Die Schlüssel liegen auf euren Geräten. Fällt ein Server aus, kann eine Direktnachricht über einen anderen gemeinsamen Server laufen.
+
+This animation illustrates how delivery works.
+= Die Animation zeigt, wie die Zustellung funktioniert.
+
+Choose a timer from one hour to four weeks. Messages disappear from the chat when time runs out. Someone may still have a screenshot or a saved file.
+= Wähle eine Dauer zwischen einer Stunde und vier Wochen. Danach verschwinden die Nachrichten aus dem Chat. Andere können weiterhin Screenshots oder gespeicherte Dateien haben.
+
+More than a group chat
+= Mehr als ein Gruppenchat
+
+Keep chat beside your call, adjust each person’s volume or move the call to its own window. On a slow connection, <a href="help/#calls-data">Data saver</a> lowers incoming video quality while keeping audio unchanged.
+= Lass den Chat neben dem Anruf offen, passe die Lautstärke für jede Person an oder öffne den Anruf in einem eigenen Fenster. Bei langsamer Verbindung reduziert der <a href="help/#calls-data">Datensparmodus</a> die Qualität eingehender Videos. Der Ton bleibt gleich.
+
+Less background noise
+= Weniger Lärm
+
+Try the switch to see how noise suppression reduces keyboard taps and fan noise. The app processes audio on your computer.
+= Probiere den Schalter aus und sieh dir an, wie die Geräuschunterdrückung Tastaturklappern und Lüfterrauschen dämpft. Die App verarbeitet den Ton auf deinem Computer.
+
+Choose where your files live
+= Du entscheidest, wo deine Dateien liegen
+
+Point My storage at a folder on your PC or NAS. Keep Veyra running so friends can download files, or pair a separate storage node that stays online.
+= Wähle in „Mein Speicher“ einen Ordner auf deinem PC oder NAS. Lass Veyra für Downloads laufen oder kopple einen separaten Speicherknoten, der online bleibt.
+
+You can revoke access later. Anyone who saved a copy keeps it. <a href="help/#own-files-other">Set up My storage</a>
+= Du kannst den Zugriff später entziehen. Wer bereits eine Kopie gespeichert hat, behält sie. <a href="help/#own-files-other">Mein Speicher einrichten</a>
+
+Contracts and proofs for 16 sets of rules
+= Verträge und Beweise für 16 Regelwerke
+
+Native desktop app and server
+= Native Desktop-App und Server
+
+Rust powers the interface, networking, databases, calls and encryption.
+= Die Oberfläche, Netzwerkfunktionen, Datenbanken, Anrufe und Verschlüsselung sind in Rust geschrieben.
+
+The proofs apply to the rules. Automated tests check the surrounding Rust code.
+= Die Beweise gelten für die Regeln. Automatisierte Tests prüfen den umgebenden Rust-Code.
+
+What’s new in Veyra
+= Neu in Veyra
+
+Follow the latest changes in private testing and see what’s ahead. There’s no public download yet.
+= Hier siehst du, was sich in der privaten Testphase getan hat und was als Nächstes ansteht. Es gibt noch keinen öffentlichen Download.
+
+Earlier milestones · 20–25 December 2026
+= Frühere Meilensteine · 20.–25. Dezember 2026
+
+26 December
+= 26. Dezember
+
+Profiles on your own devices
+= Dein Profil auf deinen Geräten
+
+Your device or My storage can now serve your personal avatar and banner through a relay. Updated community servers pass the picture along without keeping a permanent copy.
+= Dein Gerät oder „Mein Speicher“ kann dein persönliches Profilbild und Banner über ein Relay bereitstellen. Aktualisierte Community-Server leiten das Bild weiter, ohne es dauerhaft zu speichern.
+
+How offline viewing works
+= Was offline sichtbar bleibt
+
+27 December
+= 27. Dezember
+
+Find out why a file is offline
+= Warum ist eine Datei offline?
+
+My storage helps you check a folder, reconnect a missing drive and see whether other people can reach your files. Windows and Linux hosts share a private management panel.
+= „Mein Speicher“ hilft dir, Ordner zu prüfen, Laufwerke wieder zu verbinden und die Erreichbarkeit deiner Dateien zu kontrollieren. Für Windows und Linux gibt es dieselbe private Serververwaltung.
+
+Check your storage
+= Speicher prüfen
+
+28 December
+= 28. Dezember
+
+Pick up where an export stopped
+= Unterbrochene Exporte fortsetzen
+
+Reconnect the same NAS share and retry in the original folder. Veyra counts files it can reuse and lists missing attachments. On Windows you can also check memory use after a call or screen share.
+= Verbinde dieselbe NAS-Freigabe erneut und starte den Export im ursprünglichen Ordner. Veyra zählt wiederverwendete Dateien und listet fehlende Anhänge auf. Unter Windows kannst du auch den Speicherverbrauch nach einem Anruf oder einer Bildschirmfreigabe prüfen.
+
+<a href="help/#your-data-export">Resume an export</a> · <a href="help/#calls-memory">Check call memory</a>
+= <a href="help/#your-data-export">Export fortsetzen</a> · <a href="help/#calls-memory">Speicherverbrauch prüfen</a>
+
+What we’re testing
+= Was wir gerade testen
+
+Memory use after repeated calls and screen shares on Windows
+= Speicherverbrauch nach mehreren Anrufen und Bildschirmfreigaben unter Windows
+
+Large exports when a network drive disconnects
+= Große Exporte bei Verbindungsabbruch zum Netzlaufwerk
+
+Keyboard navigation and display scaling
+= Tastaturbedienung und Anzeigeskalierung
+
+Ringtones and quiet hours across two devices
+= Klingeltöne und Ruhezeiten auf zwei Geräten
+
+Keeping friends connected
+= Mit Freunden in Kontakt bleiben
+
+We want friends to keep chatting even when their only shared server goes offline. We’re exploring how other servers could carry those encrypted messages.
+= Wir möchten, dass Freunde auch dann weiterschreiben können, wenn ihr einziger gemeinsamer Server ausfällt. Wir untersuchen, wie andere Server diese verschlüsselten Nachrichten zustellen könnten.
+
+Veyra is still in private testing. We haven’t set a public release date.
+= Veyra ist noch in der privaten Testphase. Einen Termin für die öffentliche Version gibt es noch nicht.
+
+Want to try Veyra?
+= Veyra ausprobieren?
+
+Try the <a href="#app">chat demo</a> or explore the <a href="help/">help guides</a>. The Windows and Linux builds and source code are still private. Veyra hasn’t had an independent security audit yet. Please keep sensitive conversations out of testing.
+= Probiere die <a href="#app">Chat-Demo</a> aus oder lies die <a href="help/">Anleitungen</a>. Die Versionen für Windows und Linux sowie der Quellcode sind noch privat. Die Sicherheit von Veyra wurde bisher nicht unabhängig geprüft. Vermeide beim Testen vertrauliche Gespräche.
+
+Choose a ringtone
+= Klingelton auswählen
+
+New profiles start with the <b>Prism</b> sound set and <b>Vesper</b> ringtone. In <b>Settings</b>, open <b>Notifications</b>. Under <b>Ringing</b>, click a melody to preview it, then choose <b>Use</b>. Updating the app keeps your existing choice.
+= Neue Profile starten mit dem Tonpaket <b>Prism</b> und dem Klingelton <b>Vesper</b>. Öffne in den <b>Einstellungen</b> die <b>Benachrichtigungen</b>. Klicke unter <b>Klingeln</b> auf eine Melodie, um sie anzuhören. Wähle dann <b>Benutzen</b>. Bei einem Update bleibt deine Auswahl erhalten.
+
+Where your pictures live
+= Wo deine Bilder liegen
+
+Veyra saves personal avatars and banners on your device. A relay passes them to viewers. If your selected <a href="#own-files">My storage</a> node is reachable through a relay when you save, it can serve them while your PC is off.
+= Veyra speichert persönliche Profilbilder und Banner auf deinem Gerät. Ein Relay leitet sie weiter. Ist der unter <a href="#own-files">Mein Speicher</a> gewählte Knoten beim Speichern über ein Relay erreichbar, kann er die Bilder auch bei ausgeschaltetem PC bereitstellen.
+
+When all sources are offline, new viewers see initials and profile colours. Returning viewers can see a cached picture if the community still confirms access. The encrypted cache holds up to 16 MiB per account for up to seven days. Choose <b>Clear profile picture cache</b> in <b>Profile</b> to clear it on this device.
+= Sind alle Quellen offline, sehen neue Besucher deine Initialen und Profilfarben. Wer dein Bild schon gesehen hat, sieht eventuell eine zwischengespeicherte Kopie, sofern die Community den Zugriff weiterhin bestätigt. Der verschlüsselte Zwischenspeicher fasst bis zu 16 MiB pro Konto für bis zu sieben Tage. Wähle unter <b>Profil</b> die Option <b>Zwischenspeicher für Profilbilder leeren</b>, um die Kopien auf diesem Gerät zu löschen.
+
+Older servers need an update. Save the original picture again after the update to replace a previous server copy. Offline servers and backups may retain old copies.
+= Ältere Server brauchen ein Update. Speichere danach das Originalbild erneut, um eine frühere Serverkopie zu ersetzen. Auf Servern, die offline sind, und in Sicherungen können alte Kopien erhalten bleiben.
+
+For animated pictures, open <b>Settings</b>, then <b>Accessibility</b> and <b>Avatars and banners</b>. The emoji picker has a separate animation switch.
+= Öffne für bewegte Bilder die <b>Einstellungen</b>, dann <b>Barrierefreiheit</b> und <b>Avatare und Banner</b>. Die Emoji-Auswahl hat einen eigenen Schalter für Animationen.
+
+Reduce incoming video data
+= Datenverbrauch eingehender Videos senken
+
+Open <b>Connection details</b> and enable <b>Data saver for this call</b>. Veyra requests the smallest available video for cameras and screens you watch. Your outgoing picture and audio stay the same.
+= Öffne die <b>Verbindungsdetails</b> und aktiviere den <b>Datensparmodus für diesen Anruf</b>. Veyra fordert für Kameras und Bildschirmfreigaben, die du ansiehst, das kleinste verfügbare Bild an. Dein eigenes Bild und der Ton bleiben gleich.
+
+Check memory after a call on Windows
+= Speicherverbrauch nach einem Anruf unter Windows prüfen
+
+After hanging up, open <b>Settings</b>, then <b>Voice &amp; video</b> and <b>Memory use for your last call</b>. If readings are available, compare the peak with the whole app’s memory use after 30 seconds, two minutes and five minutes. Other activity can affect these numbers.
+= Öffne nach dem Auflegen die <b>Einstellungen</b>, dann <b>Sprache &amp; Video</b> und <b>Speicher beim letzten Anruf</b>. Falls Messwerte vorliegen, vergleiche den Spitzenwert mit dem Speicherverbrauch der gesamten App nach 30 Sekunden, zwei Minuten und fünf Minuten. Andere Aktivitäten können die Werte beeinflussen.
+
+Use <b>Copy report</b> before starting another call or closing Veyra. <b>Dismiss</b> clears the report and stops the remaining checks.
+= Wähle <b>Bericht kopieren</b>, bevor du erneut anrufst oder Veyra schließt. <b>Ausblenden</b> löscht den Bericht und beendet die laufenden Messungen.
+
+Use a NAS or a separate storage node
+= Ein NAS oder einen separaten Speicherknoten verwenden
+
+Open your NAS folder in your file manager first. Choose that folder in <b>My storage</b> and select <b>Check folder</b> to test permissions and free space. This uses the app on your PC. You do not need to install Veyra on the NAS.
+= Öffne den NAS-Ordner zuerst im Dateimanager. Wähle ihn unter <b>Mein Speicher</b> aus und klicke auf <b>Ordner prüfen</b>, um die Berechtigungen und den freien Platz zu prüfen. Dafür reicht die App auf deinem PC. Du musst Veyra nicht auf dem NAS installieren.
+
+If the drive disconnects, reconnect the original share and check the folder again. Keep Veyra running on the PC that has the folder open.
+= Wird die Verbindung getrennt, verbinde dieselbe Freigabe erneut und prüfe den Ordner noch einmal. Lass Veyra auf dem PC laufen, der auf den Ordner zugreift.
+
+In <b>Settings</b>, open <b>Your data</b> and select <b>Choose folder…</b> under <b>Export my data</b>. Keep the folder private. The files and messages are unencrypted. To restore your identity, you’ll also need an <a href="#backup">account backup</a>.
+= Öffne in den <b>Einstellungen</b> den Bereich <b>Deine Daten</b> und klicke unter <b>Meine Daten exportieren</b> auf <b>Ordner auswählen…</b>. Schütze den Ordner vor fremdem Zugriff. Die Dateien und Nachrichten sind unverschlüsselt. Um deine Identität wiederherzustellen, brauchst du zusätzlich eine <a href="#backup">Kontosicherung</a>.
+
+For <b>Export incomplete</b>, choose <b>Review all</b> to find missing items. If a network drive disconnected, reconnect the original share. Choose the same folder to retry.
+= Bei <b>Export unvollständig</b> zeigt der Link <b>Review all</b> alle fehlenden Elemente. Wurde die Verbindung zum Netzlaufwerk getrennt, verbinde die ursprüngliche Freigabe erneut. Wähle für den nächsten Versuch denselben Ordner.
+
+<b>Already in this folder</b> counts files reused during this attempt. Veyra checks file type and size. It can miss changes that leave the size unchanged.
+= <b>Schon im Ordner</b> zählt die bei diesem Versuch wiederverwendeten Dateien. Veyra prüft Dateityp und Größe. Änderungen, die die Größe nicht verändern, können unbemerkt bleiben.
+
+The standard Windows and Linux launchers use the same private panel. For a Linux system service, start this SSH tunnel on your own computer. Replace <code>you@your-server</code> with your login and host. Keep port 7100 private.
+= Die Standardversionen für Windows und Linux verwenden dieselbe private Serververwaltung. Starte für einen Linux-Systemdienst diesen SSH-Tunnel auf deinem eigenen Computer. Ersetze <code>du@dein-server</code> durch deinen Benutzernamen und Host. Halte Port 7100 privat.
+
+ssh -o ExitOnForwardFailure=yes -L 127.0.0.1:7100:127.0.0.1:7100 you@your-server
+= ssh -o ExitOnForwardFailure=yes -L 127.0.0.1:7100:127.0.0.1:7100 du@dein-server
+
+In the SSH session, request a fresh link from the running service. This command assumes the default system installation.
+= Fordere in der SSH-Sitzung einen neuen Link vom laufenden Dienst an. Dieser Befehl gilt für die Standardinstallation als Systemdienst.
+
+sudo -u veyra /opt/veyra-server/veyra-server admin-url --data-dir /var/lib/veyra-server
+= sudo -u veyra /opt/veyra-server/veyra-server admin-url --data-dir /var/lib/veyra-server
+
+Open the entire link on your computer within 60 seconds. It works once. Keep it private. When you finish, choose <b>Lock</b> and close the SSH tunnel.
+= Öffne den vollständigen Link innerhalb von 60 Sekunden auf deinem Computer. Er funktioniert einmal. Halte ihn geheim. Wähle zum Schluss <b>Sperren</b> und schließe den SSH-Tunnel.
+
+Written for the development version of 28 December 2026. Veyra is experimental, and its security has not been audited.
+= Für die Entwicklungsversion vom 28. Dezember 2026. Veyra ist experimentell. Die Sicherheit wurde noch nicht unabhängig geprüft.
+
+Camping this weekend?
+= Campen am Wochenende?
+
+Found the perfect spot!
+= Ich hab den perfekten Platz!
+
+I’ll bring the marshmallows!
+= Ich bringe Marshmallows mit!
+
+A tent and a campfire by a mountain lake at sunset
+= Ein Zelt und ein Lagerfeuer an einem Bergsee bei Sonnenuntergang
+
+Lounge
+= Lounge
+
+Example invite for this demo
+= Beispieleinladung für diese Demo
+
+Veyra’s chat demo above a bay with a lighthouse and sailboat
+= Veyras Chat-Demo über einer Bucht mit Leuchtturm und Segelboot
+
+Choose a <a href="help/#notifications-ring">ringtone</a> for incoming calls.
+= Wähle einen <a href="help/#notifications-ring">Klingelton</a> für eingehende Anrufe.

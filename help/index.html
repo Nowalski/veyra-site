@@ -215,6 +215,8 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>Open <b>Settings</b>, then <b>Notifications</b>:</p>
 <ul><li><b>Desktop notifications</b> shows new messages and calls while Veyra is in the background.</li><li><b>Do not disturb hours</b> keeps things quiet between two times each day.</li><li><b>Quiet while a full-screen program runs</b> is made for games and films.</li><li><b>Sounds</b> has the volume, the sound set and each single sound. You can use your own files.</li></ul>
 <p>The status <b>Do not disturb</b> in your profile also silences messages and calls.</p>
+<h2 id="notifications-ring">Choose a ringtone</h2>
+<p>New profiles start with the <b>Prism</b> sound set and <b>Vesper</b> ringtone. In <b>Settings</b>, open <b>Notifications</b>. Under <b>Ringing</b>, click a melody to preview it, then choose <b>Use</b>. Updating the app keeps your existing choice.</p>
 <h2 id="notifications-one">For one community or channel</h2>
 <p>Right-click it and choose <b>Notification settings</b>: <b>All messages</b>, <b>Only @mentions</b> or <b>Nothing</b>. You can ignore @everyone and role mentions there too.</p>
 <p><b>Mute</b> lasts 15 minutes, 1 hour, 8 hours, 24 hours or <b>Until I turn it off</b>. Right-click a private chat to mute it.</p>
@@ -229,6 +231,11 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p class="lead">Choose how others see you, everywhere or in a single community.</p>
 <h2 id="profile-edit">Edit your profile</h2>
 <p>Open <b>Settings</b>, then <b>Profile</b>. You can change your <b>Display name</b>, picture and banner, your pronouns and <b>About me</b>.</p>
+<h2 id="profile-pictures">Where your pictures live</h2>
+<p>Veyra saves personal avatars and banners on your device. A relay passes them to viewers. If your selected <a href="#own-files">My storage</a> node is reachable through a relay when you save, it can serve them while your PC is off.</p>
+<p>When all sources are offline, new viewers see initials and profile colours. Returning viewers can see a cached picture if the community still confirms access. The encrypted cache holds up to 16 MiB per account for up to seven days. Choose <b>Clear profile picture cache</b> in <b>Profile</b> to clear it on this device.</p>
+<p>Older servers need an update. Save the original picture again after the update to replace a previous server copy. Offline servers and backups may retain old copies.</p>
+<p>For animated pictures, open <b>Settings</b>, then <b>Accessibility</b> and <b>Avatars and banners</b>. The emoji picker has a separate animation switch.</p>
 <h2 id="profile-community">Look different in one community</h2>
 <p>Under <b>Profile per community</b> you can use another picture, banner, text and pronouns in one place. Anything you leave empty follows your main profile. You can also open it from the community's menu with <b>Edit community profile</b>, and change your nickname there.</p>
 <h2 id="profile-status">Set your status</h2>
@@ -336,6 +343,11 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>A lock shows that the call is end-to-end encrypted. A call marked <b>Not encrypted</b> can be heard by the community's voice server. New communities start with encrypted calls.</p>
 <h2 id="calls-private">Call someone privately</h2>
 <p>Use the call button in a private or group chat. <b>Silent call</b>, under <b>…</b> at the top of the chat, doesn't ring. Private calls are always end-to-end encrypted. If that isn't possible, the call doesn't start.</p>
+<h2 id="calls-data">Reduce incoming video data</h2>
+<p>Open <b>Connection details</b> and enable <b>Data saver for this call</b>. Veyra requests the smallest available video for cameras and screens you watch. Your outgoing picture and audio stay the same.</p>
+<h2 id="calls-memory">Check memory after a call on Windows</h2>
+<p>After hanging up, open <b>Settings</b>, then <b>Voice &amp; video</b> and <b>Memory use for your last call</b>. If readings are available, compare the peak with the whole app’s memory use after 30 seconds, two minutes and five minutes. Other activity can affect these numbers.</p>
+<p>Use <b>Copy report</b> before starting another call or closing Veyra. <b>Dismiss</b> clears the report and stops the remaining checks.</p>
 <h2 id="calls-stage">Stage channels</h2>
 <p>On a stage a few people speak and everyone else listens. Press <b>Raise hand</b> if you want to speak. When you are invited, choose <b>Speak</b> or <b>Stay in the audience</b>.</p>
 <p>Search the stage for someone or cancel an invitation to speak. Ending the stage asks for confirmation.</p>
@@ -390,7 +402,9 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p>Others see <b>Storage node offline</b> instead of the file until your computer is back. For new files, <b>If my storage is off, send through the community instead</b> helps out.</p>
 <h2 id="own-files-stop">Stop sharing a file</h2>
 <p><b>Revoke</b> ends the access for the places you shared a file with, and <b>Delete everywhere</b> also removes the original. People who already saved a copy keep it.</p>
-<h2 id="own-files-other">Use a NAS or a server instead</h2>
+<h2 id="own-files-other">Use a NAS or a separate storage node</h2>
+<p>Open your NAS folder in your file manager first. Choose that folder in <b>My storage</b> and select <b>Check folder</b> to test permissions and free space. This uses the app on your PC. You do not need to install Veyra on the NAS.</p>
+<p>If the drive disconnects, reconnect the original share and check the folder again. Keep Veyra running on the PC that has the folder open.</p>
 <p>If you run Veyra Server on another computer, turn on <b>Personal storage node</b> there and copy its pairing link. In <b>My storage</b>, open <b>Advanced</b> and paste it under <b>Use storage on another computer of mine</b>. The server can also keep the files in an S3 bucket or on WebDAV.</p>
 </article>
 <article id="threads" data-keys="thread forum post tag poll vote topic archive">
@@ -450,7 +464,9 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p class="lead">Take a copy of what Veyra knows about you, or remove it.</p>
 <p>Everything on this page is under <b>Settings</b>, <b>Your data</b>.</p>
 <h2 id="your-data-export">Export</h2>
-<p><b>Export my data</b> saves your data as files you can open. The export is not encrypted, so store it somewhere safe.</p>
+<p>In <b>Settings</b>, open <b>Your data</b> and select <b>Choose folder…</b> under <b>Export my data</b>. Keep the folder private. The files and messages are unencrypted. To restore your identity, you’ll also need an <a href="#backup">account backup</a>.</p>
+<p>For <b>Export incomplete</b>, choose <b>Review all</b> to find missing items. If a network drive disconnected, reconnect the original share. Choose the same folder to retry.</p>
+<p><b>Already in this folder</b> counts files reused during this attempt. Veyra checks file type and size. It can miss changes that leave the size unchanged.</p>
 <h2 id="your-data-leave">Leave communities</h2>
 <p><b>Leave communities</b> lets you leave several at once.</p>
 <h2 id="your-data-delete">Delete your account</h2>
@@ -594,8 +610,11 @@ if (location.hash.length > 1) document.documentElement.classList.add('reading');
 <p class="lead">The server runs as a background service, on a computer at home or on a rented machine.</p>
 <p class="note">The server program has no public download yet. These steps are for people who already have it installed. Please use it for testing and small groups you trust.</p>
 <h2 id="host-linux-setup">Open the setup page</h2>
-<p>The installer prints a setup link. For safety the page can only be opened on the server itself. If the server is somewhere else, run this on your own computer, then open the link there:</p>
-<pre><code>ssh -L 7100:127.0.0.1:7100 you@your-server</code></pre>
+<p>The standard Windows and Linux launchers use the same private panel. For a Linux system service, start this SSH tunnel on your own computer. Replace <code>you@your-server</code> with your login and host. Keep port 7100 private.</p>
+<pre><code>ssh -o ExitOnForwardFailure=yes -L 127.0.0.1:7100:127.0.0.1:7100 you@your-server</code></pre>
+<p>In the SSH session, request a fresh link from the running service. This command assumes the default system installation.</p>
+<pre><code>sudo -u veyra /opt/veyra-server/veyra-server admin-url --data-dir /var/lib/veyra-server</code></pre>
+<p>Open the entire link on your computer within 60 seconds. It works once. Keep it private. When you finish, choose <b>Lock</b> and close the SSH tunnel.</p>
 <p>Enter the <b>Community name</b>, choose how people reach you and press <b>Start my server</b>. Become the owner with the link under <b>Become the owner</b>, which works once, then copy the invite.</p>
 <p>In the same setup you decide whether your server takes part in the <a href="#reach-network">Veyra network</a>.</p>
 <h2 id="host-linux-terminal">Set it up without a browser</h2>
@@ -702,7 +721,7 @@ sudo veyra-server status --data-dir /var/lib/veyra-server</code></pre>
 <aside class="toc" id="toc" aria-label="On this page"></aside>
 </div>
 
-<footer><div class="wrap"><p>Written for the development version of 25 December 2026. Veyra is experimental, and its security has not been audited.</p><ul><li><a href="../">Veyra</a></li><li><a href="../#roadmap">Roadmap</a></li></ul></div></footer>
+<footer><div class="wrap"><p>Written for the development version of 28 December 2026. Veyra is experimental, and its security has not been audited.</p><ul><li><a href="../">Veyra</a></li><li><a href="../#roadmap">Roadmap</a></li></ul></div></footer>
 <script src="help.js"></script>
 </body>
 </html>

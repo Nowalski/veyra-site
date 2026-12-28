@@ -10,14 +10,18 @@
 <meta property="og:description" content="Eine Chat-App für den Desktop, in der jede Community auf ihrem eigenen Server läuft. In Entwicklung.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nowalski.github.io/veyra-site/de/">
-<meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share.png">
+<meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Veyras Chat-Demo über einer Bucht mit Leuchtturm und Segelboot">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#8585ff">
+<meta name="theme-color" content="#e5e7ff">
 <link rel="alternate" hreflang="en" href="https://nowalski.github.io/veyra-site/">
 <link rel="alternate" hreflang="de" href="https://nowalski.github.io/veyra-site/de/">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
+<noscript><style>.scene,#try,#lamp{display:none}.hero{min-height:680px}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -108,53 +112,52 @@
 <a class="brand" href="#top"><img src="../assets/icon.svg" alt="" width="36" height="36">Veyra</a>
 <button type="button" id="nav-toggle" aria-expanded="false" aria-controls="navigation" hidden><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 5h16M3 11h16M3 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menü</button>
 <ul id="navigation">
-<li><a href="#servers">Server</a></li><li><a href="#private">Private Chats</a></li><li><a href="#features">Funktionen</a></li><li><a href="#bots">Bots</a></li><li><a href="#code">Rattle</a></li><li><a href="help/">Hilfe</a></li><li><a class="go" href="#roadmap">Roadmap</a></li>
+<li><a href="#servers">Server</a></li><li><a href="#private">Privatsphäre</a></li><li><a href="#features">Funktionen</a></li><li><a href="#bots">Bots</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="help/">Hilfe</a></li>
 </ul>
 <div class="tongue" role="group" aria-label="Sprache"><a href="../" lang="en" hreflang="en" aria-label="English">EN</a><b aria-label="Deutsch, ausgewählt">DE</b></div>
 <button type="button" class="lamp" id="lamp" aria-pressed="false" aria-label="Nacht"><i></i></button>
 </nav>
 
 <header class="hero" id="top">
+<div id="horizon" aria-hidden="true"></div>
 <div class="night" aria-hidden="true"><i></i></div>
 <svg class="gull g1" aria-hidden="true"><use href="#gull"/></svg><svg class="gull g2" aria-hidden="true"><use href="#gull"/></svg>
-<div class="cloud c1" aria-hidden="true"></div><div class="cloud c2" aria-hidden="true"></div><div class="cloud c3" aria-hidden="true"></div>
+<div class="coast" aria-hidden="true"><svg class="ferry"><use href="#boat"/></svg></div>
 <div class="intro">
-<h1>Deine Gruppe auf ihrer eigenen Insel</h1>
-<p>Chatte, telefoniere und teile deinen Bildschirm. Jede Community entscheidet selbst, wo ihr Server läuft. Du erreichst alle in einer Desktop-App.</p>
-<p class="cta"><a class="btn dark" href="#bots">Bots entdecken</a><a class="btn light" href="#servers">So geht’s</a></p>
-<p class="small">In Entwicklung. Es gibt noch keinen öffentlichen Download.</p>
+<a class="news" href="#roadmap"><span>Private Testphase</span> Neuigkeiten</a>
+<h1>Dein Chat.<br><span>Dein Server.</span></h1>
+<p>Chatte, telefoniere und teile deinen Bildschirm. Hoste deine Community auf Windows oder Linux und besuche andere in derselben App.</p>
+<div class="cta">
+<a class="btn primary" href="#app" id="try"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3.6A1.6 1.6 0 0 1 6.5 2.2L17 8.6a1.6 1.6 0 0 1 0 2.8L6.5 17.8A1.6 1.6 0 0 1 4 16.4Z"/></svg>Demo starten</a>
+<a class="btn secondary" href="#servers">So geht’s<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
+</div>
 </div>
 <div class="scene">
-<div class="sun" aria-hidden="true"></div>
-<svg class="isle i1" aria-hidden="true"><use href="#isle-owls"/></svg>
-<svg class="isle i2" aria-hidden="true"><use href="#isle-club"/></svg>
-<svg class="isle i3" aria-hidden="true"><use href="#isle-light"/></svg>
-<div class="sea" aria-hidden="true"><i class="wave w1"></i><svg class="ferry"><use href="#boat"/></svg><i class="wave w2"></i><i class="wave w3"></i></div>
-<div class="stage">
 <div class="app" id="app" role="group" aria-label="Ein kleines Modell der Veyra-App zum Ausprobieren">
 <div class="rail" id="rail"></div>
-<div class="side"><strong id="cname">Nachteulen</strong><div id="chans"></div></div>
+<div class="side"><strong id="cname">Nachteulen</strong><div class="group">Textkanäle</div><div id="chans"></div>
+<div class="me"><img src="../assets/icon.svg" width="34" height="34" alt=""><b>Du</b><span>Online</span></div></div>
 <div class="chat">
-<div class="top"><select id="chan" aria-label="Textkanal"><option># allgemein</option></select><button type="button" id="join">Sprachkanal beitreten</button></div>
-<div class="msgs" id="msgs"></div>
+<div class="top"><select id="chan" aria-label="Textkanal"><option># allgemein</option></select><button type="button" id="join">Zum Anruf</button></div>
+<div class="msgs" id="msgs" role="log" aria-live="polite"></div>
 <div class="typing" id="typing"></div>
 <div class="cmds" id="cmds" role="listbox" aria-label="Slash-Befehle" hidden></div>
-<form id="send"><label class="vh" for="msg">Nachricht</label><input id="msg" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cmds" maxlength="140" autocomplete="off" placeholder="Nachricht oder /"><button aria-label="Senden">➤</button></form>
+<form id="send"><label class="vh" for="msg">Nachricht</label><input id="msg" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cmds" maxlength="140" autocomplete="off" placeholder="Nachricht oder /"><button aria-label="Senden"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m3 3 19 9-19 9 3-9-3-9ZM6 12h16"/></svg></button></form>
 </div>
-<div class="members" id="members"></div>
 <div class="room" id="room" hidden></div>
 </div>
+<p class="under"><svg width="16" height="16" aria-hidden="true"><use href="#lock"/></svg>Demo-Nachrichten bleiben in diesem Tab</p>
 </div>
-<p class="under">Das ist ein kleines Modell der App. Klick dich durch, tritt dem Anruf bei oder schreib etwas. Nichts davon verlässt diese Seite.</p>
-</div>
+<noscript><p>Aktiviere JavaScript, um den Chat auszuprobieren.</p></noscript>
+<button id="motion" type="button" hidden aria-label="Animationen anhalten"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M5 3h3.5v14H5Zm6.5 0H15v14h-3.5Z"/><path d="M5 2v16l13-8Z"/></svg></button>
 </header>
 
 <main id="main">
 <section class="ocean" id="servers">
 <div class="wrap">
 <div class="head mid">
-<h2>Einer fällt aus, die anderen laufen weiter</h2>
-<p>Deine App verbindet sich direkt mit jeder Community. Auch ein zentrales Konto gibt es nicht: Deine Identität ist ein Schlüssel, der auf deinem eigenen Gerät erstellt wird. Du brauchst also weder E-Mail-Adresse noch Telefonnummer. Probier es aus und schalte einen Server ab.</p>
+<h2>Eine App, unabhängige Communitys</h2>
+<p>Dein Gerät erstellt deine Identität. Mit einer Einladung kannst du ohne E-Mail-Adresse oder Telefonnummer beitreten. Jede Community hat ihren eigenen Server. Schalte einen aus und schau, wer online bleibt.</p>
 </div>
 <div class="net">
 <div class="hub"><img src="../assets/icon.svg" alt="" width="64" height="64"><b>Deine App</b></div>
@@ -170,7 +173,7 @@
 </div>
 <div class="build">
 <div class="setup" id="setup">
-<h3>Bau deine eigene Insel</h3>
+<h3>Probiere die Einrichtung aus</h3>
 <p>Die Server-App ist ein einziges Programm mit einer Einrichtungsseite. In vier kurzen Schritten ist alles bereit:</p>
 <ol><li>Gib deiner Community einen Namen.</li><li>Lass den Zugang über deinen Router automatisch einrichten, nutze deine eigene Domain oder den Server eines Freundes als Zwischenstation.</li><li>Lass die Sprachkanäle an und speichere dort auf Wunsch auch deine eigenen Dateien.</li><li>Schick deinen Freunden die Einladung.</li></ol>
 </div>
@@ -208,14 +211,15 @@
 <path class="swell" d="M-160 446q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V540H-160Z" fill="#3d3dbc"/><path class="swell back" d="M-160 478q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V540H-160Z" fill="#2c2c94"/>
 </svg></div>
 </div>
+<p class="hosting">Diese Demo läuft in deinem Browser. Für eine echte Community öffnest du die private Serververwaltung unter <a href="help/#host-windows">Windows</a> oder <a href="help/#host-linux-setup">Linux</a>.</p>
 </div>
 </section>
 
 <section class="deep" id="private">
 <div class="wrap">
 <div class="head">
-<h2>Der Server überträgt deine Nachricht. Lesen kann er sie nicht.</h2>
-<p>Direktnachrichten, private Gruppen, ihre Dateien und ihre Anrufe sind Ende-zu-Ende-verschlüsselt, mit dem offenen Internetstandard MLS. Einen Generalschlüssel gibt es nicht. Fällt ein Server aus, laufen Nachrichten zwischen zwei Personen über einen anderen gemeinsamen Server.</p>
+<h2>Private Chats bleiben unter euch</h2>
+<p>Veyra verschlüsselt Direktnachrichten, private Gruppenchats, die zugehörigen Dateien und Anrufe von Ende zu Ende. Die Schlüssel liegen auf euren Geräten. Fällt ein Server aus, kann eine Direktnachricht über einen anderen gemeinsamen Server laufen.</p>
 </div>
 <div class="post">
 <div class="desk"><b>Du schreibst</b><label class="vh" for="secret">Deine Nachricht</label><input id="secret" maxlength="60" autocomplete="off" value="Um 6 am Schuppen?"></div>
@@ -224,11 +228,11 @@
 <div class="lane" aria-hidden="true"><i></i></div>
 <div class="desk"><b>Ben liest</b><span id="plain">Um 6 am Schuppen?</span></div>
 </div>
-<p class="foot">Nur zur Veranschaulichung, keine echte Verschlüsselung.</p>
+<p class="foot">Die Animation zeigt, wie die Zustellung funktioniert.</p>
 <div class="hush">
 <article>
 <div class="pic vanish" aria-hidden="true"><p>Der Türcode ist 4471<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg></p><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<h3>Nachrichten, die verschwinden</h3><p>Du bestimmst, wann Nachrichten in einem privaten Chat verschwinden, nach einer Stunde bis zu vier Wochen. Jedes Gerät löscht dann seine Kopie.</p>
+<h3>Nachrichten, die verschwinden</h3><p>Wähle eine Dauer zwischen einer Stunde und vier Wochen. Danach verschwinden die Nachrichten aus dem Chat. Andere können weiterhin Screenshots oder gespeicherte Dateien haben.</p>
 </article>
 <article>
 <div class="pic strip" aria-hidden="true"><div><svg viewBox="0 0 240 200"><use href="#isle-camp"/></svg></div><span>📍 Ort</span><span>📷 Kamera</span><span>🕑 Datum</span></div>
@@ -244,10 +248,10 @@
 
 <section class="white" id="features">
 <div class="wrap">
-<div class="head"><h2>Alles, was Spaß macht, und nichts davon kostet extra</h2></div>
+<div class="head"><h2>Mehr als ein Gruppenchat</h2></div>
 <div class="bento">
 <article class="t-call">
-<div><h3>Zusammen im Sprachkanal</h3><p>Mit Kamera, Push-to-Talk, eigener Lautstärke für jede Person und dem Chat direkt neben dem Anruf. Du kannst den Anruf in ein eigenes Fenster verschieben oder dir über deinem Spiel anzeigen lassen, wer gerade spricht.</p></div>
+<div><h3>Zusammen im Sprachkanal</h3><p>Lass den Chat neben dem Anruf offen, passe die Lautstärke für jede Person an oder öffne den Anruf in einem eigenen Fenster. Bei langsamer Verbindung reduziert der <a href="help/#calls-data">Datensparmodus</a> die Qualität eingehender Videos. Der Ton bleibt gleich.</p></div>
 <div class="talkers" id="talkers" aria-hidden="true">
 <div class="tile on" style="--c:#4b3f8f"><svg viewBox="0 0 100 100"><path d="M22 34L18 12l20 12h24l20-12-4 22v34c0 16-12 24-28 24S22 84 22 68Z" fill="#a9a2ff"/><path d="M34 62c0-8 32-8 32 0v14c0 8-8 12-16 12s-16-4-16-12Z" fill="#e4e1ff"/><circle cx="37" cy="44" r="13" fill="#fff"/><circle cx="63" cy="44" r="13" fill="#fff"/><g class="eyes" fill="#17174d"><circle cx="39" cy="45" r="6"/><circle cx="61" cy="45" r="6"/></g><path class="beak" d="M44 54h12l-6 10Z" fill="#ffc04a"/></svg><b>Jo</b></div>
 <div class="tile" style="--c:#1f6a62"><svg viewBox="0 0 100 100"><path d="M18 92c-4-22 8-36 26-36h16c20 0 26 16 22 36Z" fill="#ffd257"/><circle cx="50" cy="38" r="26" fill="#ffd257"/><path d="M44 14c0-10 12-10 10 0Z" fill="#ffd257"/><g class="eyes" fill="#17174d"><circle cx="41" cy="33" r="4"/><circle cx="59" cy="33" r="4"/></g><path d="M34 44c8-6 24-6 32 0l-4 5H38Z" fill="#ff9a3d"/><path class="beak" d="M38 48h24l-6 6H44Z" fill="#dc7420"/></svg><b>Sam</b></div>
@@ -257,10 +261,11 @@
 </article>
 <article class="t-board">
 <h3>Ein Soundboard</h3><p>Communitys fügen eigene kurze Sounds hinzu, und du kannst dir einen als Auftrittssound aussuchen. Diese sechs kannst du wirklich abspielen.</p>
+<p>Wähle einen <a href="help/#notifications-ring">Klingelton</a> für eingehende Anrufe.</p>
 <div class="pads" id="pads"></div>
 </article>
 <article class="t-noise">
-<h3>Nur deine Stimme</h3><p>Die stärkste Stufe filtert Tastaturgeklapper, Lüfter und Straßenlärm heraus. Das passiert auf deinem eigenen Computer.</p>
+<h3>Weniger Lärm</h3><p>Probiere den Schalter aus und sieh dir an, wie die Geräuschunterdrückung Tastaturklappern und Lüfterrauschen dämpft. Die App verarbeitet den Ton auf deinem Computer.</p>
 <div class="bars" id="bars" aria-hidden="true"></div>
 <label class="flip"><input type="checkbox" id="r-noise"><i></i>Geräusche filtern</label>
 </article>
@@ -290,7 +295,7 @@
 </article>
 <article class="t-files">
 <img loading="lazy" src="../assets/files.webp" width="800" height="518" alt="Das Nachrichtenfeld in Veyra mit einem Bild, einem PDF, einem Archiv, einem Lied und einem Video, bereit zum Senden.">
-<div><h3>Dateien auf dem eigenen PC speichern</h3><p>Ein Schalter genügt, und was du teilst, wird auf deinem Computer gespeichert statt auf dem Server der Community. Ein NAS, ein S3-Bucket oder WebDAV funktionieren auch.</p><p>Du kannst den Zugriff später wieder entziehen. Wer schon eine Kopie gespeichert hat, behält sie.</p></div>
+<div><h3>Du entscheidest, wo deine Dateien liegen</h3><p>Wähle in „Mein Speicher“ einen Ordner auf deinem PC oder NAS. Lass Veyra für Downloads laufen oder kopple einen separaten Speicherknoten, der online bleibt.</p><p>Du kannst den Zugriff später entziehen. Wer bereits eine Kopie gespeichert hat, behält sie. <a href="help/#own-files-other">Mein Speicher einrichten</a></p></div>
 </article>
 <article class="t-bots">
 <h3>Bots, die du selbst schreibst</h3><p>Probiere unten einen Slash-Befehl aus. Bots können beim Tippen Vorschläge machen, Formulare öffnen und privat antworten. <a href="#bots">Öffne das Demo-Verzeichnis</a>.</p>
@@ -368,7 +373,7 @@
 <div class="langs">
 <div>
 <h3>Rattle</h3>
-<p class="size">Rund 4.850 Zeilen und weitere 4.000 Zeilen für Verträge und Beweise</p>
+<p class="size">Verträge und Beweise für 16 Regelwerke</p>
 <p>16 Regelwerke betreffen Berechtigungen, Rollen, Moderation, Sicherheit, Wortfilter, Nachrichten, Threads, Reaktionen, private Chats, Postfächer, Termine, Bots, Sprache, Dateien, Relays und das Servernetz. Der Compiler prüft unter anderem folgende Zusagen.</p>
 <ul>
 <li>Niemand kann eine Berechtigung vergeben, die er selbst nicht hat.</li>
@@ -383,9 +388,9 @@
 </div>
 <div>
 <h3>Rust</h3>
-<p class="size">Rund 390.000 Zeilen Rust ohne Kommentare und Leerzeilen</p>
-<p>Rust übernimmt alles rund um diese Regeln: die Desktop-App und ihre Oberfläche, den Server, das Netzwerk, die Datenbank, Anrufe und Verschlüsselung. Die App ist ein natives Programm, keine Webseite in einem Fenster.</p>
-<p>Die Beweise gelten für die Regeln, nicht für diesen Teil. Der Rust-Code wird mit gewöhnlichen Tests geprüft.</p>
+<p class="size">Native Desktop-App und Server</p>
+<p>Die Oberfläche, Netzwerkfunktionen, Datenbanken, Anrufe und Verschlüsselung sind in Rust geschrieben.</p>
+<p>Die Beweise gelten für die Regeln. Automatisierte Tests prüfen den umgebenden Rust-Code.</p>
 <p>Die Rattle-Engine läuft unter Linux auf 64-Bit-Prozessoren von Intel und AMD. Windows-Server und einige Linux-Versionen verwenden die Rust-Version der Regeln. Tests vergleichen beide anhand Tausender Zufallsfälle.</p>
 <p><a href="https://github.com/anthropics/rattle">Rattle auf GitHub</a></p>
 </div>
@@ -397,33 +402,41 @@
 <div class="sky" aria-hidden="true"><i></i><i></i><b></b></div>
 <div class="wrap">
 <div class="head mid">
-<h2>Die bisherige Reise</h2>
-<p>Die Entwicklung begann am 20. Dezember 2026. Scrolle nach unten und segle von der ersten Version bis heute und weiter zu dem, was noch kommt.</p>
+<h2>Neu in Veyra</h2>
+<p>Hier siehst du, was sich in der privaten Testphase getan hat und was als Nächstes ansteht. Es gibt noch keinen öffentlichen Download.</p>
 </div>
+<details class="early">
+<summary>Frühere Meilensteine · 20.–25. Dezember 2026</summary>
+<ol>
+<li><time datetime="2026-12-20">20. Dezember</time><h3>Land in Sicht</h3><p>Die erste funktionierende Version: Communitys, Kanäle und Textchat, mit in Rattle bewiesenen Regeln. Verschlüsselte private Chats folgten noch in derselben Nacht.</p></li>
+<li><time datetime="2026-12-21">21. Dezember, morgens</time><h3>Eine echte Desktop-App</h3><p>Eine native App in Rust mit Sprach- und Videoanrufen und Bildschirmübertragung, dann Threads, Foren, Umfragen, eigene Emojis und Moderation. Der Server wurde zu einem einzigen Programm mit Einrichtungsseite.</p></li>
+<li><time datetime="2026-12-21">21. Dezember, abends</time><h3>Deine Dateien, dein PC</h3><p>Dateien auf dem eigenen Computer speichern, ein Relay, das deine IP-Adresse vor Leuten verbirgt, die deine Dateien öffnen, und bessere Sprachqualität.</p></li>
+<li><time datetime="2026-12-22">22. Dezember, morgens</time><h3>Verschlüsselte Anrufe und viel Feinschliff</h3><p>Ende-zu-Ende-verschlüsselte Anrufe in privaten Chats und Gruppen. Danach animierte Emojis, Sticker, ein Design-Editor, Sounds und Vorschaubilder beim Teilen des Bildschirms.</p></li>
+<li><time datetime="2026-12-22">22. Dezember, mittags</time><h3>GIFs, ein Posteingang und vieles mehr</h3><p>GIF-Suche mit KLIPY, Antworten und Reaktionen in privaten Chats, ein Posteingang für Erwähnungen, Weiterleiten, gespeicherte Nachrichten, Wortfilter und Tastaturbedienung.</p></li>
+<li><time datetime="2026-12-22">22. Dezember, nachmittags</time><h3>Eine neue Anrufansicht</h3><p>Anrufe haben ein neues Design mit dem Chat direkt daneben. Dazu Textformatierung, Nachrichtenanfragen, Code und Dokumente direkt in der App, größerer Text, hoher Kontrast und eine aufgeräumtere Server-App.</p></li>
+<li><time datetime="2026-12-22">22. Dezember, abends</time><h3>Profile, Events und besserer Klang</h3><p>Profile mit Abzeichen, Events mit Erinnerungen, Geräuschfilter auf dem eigenen Computer, flüssigere Bildschirmübertragung, Meldungen und Lockdown, Rollen zum Selbstauswählen und zwei neue Designs.</p></li>
+<li><time datetime="2026-12-23">23. Dezember, nachts</time><h3>Schlösser, Bots und ein Soundboard</h3><p>Ende-zu-Ende-verschlüsselte Anrufe in Communitys, verschwindende Nachrichten, Fotos ohne versteckte Metadaten, Bots mit Slash-Befehlen, ein Soundboard, verschlüsselte Server-Backups und ein Installationsprogramm.</p></li>
+<li><time datetime="2026-12-23">23. Dezember, morgens</time><h3>Bühnen, zuverlässigere Chats und Hilfe</h3><p>Bühnenkanäle, Ankündigungen zum Folgen, Beitrittsanfragen, private Nachrichten, die bei einem Serverausfall einen anderen Weg finden, mehr Werkzeuge für Serverbetreiber und ein Hilfebereich auf Englisch und Deutsch.</p></li>
+<li><time datetime="2026-12-23">23. Dezember, nachmittags</time><h3>Veyra spricht Deutsch</h3><p>Die App auf Deutsch und Englisch, Rechtsklick-Menüs fast überall, ein Fenster mit allen Neuigkeiten, private Dateien, die man beim Absender erneut anfordern kann, und eigener Speicher, der über mehrere Relays erreichbar bleibt.</p></li>
+<li><time datetime="2026-12-23">23. Dezember, abends</time><h3>Zwei Chats auf einen Blick</h3><p>Zwei Chats nebeneinander, mehrere Konten auf einem PC, Server zu Hause, die Freunde auch ohne offene Ports erreichen, Serverseiten auf Deutsch, mehr Tempo in großen Communitys und ein optionaler Test verschlüsselter Textkanäle.</p></li>
+<li><time datetime="2026-12-24">24. Dezember, nachts</time><h3>Server, die sich gegenseitig helfen</h3><p>Kurznamen, um Freunde zu finden, Server, die füreinander Verbindungen weiterreichen, schnellerer Kontowechsel, eigene Tippanzeigen, Hinweise zum Start eines Events, Warnungen bei Beitrittswellen und viele neue Werkzeuge für Moderatoren.</p></li>
+<li><time datetime="2026-12-24">24. Dezember, morgens</time><h3>Übersichtlicher vom ersten Klick an</h3><p>Ein ruhigerer Einstieg, kürzere Menüs, ein Audit-Log, das genau zeigt, was geändert wurde, Kanäle ab 18, eine Prüfung für dein Konto-Backup, mehr Tempo in großen Communitys und Anrufe über Relays als frühe Option.</p></li>
+<li><time datetime="2026-12-25">25. Dezember, morgens</time><h3>Weniger Suchen in Menüs</h3><p>Durchsuche Meldungen und geplante Nachrichten, teste Filter vor dem Speichern und finde Text in Anhängen. Ein Ticket-Bot bringt Supportanfragen in eine gemeinsame Warteschlange.</p></li>
+<li><time datetime="2026-12-25">25. Dezember</time><h3>Von der Frage zum Ticket</h3><p>Live-Vorschläge für Befehle, eine Berechtigungsübersicht und ein Python-Beispiel für Bot-Entwickler. Ticket Desk bekommt Gesprächsverläufe und ein lokales Dashboard.</p><a href="#bots">Bot-Demos ausprobieren</a></li>
+<li><time datetime="2026-12-25">25. Dezember</time><h3>Bots auf mehreren Servern</h3><p>Durchsuche das öffentliche Bot-Verzeichnis eines Servers und prüfe die Rechte, bevor du einen Bot hinzufügst. Ein Ticket Desk kann jetzt mehrere unabhängige Server mit getrennten Ticketdatenbanken betreuen.</p><a href="help/#bots-share">Deinen Bot teilen</a></li>
+</ol>
+</details>
 <div class="route" id="route">
 <svg class="path" aria-hidden="true"><path class="plan"/><path class="done"/></svg>
 <svg class="ship" id="ship" aria-hidden="true"><use href="#boat"/></svg>
 <ol>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time datetime="2026-12-20">20. Dezember</time><h3>Land in Sicht</h3><p>Die erste funktionierende Version: Communitys, Kanäle und Textchat, mit in Rattle bewiesenen Regeln. Verschlüsselte private Chats folgten noch in derselben Nacht.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-21">21. Dezember, morgens</time><h3>Eine echte Desktop-App</h3><p>Eine native App in Rust mit Sprach- und Videoanrufen und Bildschirmübertragung, dann Threads, Foren, Umfragen, eigene Emojis und Moderation. Der Server wurde zu einem einzigen Programm mit Einrichtungsseite.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-21">21. Dezember, abends</time><h3>Deine Dateien, dein PC</h3><p>Dateien auf dem eigenen Computer speichern, ein Relay, das deine IP-Adresse vor Leuten verbirgt, die deine Dateien öffnen, und bessere Sprachqualität.</p></div><svg class="extra whale" aria-hidden="true"><use href="#whale"/></svg></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-22">22. Dezember, morgens</time><h3>Verschlüsselte Anrufe und viel Feinschliff</h3><p>Ende-zu-Ende-verschlüsselte Anrufe in privaten Chats und Gruppen. Danach animierte Emojis, Sticker, ein Design-Editor, Sounds und Vorschaubilder beim Teilen des Bildschirms.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-22">22. Dezember, mittags</time><h3>GIFs, ein Posteingang und vieles mehr</h3><p>GIF-Suche mit KLIPY, Antworten und Reaktionen in privaten Chats, ein Posteingang für Erwähnungen, Weiterleiten, gespeicherte Nachrichten, Wortfilter und Tastaturbedienung.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-22">22. Dezember, nachmittags</time><h3>Eine neue Anrufansicht</h3><p>Anrufe haben ein neues Design mit dem Chat direkt daneben. Dazu Textformatierung, Nachrichtenanfragen, Code und Dokumente direkt in der App, größerer Text, hoher Kontrast und eine aufgeräumtere Server-App.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-stage"/></svg><div class="card"><time datetime="2026-12-22">22. Dezember, abends</time><h3>Profile, Events und besserer Klang</h3><p>Profile mit Abzeichen, Events mit Erinnerungen, Geräuschfilter auf dem eigenen Computer, flüssigere Bildschirmübertragung, Meldungen und Lockdown, Rollen zum Selbstauswählen und zwei neue Designs.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, nachts</time><h3>Schlösser, Bots und ein Soundboard</h3><p>Ende-zu-Ende-verschlüsselte Anrufe in Communitys, verschwindende Nachrichten, Fotos ohne versteckte Metadaten, Bots mit Slash-Befehlen, ein Soundboard, verschlüsselte Server-Backups und ein Installationsprogramm.</p></div><svg class="extra whale" aria-hidden="true"><use href="#whale"/></svg></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, morgens</time><h3>Bühnen, zuverlässigere Chats und Hilfe</h3><p>Bühnenkanäle, Ankündigungen zum Folgen, Beitrittsanfragen, private Nachrichten, die bei einem Serverausfall einen anderen Weg finden, mehr Werkzeuge für Serverbetreiber und ein Hilfebereich auf Englisch und Deutsch.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-family"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, nachmittags</time><h3>Veyra spricht Deutsch</h3><p>Die App auf Deutsch und Englisch, Rechtsklick-Menüs fast überall, ein Fenster mit allen Neuigkeiten, private Dateien, die man beim Absender erneut anfordern kann, und eigener Speicher, der über mehrere Relays erreichbar bleibt.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-23">23. Dezember, abends</time><h3>Zwei Chats auf einen Blick</h3><p>Zwei Chats nebeneinander, mehrere Konten auf einem PC, Server zu Hause, die Freunde auch ohne offene Ports erreichen, Serverseiten auf Deutsch, mehr Tempo in großen Communitys und ein optionaler Test verschlüsselter Textkanäle.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-24">24. Dezember, nachts</time><h3>Server, die sich gegenseitig helfen</h3><p>Kurznamen, um Freunde zu finden, Server, die füreinander Verbindungen weiterreichen, schnellerer Kontowechsel, eigene Tippanzeigen, Hinweise zum Start eines Events, Warnungen bei Beitrittswellen und viele neue Werkzeuge für Moderatoren.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-24">24. Dezember, morgens</time><h3>Übersichtlicher vom ersten Klick an</h3><p>Ein ruhigerer Einstieg, kürzere Menüs, ein Audit-Log, das genau zeigt, was geändert wurde, Kanäle ab 18, eine Prüfung für dein Konto-Backup, mehr Tempo in großen Communitys und Anrufe über Relays als frühe Option.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-25">25. Dezember, morgens</time><h3>Weniger Suchen in Menüs</h3><p>Durchsuche Meldungen und geplante Nachrichten, teste Filter vor dem Speichern und finde Text in Anhängen. Ein Ticket-Bot bringt Supportanfragen in eine gemeinsame Warteschlange.</p></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-25">25. Dezember</time><h3>Von der Frage zum Ticket</h3><p>Live-Vorschläge für Befehle, eine Berechtigungsübersicht und ein Python-Beispiel für Bot-Entwickler. Ticket Desk bekommt Gesprächsverläufe und ein lokales Dashboard.</p><a href="#bots">Bot-Demos ausprobieren</a></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time datetime="2026-12-25">25. Dezember</time><h3>Bots auf mehreren Servern</h3><p>Durchsuche das öffentliche Bot-Verzeichnis eines Servers und prüfe die Rechte, bevor du einen Bot hinzufügst. Ein Ticket Desk kann jetzt mehrere unabhängige Server mit getrennten Ticketdatenbanken betreuen.</p><a href="help/#bots-share">Deinen Bot teilen</a></div></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Tests und Feinschliff</h3><ul><li>Die neuesten Funktionen unter Windows und Linux testen</li><li>Installation, Entfernung und erneute Verbindung von Bots über mehrere Server testen</li><li>Die optionale Verschlüsselung für Textkanäle testen</li><li>Anrufe über Relays testen</li></ul></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Als Nächstes in Sicht</time><h3>Private Chats ohne gemeinsamen Server</h3><p>Freunde sollen sich weiter schreiben können, wenn ihr einziger gemeinsamer Server aus ist. Andere Server geben die Nachrichten dann weiter, ohne sie lesen zu können.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-26">26. Dezember</time><h3>Dein Profil auf deinen Geräten</h3><p>Dein Gerät oder „Mein Speicher“ kann dein persönliches Profilbild und Banner über ein Relay bereitstellen. Aktualisierte Community-Server leiten das Bild weiter, ohne es dauerhaft zu speichern.</p><a href="help/#profile-pictures">Was offline sichtbar bleibt</a></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-27">27. Dezember</time><h3>Warum ist eine Datei offline?</h3><p>„Mein Speicher“ hilft dir, Ordner zu prüfen, Laufwerke wieder zu verbinden und die Erreichbarkeit deiner Dateien zu kontrollieren. Für Windows und Linux gibt es dieselbe private Serververwaltung.</p><a href="help/#own-files">Speicher prüfen</a></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-28">28. Dezember</time><h3>Unterbrochene Exporte fortsetzen</h3><p>Verbinde dieselbe NAS-Freigabe erneut und starte den Export im ursprünglichen Ordner. Veyra zählt wiederverwendete Dateien und listet fehlende Anhänge auf. Unter Windows kannst du auch den Speicherverbrauch nach einem Anruf oder einer Bildschirmfreigabe prüfen.</p><a href="help/#your-data-export">Export fortsetzen</a> · <a href="help/#calls-memory">Speicherverbrauch prüfen</a></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Was wir gerade testen</h3><ul><li>Speicherverbrauch nach mehreren Anrufen und Bildschirmfreigaben unter Windows</li><li>Große Exporte bei Verbindungsabbruch zum Netzlaufwerk</li><li>Tastaturbedienung und Anzeigeskalierung</li><li>Klingeltöne und Ruhezeiten auf zwei Geräten</li></ul></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Als Nächstes in Sicht</time><h3>Mit Freunden in Kontakt bleiben</h3><p>Wir möchten, dass Freunde auch dann weiterschreiben können, wenn ihr einziger gemeinsamer Server ausfällt. Wir untersuchen, wie andere Server diese verschlüsselten Nachrichten zustellen könnten.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Weiter draußen</time><h3>Verschlüsselung für jeden Kanal</h3><p>Textkanäle, die von Anfang an verschlüsselt sind, sobald jemand außerhalb des Projekts die Verschlüsselung geprüft hat, und die App in weiteren Sprachen.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>Der Hafen</time><h3>Ein erster öffentlicher Download</h3><p>Das Installationsprogramm und signierte Updates sind fertig. Einen Termin für die Veröffentlichung gibt es noch nicht.</p></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>Der Hafen</time><h3>Ein erster öffentlicher Download</h3><p>Veyra ist noch in der privaten Testphase. Einen Termin für die öffentliche Version gibt es noch nicht.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Jenseits der Karte</time><h3>Mac und Handys</h3><p>macOS ist noch nicht getestet. Handy-Apps sind denkbar, aber noch nicht beschlossen.</p></div></li>
 </ol>
 </div>
@@ -432,8 +445,8 @@
 
 <section class="shore">
 <div class="wrap">
-<h2>Noch ganz am Anfang</h2>
-<p>Veyra ist experimentell. Niemand außerhalb des Projekts hat die Sicherheit geprüft, nutze es also noch nicht für vertrauliche Dinge. App und Server laufen unter Windows und Linux, und der Quellcode ist noch nicht öffentlich.</p>
+<h2>Veyra ausprobieren?</h2>
+<p>Probiere die <a href="#app">Chat-Demo</a> aus oder lies die <a href="help/">Anleitungen</a>. Die Versionen für Windows und Linux sowie der Quellcode sind noch privat. Die Sicherheit von Veyra wurde bisher nicht unabhängig geprüft. Vermeide beim Testen vertrauliche Gespräche.</p>
 </div>
 <div class="sea" aria-hidden="true"><i class="wave w1"></i><i class="wave w2"></i><i class="wave w3"></i></div>
 </section>

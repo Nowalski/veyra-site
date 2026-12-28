@@ -51,7 +51,13 @@ function show() {
   if (shown !== null || q === document.activeElement) $('#content').focus({ preventScroll: true });
   shown = page;
 }
-addEventListener('hashchange', () => document.startViewTransition && !calm.matches ? document.startViewTransition(show) : show());
+addEventListener('hashchange', () => {
+  if (!document.startViewTransition || calm.matches) return show();
+  // A second link can skip the animation. The browser still runs show().
+  document.startViewTransition(show).ready.catch(error => {
+    if (error.name !== 'AbortError') throw error;
+  });
+});
 // "Help" goes to the front page without loading everything again.
 document.addEventListener('click', e => { const a = e.target.closest('a[href="./"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); if (location.hash) { history.pushState(null, '', location.pathname); } show(); });
 addEventListener('popstate', () => { if (!location.hash) show(); });

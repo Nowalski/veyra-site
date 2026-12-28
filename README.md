@@ -12,12 +12,12 @@ It lists every text that has no German version yet and writes nothing until `too
 
 ## Moving the roadmap along
 
-The stops are the list items in `#route` in `index.html`. When something ships, move it out of the stop with `id="now"` into a new dated stop above it. The boat stops at `id="now"` by itself, and stops after it have `class="next"`.
+Keep the latest dated stops visible and move older cards into the expandable history in `.early`. The visible stops are the list items in `#route` in `index.html`. When something ships, move it out of the stop with `id="now"` into a new dated stop above it. The boat stops at `id="now"` by itself, and stops after it have `class="next"`.
 
 ## What to update after each round of work
 
 - The roadmap, as above.
-- The line counts and the number of rule sets in `#code`. The Rust count leaves out third-party code.
+- The supported engines and number of rule sets in `#code`.
 - The feature tiles in `#features`, and the three questions in `rules` in `site.js` if one of those rules changes.
 - The notes on what is and isn't encrypted in `#private`.
 
@@ -32,11 +32,15 @@ Everything that moves has to stop with the pause button and with reduced motion,
 - `data-keys` holds other words people may search for.
 - The names in bold are the labels in the app, in both languages. Check them when the app changes, and update the version date in the footer.
 
-Fonts: Gabarito and Inter, both under the SIL Open Font License (see `assets/`).
+## Artwork
+
+The coast and campsite are drawn in `assets/coast.svg` and `assets/camp.svg`. When the demo changes, refresh the 1200 × 630 link previews in `assets/share.png` and `assets/share-de.png`. Check the logo, headline and conversation in each language.
+
+Gabarito and Inter are both under the SIL Open Font License (see `assets/`).
 
 ## Checking a change
 
-After generating the German pages, run `python3 tools/check.py` to check local links, article order, duplicate IDs and matching English and German anchors. Run `node --check site.js` and `node --check help/help.js` for script syntax.
+After generating the German pages, run `python3 tools/check.py` to check local links, language-specific social cards, article order, duplicate IDs and matching English and German anchors. Run `node --check site.js` and `node --check help/help.js` for script syntax.
 
 Try the homepage at phone and desktop widths in both languages. In the example chat, start a draft, switch channels, and return to check it. Send a message, immediately select another channel, then verify the delayed reply and unread count belong to the original one. Try the channel selector on a narrow screen. In the bot directory, search for a missing name and then for Ticket Desk. Check that Back keeps the query. Guide requests one permission and Ticket Desk requests two.
 
