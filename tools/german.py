@@ -110,7 +110,7 @@ def move(html, path):
         html = html.replace('<script src="help.js">', '<script src="words.js"></script>\n<script src="../../help/help.js">')
         html = html.replace('veyra-site/help/">', 'veyra-site/de/help/">', 1)
     else:
-        for name in ('style.css', 'chapters.css', 'twilight.css', 'atmosphere.js', 'twilight.js'):
+        for name in ('style.css', 'chapters.css', 'twilight.css', 'atmosphere.js', 'showcase.js', 'twilight.js'):
             html = html.replace(f'"{name}"', f'"../{name}"')
         html = html.replace('<script src="site.js">', '<script src="words.js"></script>\n<script src="../site.js">')
         html = html.replace('property="og:url" content="https://nowalski.github.io/veyra-site/"', 'property="og:url" content="https://nowalski.github.io/veyra-site/de/"')
@@ -131,6 +131,8 @@ def main():
         files[target] = in_order(move(translator.page(marked), source))
     for source, target in SCRIPTS.items():
         script = (ROOT / source).read_text('utf-8')
+        if source == 'site.js':
+            script += '\n' + (ROOT / 'showcase.js').read_text('utf-8')
         found = [re.sub(r'\\(.)', r'\1', m) for m in re.findall(r"\bt\('((?:[^'\\]|\\.)*)'", script)]
         words = {english: translator.text(english) for english in dict.fromkeys(found)}
         files[target] = '// Written by tools/german.py.\nwindow.words = ' + json.dumps(words, ensure_ascii=False, indent=1) + ';\n'

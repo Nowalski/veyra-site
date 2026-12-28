@@ -2,11 +2,15 @@
 (() => {
   const root = document.documentElement;
   const hero = document.querySelector('.hero');
-  const art = document.getElementById('panorama');
+  const art = document.getElementById('orbit');
   const canvas = document.getElementById('starlight');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const still = () => reduced.matches || root.classList.contains('still');
   const reveals = new Set();
+  function track(animation) {
+    reveals.add(animation);
+    animation.oncancel = animation.onfinish = () => reveals.delete(animation);
+  }
   const entering = new IntersectionObserver(entries => {
     for (const {target, isIntersecting} of entries) {
       if (!isIntersecting) continue;
@@ -17,12 +21,21 @@
       const reveal = target.animate(
         [{opacity:.28, transform:'translateY(31px)'}, {opacity:1, transform:'none'}],
         {duration:680, delay:order * 55, easing:'cubic-bezier(.17,.83,.28,1)', fill:'backwards'});
-      reveals.add(reveal);
-      reveal.oncancel = reveal.onfinish = () => reveals.delete(reveal);
+      track(reveal);
       target.addEventListener('focusin', () => reveal.cancel(), {once:true});
     }
   }, {rootMargin:'0px 0px 45px'});
   if (Element.prototype.animate) {
+    const ripple = hero.querySelector('.ripple');
+    let wave;
+    new MutationObserver(() => {
+      wave?.cancel();
+      if (still() || hero.getBoundingClientRect().bottom <= 0) return;
+      wave = ripple.animate(
+        [{opacity:.52,transform:'scale(.65)'}, {opacity:0,transform:'scale(1.22)'}],
+        {duration:920, easing:'ease-out'});
+      track(wave);
+    }).observe(hero, {attributes:true, attributeFilter:['data-world']});
     document.querySelectorAll('#demo > div,section .head,.bento article,.hush article,.isles li,.build,.bot-copy,.bot-demo,.judge,.langs,.route .card,.shore .wrap')
       .forEach(node => entering.observe(node));
   }
@@ -92,21 +105,6 @@
       ctx.lineTo(tx,ty);
       ctx.stroke();
     },
-    v_beacon(x,y,length,slope,alpha) {
-      if (alpha < .005) return;
-      const end = x+length, center = y+slope*length, spread = length*.11;
-      const grad = ctx.createLinearGradient(x,y,end,center);
-      grad.addColorStop(0,'#fff0a9');
-      grad.addColorStop(.4,'#ffdda8bb');
-      grad.addColorStop(1,'#ffeeb300');
-      ctx.globalAlpha = alpha;
-      ctx.fillStyle = grad;
-      ctx.beginPath();
-      ctx.moveTo(x,y);
-      ctx.lineTo(end,center+spread);
-      ctx.lineTo(end,center-spread);
-      ctx.fill();
-    },
     v_fold(x,y,size,angle,alpha) {
       ctx.save();
       ctx.globalAlpha = alpha;
@@ -135,22 +133,6 @@
       ctx.fill();
       ctx.restore();
     },
-    v_flight(x,y,r,tilt,flap) {
-      ctx.save();
-      ctx.translate(x,y);
-      ctx.rotate(tilt);
-      ctx.scale(r,r);
-      ctx.globalAlpha = .89;
-      ctx.fillStyle = '#33245f';
-      ctx.beginPath();
-      ctx.moveTo(-1,-.42*flap);
-      ctx.quadraticCurveTo(-.43,-.23,0,0);
-      ctx.quadraticCurveTo(.49,-.4,.92,-.6*flap);
-      ctx.quadraticCurveTo(.28,-.22,0,.19);
-      ctx.quadraticCurveTo(-.3,-.03,-1,-.42*flap);
-      ctx.fill();
-      ctx.restore();
-    }
   };
 
   async function init() {
@@ -159,24 +141,27 @@
     let bytes;
     if (inline) bytes = Uint8Array.from(atob(inline.textContent), c => c.charCodeAt(0));
     else {
-      const response = await fetch(new URL('sky.wasm', art.src));
+      const response = await fetch(new URL('sky.wasm', art.querySelector('img').src));
       if (!response.ok) throw new Error('Sky module missing');
       bytes = await response.arrayBuffer();
     }
     const {instance:{exports:scene}} = await WebAssembly.instantiate(bytes, {env});
     scene.__wasm_call_ctors?.();
-    let width, height, offset, artHeight, clock = 0;
+    let width, height, left, top, size, clock = 0;
     let pointerX = -1000, pointerY = -1000, hitX = 0, hitY = 0, hitTime = -10;
     let visible = false, frame = 0, previous;
     function draw() {
       ctx.clearRect(0,0,width,height);
-      scene.v_frame(clock,width,height,offset,artHeight,pointerX,pointerY,hitX,hitY,clock-hitTime);
+      scene.v_frame(clock,width,height,left,size,pointerX,pointerY,hitX,hitY,clock-hitTime,top);
     }
     function resize() {
       width=hero.clientWidth;
       height=hero.clientHeight;
-      offset=art.offsetTop;
-      artHeight=art.offsetHeight;
+      if (!width || !height) return;
+      const bounds = hero.getBoundingClientRect(), island = art.getBoundingClientRect();
+      left = island.left - bounds.left;
+      top = island.top - bounds.top;
+      size = island.width;
       const scale = Math.min(devicePixelRatio || 1, 2, Math.sqrt(2800000 / (width*height)));
       canvas.width = Math.round(width*scale);
       canvas.height = Math.round(height*scale);
@@ -220,6 +205,8 @@
     const observer = new ResizeObserver(resize);
     observer.observe(hero);
     observer.observe(art);
+    document.fonts?.ready.then(resize);
+    window.addEventListener('resize',resize,{passive:true});
     document.addEventListener('visibilitychange',sync);
     reduced.addEventListener('change',sync);
     resize();

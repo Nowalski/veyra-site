@@ -13,20 +13,20 @@
 <meta property="og:image" content="https://nowalski.github.io/veyra-site/assets/share-de.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Veyras Einladungen zum Chat und zum Sprachkanal über zwei schwebenden Inseln in der Dämmerung">
+<meta property="og:image:alt" content="Die Sternwarte der Nachteulen schwebt in Veyras Sternenhimmel">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070f36">
 <link rel="alternate" hreflang="en" href="https://nowalski.github.io/veyra-site/">
 <link rel="alternate" hreflang="de" href="https://nowalski.github.io/veyra-site/de/">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="../assets/archipelago.png" media="(min-width:681px)">
-<link rel="preload" as="image" href="../assets/archipelago-tall.png" media="(max-width:680px)">
+<link rel="preload" href="../assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="../assets/observatory.webp">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../twilight.css">
 <link rel="stylesheet" href="../chapters.css">
 <noscript><style>
-.scene,#try,#lamp,.visitors,.demo-copy,.sky-tools,#still{display:none!important}
+.scene,#try,#lamp,.destinations,.visitors,.demo-copy,.sky-tools,#still{display:none!important}
 @media(max-width:1050px){
   .bar{position:absolute;flex-wrap:wrap;gap:8px}
   .bar .tongue{margin-left:auto}
@@ -134,23 +134,37 @@
 
 <header class="hero" id="top">
 <div id="horizon" aria-hidden="true"></div>
-<div class="vista" aria-hidden="true">
-<picture>
-<source srcset="../assets/archipelago-tall.png" media="(max-width:680px)" width="1024" height="1536">
-<img id="panorama" src="../assets/archipelago.png" width="1672" height="941" fetchpriority="high" alt="">
-</picture>
-<div class="dusk"></div>
-<canvas id="starlight"></canvas>
-</div>
+<div class="vista" aria-hidden="true"></div>
+<canvas id="starlight" aria-hidden="true"></canvas>
 <div class="intro">
 <a class="news" href="#roadmap"><span>Private Testphase</span> Neuigkeiten</a>
-<h1>Dein Chat.<br><span>Dein Server.</span></h1>
-<p>Chat, Anrufe und Bildschirmfreigabe auf deinem Server. Eine App für alle deine Communitys.</p>
+<h1>Eine Welt<br><em>für dich.</em></h1>
+<p>Chat, Anrufe und Bildschirmfreigabe auf deinem eigenen Server. Hoste deine Community auf Windows oder Linux und besuche andere in derselben App.</p>
 <div class="cta">
 <a class="btn primary" href="#demo" id="try"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3.6A1.6 1.6 0 0 1 6.5 2.2L17 8.6a1.6 1.6 0 0 1 0 2.8L6.5 17.8A1.6 1.6 0 0 1 4 16.4Z"/></svg>Demo starten</a>
 <a class="btn secondary" href="#servers">So geht’s<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
 </div>
 </div>
+<div class="atlas">
+<div id="orbit">
+<svg class="track" aria-hidden="true" viewBox="0 0 1000 1000" fill="none">
+<g transform="rotate(-14 500 505)" stroke="#c9c9ff">
+<ellipse cx="500" cy="505" rx="535" ry="240" stroke-opacity=".42" stroke-width="1.4"/>
+<ellipse cx="500" cy="505" rx="559" ry="253" stroke-opacity=".20" stroke-width="1.5" stroke-dasharray="3 11"/>
+<circle cx="42" cy="381" r="5" fill="#aaaaff"/>
+</g>
+</svg>
+<div class="satellite" aria-hidden="true">
+<img width="1254" height="1254" src="../assets/observatory.webp" alt="" fetchpriority="high" class="land active">
+<img width="1254" height="1254" src="../assets/rowing.webp" alt="" fetchpriority="low" class="land">
+<img width="1254" height="1254" src="../assets/garden.webp" alt="" fetchpriority="low" class="land">
+</div>
+<svg class="track front" aria-hidden="true" viewBox="0 0 1000 1000" fill="none">
+<circle class="ripple" cx="500" cy="500" r="470" stroke-width="2"/>
+<path d="M-35 505A535 240 0 0 0 1035 505" transform="rotate(-14 500 505)" stroke="#e0e0ff" stroke-opacity=".35" stroke-width="1.6"/>
+<g fill="#ffe09b"><path id="gleam" d="M0-29Q1 0 21 0Q0 1 0 29Q-1 0-21 0Q0-1 0-29" transform="translate(65 248)"/><use href="#gleam" transform="translate(70 100) scale(.55)"/></g>
+<path fill="#d7daff" d="M906 798q0 24 18 24q-18 0-18 24q0-24-18-24q18 0 18-24"/>
+</svg>
 <div class="visitors">
 <button type="button" class="ping message-ping" data-mode="chat" aria-label="Chat-Demo ausprobieren">
 <span class="faces" aria-hidden="true"></span><span class="snippet"><b>Mika</b><span>Lust auf einen Anruf?</span></span>
@@ -159,6 +173,13 @@
 <span class="faces" aria-hidden="true"></span><span class="snippet"><b>Lounge</b><span>Im Anruf</span></span>
 <span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
 </button>
+</div>
+</div>
+<div class="destinations" role="group" aria-label="Demo-Community wählen">
+<button type="button" class="previous" aria-label="Vorherige Community"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
+<div class="destination"><span class="destination-name" aria-live="polite" aria-atomic="true">Nachteulen</span><div class="points" aria-hidden="true"><i></i><i></i><i></i></div></div>
+<button type="button" class="next-world" aria-label="Nächste Community"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
+</div>
 </div>
 <div class="sky-tools">
 <button id="ambience" type="button" aria-pressed="false" hidden><span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Ton aus</span></button>
@@ -170,7 +191,8 @@
 <main id="main">
 <section id="demo">
 <div class="demo-copy">
-<h2>Lerne die Nachteulen kennen</h2>
+<div class="demo-label" aria-hidden="true"><img src="../assets/observatory.webp" width="58" height="58" alt=""><span>Nachteulen</span></div>
+<h2>Sag <em>Hallo.</em></h2>
 <p>Schreib eine Nachricht, tritt einem Sprachkanal bei oder lass den Bot würfeln. Diese Demo läuft in deinem Browser.</p>
 <div class="demo-actions">
 <button type="button" data-mode="chat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16a1 1 0 0 1 1 1v12H9l-6 4V5a1 1 0 0 1 1-1ZM8 9h8m-8 4h5"/></svg>Nachricht schreiben</button>
@@ -261,7 +283,7 @@
 <section class="deep" id="private">
 <div class="wrap">
 <div class="head">
-<h2>Private Chats bleiben unter euch</h2>
+<h2>Private Chats bleiben <em>unter euch</em></h2>
 <p>Veyra verschlüsselt Direktnachrichten, private Gruppenchats, die zugehörigen Dateien und Anrufe von Ende zu Ende. Die Schlüssel liegen auf euren Geräten. Fällt ein Server aus, kann eine Direktnachricht über einen anderen gemeinsamen Server laufen.</p>
 </div>
 <div class="post">
@@ -291,7 +313,7 @@
 
 <section class="white" id="features">
 <div class="wrap">
-<div class="head"><h2>Mehr als ein Gruppenchat</h2></div>
+<div class="head"><h2>Mehr als ein <em>Gruppenchat</em></h2></div>
 <div class="bento">
 <article class="t-call">
 <div><h3>Zusammen im Sprachkanal</h3><p>Lass den Chat neben dem Anruf offen, passe die Lautstärke für jede Person an oder öffne den Anruf in einem eigenen Fenster. Bei langsamer Verbindung reduziert der <a href="help/#calls-data">Datensparmodus</a> die Qualität eingehender Videos. Der Ton bleibt gleich.</p></div>
@@ -487,11 +509,18 @@
 </section>
 
 <section class="shore">
+<picture aria-hidden="true">
+<source media="(max-width:680px)" srcset="../assets/archipelago-tall.webp" width="1024" height="1536">
+<img src="../assets/archipelago.webp" loading="lazy" decoding="async" width="1672" height="941" alt="">
+</picture>
 <div class="wrap">
-<h2>Veyra ausprobieren?</h2>
-<p>Probiere die <a href="#app">Chat-Demo</a> aus oder lies die <a href="help/">Anleitungen</a>. Die Versionen für Windows und Linux sowie der Quellcode sind noch privat. Die Sicherheit von Veyra wurde bisher nicht unabhängig geprüft. Vermeide beim Testen vertrauliche Gespräche.</p>
+<h2>Lust auf <em>Veyra?</em></h2>
+<p>Die Versionen für Windows und Linux sowie der Quellcode sind noch privat. Die Sicherheit von Veyra wurde bisher nicht unabhängig geprüft. Vermeide beim Testen vertrauliche Gespräche.</p>
+<div class="cta">
+<a class="btn primary" href="#app">Demo starten</a>
+<a class="btn secondary" href="help/">Anleitungen</a>
 </div>
-<div class="sea" aria-hidden="true"><i class="wave w1"></i><i class="wave w2"></i><i class="wave w3"></i></div>
+</div>
 </section>
 </main>
 <footer>
@@ -505,6 +534,7 @@
 <script src="../atmosphere.js"></script>
 <script src="words.js"></script>
 <script src="../site.js"></script>
+<script src="../showcase.js"></script>
 <script src="../twilight.js"></script>
 </body>
 </html>

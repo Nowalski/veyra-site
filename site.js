@@ -138,6 +138,7 @@ function show(i, channel = places[i].active) {
     box.value = places[i].rooms[channel].draft;
   }
   here = i;
+  selectIsland(i);
   const p = places[i], room = p.rooms[channel];
   p.active = channel;
   room.unread = 0;
@@ -199,9 +200,58 @@ $('#rail').append(...places.map((p, i) => {
   b.style.setProperty('--c', p.color);
   return b;
 }));
+// Both the orbit controls and the app rail change the same community. Only show()
+// touches drafts, active channels and unread counts.
+const hero = $('.hero'), orbit = $('#orbit');
+const islands = $$('.land'), points = $$('.points i');
+const invitations = [
+  ['Mika', t('Camping this weekend?')],
+  ['Ben', t('Boat two is back in the water')],
+  ['Leo', t('found the old photos from the lake')],
+];
+function selectIsland(i) {
+  if (hero.dataset.world === String(i)) return;
+  hero.dataset.world = i;
+  islands.forEach((image, k) => {
+    image.classList.toggle('active', k === i);
+    points[k].classList.toggle('active', k === i);
+  });
+  $('.destination-name').textContent = places[i].name;
+  $('.demo-label span').textContent = places[i].name;
+  $('.demo-label img').src = islands[i].src;
+  const [sender, message] = invitations[i];
+  $('.message-ping .faces').replaceChildren(face(sender));
+  $('.message-ping b').textContent = sender;
+  $('.message-ping .snippet span').textContent = message;
+  const voice = places[i].voice;
+  $('.call-ping .faces').replaceChildren(...voice.map(who => face(who)));
+  $('.call-ping .snippet span').textContent = voice.length ? t('In voice') : t('Join voice');
+  window.veyraAmbience?.select(i);
+}
+function changeIsland(step) {
+  show((here + step + places.length) % places.length);
+}
+$('.previous').onclick = () => changeIsland(-1);
+$('.next-world').onclick = () => changeIsland(1);
+$('.destinations').addEventListener('keydown', e => {
+  if (!['ArrowLeft','ArrowRight'].includes(e.key) || e.altKey || e.ctrlKey || e.metaKey) return;
+  e.preventDefault();
+  changeIsland(e.key === 'ArrowRight' ? 1 : -1);
+});
+let swipe;
+orbit.addEventListener('pointerdown', e => {
+  if (!e.isPrimary || e.pointerType === 'mouse' || e.target.closest('button')) return;
+  swipe = {id:e.pointerId, x:e.clientX, y:e.clientY};
+  orbit.setPointerCapture(e.pointerId);
+});
+orbit.addEventListener('pointercancel', () => { swipe = null; });
+orbit.addEventListener('pointerup', e => {
+  if (swipe?.id !== e.pointerId) return;
+  const dx = e.clientX - swipe.x, dy = e.clientY - swipe.y;
+  swipe = null;
+  if (Math.abs(dx) > Math.max(42, Math.abs(dy)*1.4)) changeIsland(dx < 0 ? 1 : -1);
+});
 show(0);
-$('.message-ping .faces').append(face('Mika'));
-$('.call-ping .faces').append(face('Jo'), face('Sam'));
 
 function tryDemo(mode) {
   if (mode === 'voice') {
@@ -219,7 +269,10 @@ $('#try').onclick = event => {
   event.preventDefault();
   tryDemo('chat');
 };
-for (const button of $$('[data-mode]')) button.onclick = () => tryDemo(button.dataset.mode);
+for (const button of $$('[data-mode]')) button.onclick = () => {
+  if (button.matches('.message-ping')) show(here, 0);
+  tryDemo(button.dataset.mode);
+};
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const answers = [t('ha, welcome aboard'), t('good point'), t('writing that on the wall'), t('someone pin this'), t('agreed!')];
@@ -350,7 +403,7 @@ nav.addEventListener('keydown', e => {
 });
 const links = $$('.bar li a');
 const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.hash === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50%' });
-$$('header[id],section[id]').forEach(x => spy.observe(x));
+$$('header[id],section[id],.shore').forEach(x => spy.observe(x));
 
 /* ---------- islands you can switch off ---------- */
 const isles = $$('#isles li'), cables = $$('.cables path');
@@ -687,7 +740,7 @@ function draw() {
 // The same speed on every screen, however many frames it draws.
 let last = 0;
 function sail(now) { const gone = Math.min(now - last, 200); last = now; at += (goal - at) * (paused ? 1 : 1 - .88 ** (Math.max(gone, 1) / 16.7)); draw(); if (Math.abs(goal - at) > .5) requestAnimationFrame(sail); else moving = false; }
-addEventListener('scroll', () => { steer(); if (!moving) { moving = true; requestAnimationFrame(sail); } }, { passive: true });
+addEventListener('scroll', () => { if (!total) return; steer(); if (!moving) { moving = true; requestAnimationFrame(sail); } }, { passive: true });
 $('.early').addEventListener('toggle', chart);
 const resized = new ResizeObserver(chart); resized.observe(route);
 

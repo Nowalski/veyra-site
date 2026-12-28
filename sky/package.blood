@@ -5,7 +5,7 @@ Package {
     caps: [],
     test_caps: [],
     ffi: Ffi {
-        symbols: ["v_frame", "v_light", "v_stroke", "v_beacon", "v_flight", "v_fold"],
+        symbols: ["v_frame", "v_light", "v_stroke", "v_fold"],
         common: Link { ld_flags: ["--allow-undefined"] },
     },
 }

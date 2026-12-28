@@ -1,18 +1,18 @@
-# Veyra website · Blood experiment
+# Veyra website
 
-This branch adds an interactive twilight sky to the Veyra homepage. The English and German pages still run on static hosting, including GitHub Pages. Publishing to `main` updates the public site.
+The [English](https://nowalski.github.io/veyra-site/) and [German](https://nowalski.github.io/veyra-site/de/) pages run on GitHub Pages. Publishing to `main` updates the public site and its [help center](https://nowalski.github.io/veyra-site/help/).
 
 ## Try it locally
 
 Run `python3 -m http.server 8080 --bind 127.0.0.1` from this directory and visit [localhost:8080](http://127.0.0.1:8080/). The compiled sky ships in `assets/sky.wasm`. No compiler or package install is needed to view it.
 
-Move your pointer to form constellations, tap the sky for sparks or select one of the floating chat and voice invitations. On smaller screens, **Try the demo** leads to the same controls. Sound starts off. **Sound off** switches on the locally generated waves and chimes. The pause button controls visual motion, independently of the sound.
+Move your pointer to form constellations, tap the sky for sparks or select one of the floating chat and voice invitations. Use the arrows beneath the island or swipe across it to switch communities. Each has its own chat history, voice room and soundscape. Select **Sound off** to turn on locally synthesized audio. The pause button controls visual motion, independently of the sound.
 
 For a copy that opens from disk, run `python3 tools/portable.py ../Veyra-Blood.zip`. Extract the archive and open `index.html`. The exporter embeds the Wasm module and fonts and rewrites directory links for local browsing.
 
 ## Change the sky
 
-[Blood](https://github.com/anomalyco/blood) drives the animation. The frame function in [sky/main.blood](sky/main.blood) computes the lights, beam, flock, paper plane, pointer connections and tap effects. [twilight.js](twilight.js) supplies five Canvas 2D primitives, passes in the rendered illustration bounds and pauses the frame loop offscreen or in hidden tabs. Reduced motion keeps the scene still. If Wasm is unavailable, the artwork, page and demos continue to work. [atmosphere.js](atmosphere.js) handles optional Web Audio separately.
+[Blood](https://github.com/anomalyco/blood) drives the animation. The frame function in [sky/main.blood](sky/main.blood) computes the stars, meteors, orbital flight, pointer connections and tap effects. [twilight.js](twilight.js) supplies three Canvas 2D primitives, passes in the rendered illustration bounds and pauses the frame loop offscreen or in hidden tabs. Reduced motion keeps the scene still. If Wasm is unavailable, the artwork, page and demos continue to work. [atmosphere.js](atmosphere.js) handles optional Web Audio separately.
 
 To change this code, use Blood 0.0.26 with Clang and wasm-ld (tested with LLVM 19). Follow the [Blood skill](https://github.com/anomalyco/blood/blob/main/skills/blood/SKILL.md) for setup. If needed, set `BLOOD_CC` and `BLOOD_WASM_LD` to the compiler and linker paths. From the site root, run
 
@@ -26,7 +26,7 @@ cd ..
 node sky/smoke.mjs
 ```
 
-The VM tests exercise the calculations. The Node smoke test checks the actual browser module, including its imports, finite coordinates, beam alignment in both layouts, pointer lines and tap burst. Keep the emitted Wasm and Blood source together in the same change. The linker allows unresolved symbols for the five host functions, so check the import list before shipping.
+The VM tests exercise the calculations. The Node smoke test checks the actual browser module, including its imports, finite coordinates, orbit alignment in both layouts, pointer lines and tap burst. Keep the emitted Wasm and Blood source together in the same change. The linker allows unresolved symbols for the three host functions, so check the import list before shipping.
 
 ## German
 
@@ -60,14 +60,16 @@ Everything that moves has to stop with the pause button and with reduced motion,
 
 ## Artwork
 
-The original AI-generated landscape and portrait illustrations are `assets/archipelago.png` and `assets/archipelago-tall.png`. If the lighthouse moves, update its lens position in the Blood source and the smoke test. The chat attachment is `assets/camp.svg`. When the hero changes, refresh the 1200 × 630 link previews in `assets/share.png` and `assets/share-de.png`. Check the logo, headline and invitations in each language.
+The three miniature worlds, galaxy background and closing landscapes in `assets/` are original AI-generated illustrations encoded as WebP. Keep each island centered on a transparent square. The orbit is defined in a 1000 × 1000 SVG in `index.html` and in the Blood flight calculations. Update both if you move the path. The chat attachment is `assets/camp.svg`. When the hero changes, refresh the 1200 × 630 link previews in `assets/share.png` and `assets/share-de.png`. Check the logo, headline and invitations in each language.
 
-Gabarito and Inter are both under the SIL Open Font License (see `assets/`).
+Gabarito, Inter and Instrument Serif are under the SIL Open Font License (see `assets/`).
 
 ## Checking a change
 
-After generating the German pages, run `python3 tools/check.py` to check local links, language-specific social cards, article order, duplicate IDs and matching English and German anchors. Check the scripts with `node --check` on `site.js`, `twilight.js`, `atmosphere.js` and `help/help.js`.
+After generating the German pages, run `python3 tools/check.py` to check local links, language-specific social cards, article order, duplicate IDs and matching English and German anchors. Check the scripts with `node --check` on `site.js`, `showcase.js`, `twilight.js`, `atmosphere.js` and `help/help.js`.
 
-Try the homepage at phone and desktop widths in both languages. In the example chat, start a draft, switch channels, and return to check it. Send a message, immediately select another channel, then verify the delayed reply and unread count belong to the original one. Try the channel selector on a narrow screen. In the bot directory, search for a missing name and then for Ticket Desk. Check that Back keeps the query. Guide requests one permission and Ticket Desk requests two.
+Try the homepage at phone and desktop widths in both languages. Swipe through all three islands, change the selection with the keyboard, and check that the app rail reflects the choice. Try turning the sound on and off and switching tabs. The sky and audio should pause when the browser tab is hidden. Verify that the feature tabs work with arrow keys and that links to individual controls open their tab.
+
+In the example chat, start a draft, switch channels, and return to check it. Send a message, immediately select another channel, then verify the delayed reply and unread count belong to the original one. Try the channel selector on a narrow screen. In the bot directory, search for a missing name and then for Ticket Desk. Check that Back keeps the query. Guide requests one permission and Ticket Desk requests two.
 
 In the example chat type `/ti` or `/gu`, press the down arrow and Enter. Follow a ticket to the transcript, search for a help topic, then try granting and removing each permission. These examples run locally and should never ask for credentials or contact a bot. Check Escape in the mobile menu, the animation pause control and reduced motion. In Help, search for `ticketpanel` and open the matching section.

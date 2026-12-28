@@ -57,6 +57,7 @@ window.words = {
  "Wave 👋": "Winken 👋",
  "Call encrypted end to end": "Anruf Ende-zu-Ende-verschlüsselt",
  "Leave": "Verlassen",
+ "In voice": "Im Anruf",
  "ha, welcome aboard": "ha, willkommen an Bord",
  "good point": "stimmt auch wieder",
  "writing that on the wall": "das häng ich mir an die wand",
@@ -241,5 +242,14 @@ window.words = {
  "Sound off": "Ton aus",
  "Retry sound": "Ton erneut starten",
  "Play animations": "Animationen starten",
- "Pause animations": "Animationen anhalten"
+ "Pause animations": "Animationen anhalten",
+ "Calls": "Anrufe",
+ "Sharing": "Teilen",
+ "Style": "Stil",
+ "Groups": "Gruppen",
+ "More": "Mehr",
+ "Find a feature": "Funktion suchen",
+ "No matching features": "Keine passenden Funktionen",
+ "1 feature": "1 Funktion",
+ "{0} features": "{0} Funktionen"
 };

@@ -3743,9 +3743,6 @@ Privacy
 <span>Private testing</span> What’s new
 = <span>Private Testphase</span> Neuigkeiten
 
-Your chat.<br><span>Your server.</span>
-= Dein Chat.<br><span>Dein Server.</span>
-
 
 Try the demo</a> ⏎ <a class="btn secondary" href="#servers">How it works
 = Demo starten</a> ⏎ <a class="btn secondary" href="#servers">So geht’s
@@ -3777,9 +3774,6 @@ Try setting up a server
 This demo runs in your browser. To host a real community, open the private server panel on <a href="help/#host-windows">Windows</a> or <a href="help/#host-linux-setup">Linux</a>.
 = Diese Demo läuft in deinem Browser. Für eine echte Community öffnest du die private Serververwaltung unter <a href="help/#host-windows">Windows</a> oder <a href="help/#host-linux-setup">Linux</a>.
 
-Private chats stay between you
-= Private Chats bleiben unter euch
-
 Veyra encrypts direct messages, private group chats, their files and calls end to end. Your devices hold the keys. If a server goes offline, a direct message can travel through another server you both use.
 = Veyra verschlüsselt Direktnachrichten, private Gruppenchats, die zugehörigen Dateien und Anrufe von Ende zu Ende. Die Schlüssel liegen auf euren Geräten. Fällt ein Server aus, kann eine Direktnachricht über einen anderen gemeinsamen Server laufen.
 
@@ -3788,9 +3782,6 @@ This animation illustrates how delivery works.
 
 Choose a timer from one hour to four weeks. Messages disappear from the chat when time runs out. Someone may still have a screenshot or a saved file.
 = Wähle eine Dauer zwischen einer Stunde und vier Wochen. Danach verschwinden die Nachrichten aus dem Chat. Andere können weiterhin Screenshots oder gespeicherte Dateien haben.
-
-More than a group chat
-= Mehr als ein Gruppenchat
 
 Keep chat beside your call, adjust each person’s volume or move the call to its own window. On a slow connection, <a href="help/#calls-data">Data saver</a> lowers incoming video quality while keeping audio unchanged.
 = Lass den Chat neben dem Anruf offen, passe die Lautstärke für jede Person an oder öffne den Anruf in einem eigenen Fenster. Bei langsamer Verbindung reduziert der <a href="help/#calls-data">Datensparmodus</a> die Qualität eingehender Videos. Der Ton bleibt gleich.
@@ -3891,12 +3882,6 @@ We want friends to keep chatting even when their only shared server goes offline
 Veyra is still in private testing. We haven’t set a public release date.
 = Veyra ist noch in der privaten Testphase. Einen Termin für die öffentliche Version gibt es noch nicht.
 
-Want to try Veyra?
-= Veyra ausprobieren?
-
-Try the <a href="#app">chat demo</a> or explore the <a href="help/">help guides</a>. The Windows and Linux builds and source code are still private. Veyra hasn’t had an independent security audit yet. Please keep sensitive conversations out of testing.
-= Probiere die <a href="#app">Chat-Demo</a> aus oder lies die <a href="help/">Anleitungen</a>. Die Versionen für Windows und Linux sowie der Quellcode sind noch privat. Die Sicherheit von Veyra wurde bisher nicht unabhängig geprüft. Vermeide beim Testen vertrauliche Gespräche.
-
 Choose a ringtone
 = Klingelton auswählen
 
@@ -3987,16 +3972,10 @@ Lounge
 Example invite for this demo
 = Beispieleinladung für diese Demo
 
-Veyra chat and voice invitations over two floating islands at twilight
-= Veyras Einladungen zum Chat und zum Sprachkanal über zwei schwebenden Inseln in der Dämmerung
-
 Choose a <a href="help/#notifications-ring">ringtone</a> for incoming calls.
 = Wähle einen <a href="help/#notifications-ring">Klingelton</a> für eingehende Anrufe.
 
 ## Twilight
-
-Self-hosted chat, voice and screen sharing. One desktop app for all your communities.
-= Chat, Anrufe und Bildschirmfreigabe auf deinem Server. Eine App für alle deine Communitys.
 
 Try the chat demo
 = Chat-Demo ausprobieren
@@ -4012,9 +3991,6 @@ Try the voice demo
 
 <span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Sound off</span>
 = <span class="levels" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Ton aus</span>
-
-Meet the Night Owls
-= Lerne die Nachteulen kennen
 
 Try a conversation, join a voice channel or ask the dice bot for a roll. This demo runs in your browser.
 = Schreib eine Nachricht, tritt einem Sprachkanal bei oder lass den Bot würfeln. Diese Demo läuft in deinem Browser.
@@ -4039,3 +4015,65 @@ Retry sound
 
 <a href="#demo" id="descend"><span class="vh">Explore the demo</span>
 = <a href="#demo" id="descend"><span class="vh">Zur Demo</span>
+
+## Worlds
+
+Veyra’s Night Owls observatory floating in a starry sky
+= Die Sternwarte der Nachteulen schwebt in Veyras Sternenhimmel
+
+A world of<br><em>your own.</em>
+= Eine Welt<br><em>für dich.</em>
+
+Choose a demo community
+= Demo-Community wählen
+
+Previous community
+= Vorherige Community
+
+Say <em>hello.</em>
+= Sag <em>Hallo.</em>
+
+Private chats stay <em>between you</em>
+= Private Chats bleiben <em>unter euch</em>
+
+More than a <em>group chat</em>
+= Mehr als ein <em>Gruppenchat</em>
+
+In voice
+= Im Anruf
+
+Sharing
+= Teilen
+
+Style
+= Stil
+
+Groups
+= Gruppen
+
+More
+= Mehr
+
+Find a feature
+= Funktion suchen
+
+1 feature
+= 1 Funktion
+
+{0} features
+= {0} Funktionen
+
+No matching features
+= Keine passenden Funktionen
+
+Self-hosted chat, voice and screen sharing. Run a community on Windows or Linux and join others from the same app.
+= Chat, Anrufe und Bildschirmfreigabe auf deinem eigenen Server. Hoste deine Community auf Windows oder Linux und besuche andere in derselben App.
+
+Want to <em>try Veyra?</em>
+= Lust auf <em>Veyra?</em>
+
+The Windows and Linux builds and source code are still private. Veyra hasn’t had an independent security audit yet. Please keep sensitive conversations out of testing.
+= Die Versionen für Windows und Linux sowie der Quellcode sind noch privat. Die Sicherheit von Veyra wurde bisher nicht unabhängig geprüft. Vermeide beim Testen vertrauliche Gespräche.
+
+<a class="btn primary" href="#app">Try the demo</a> ⏎ <a class="btn secondary" href="help/">Help guides</a>
+= <a class="btn primary" href="#app">Demo starten</a> ⏎ <a class="btn secondary" href="help/">Anleitungen</a>
