@@ -276,7 +276,7 @@
 <path class="swell" d="M-160 446q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V540H-160Z" fill="#3d3dbc"/><path class="swell back" d="M-160 478q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0q40-9 80 0t80 0V540H-160Z" fill="#2c2c94"/>
 </svg></div>
 </div>
-<p class="hosting">Diese Demo läuft in deinem Browser. Für eine echte Community öffnest du die private Serververwaltung unter <a href="help/#host-windows">Windows</a> oder <a href="help/#host-linux-setup">Linux</a>.</p>
+<p class="hosting">Die Demo läuft im Browser. Starte deine Community unter <a href="help/#host-windows">Windows</a> oder <a href="help/#host-linux-setup">Linux</a>. Beide nutzen <a href="help/#server-panel">dieselbe private Verwaltung</a>.</p>
 </div>
 </section>
 
@@ -360,7 +360,8 @@
 </article>
 <article class="t-files">
 <img loading="lazy" src="../assets/files.webp" width="800" height="518" alt="Das Nachrichtenfeld in Veyra mit einem Bild, einem PDF, einem Archiv, einem Lied und einem Video, bereit zum Senden.">
-<div><h3>Du entscheidest, wo deine Dateien liegen</h3><p>Wähle in „Mein Speicher“ einen Ordner auf deinem PC oder NAS. Lass Veyra für Downloads laufen oder kopple einen separaten Speicherknoten, der online bleibt.</p><p>Du kannst den Zugriff später entziehen. Wer bereits eine Kopie gespeichert hat, behält sie. <a href="help/#own-files-other">Mein Speicher einrichten</a></p></div>
+<div><h3>Du entscheidest, wo deine Dateien liegen</h3><p>Teile Dateien aus einem Ordner auf deinem PC oder NAS. Deine Freunde sollen auch bei ausgeschaltetem PC Dateien laden können? Kopple einen Speicherknoten, der online bleibt.</p>
+<p>Ein Widerruf stoppt künftige Downloads. Gespeicherte Kopien bleiben erhalten. <a href="help/#own-files-on">Mein Speicher einrichten</a></p></div>
 </article>
 <article class="t-bots">
 <h3>Bots, die du selbst schreibst</h3><p>Probiere unten einen Slash-Befehl aus. Bots können beim Tippen Vorschläge machen, Formulare öffnen und privat antworten. <a href="#bots">Öffne das Demo-Verzeichnis</a>.</p>
@@ -497,9 +498,9 @@
 <ol>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-camp"/></svg><div class="card"><time datetime="2026-12-26">26. Dezember</time><h3>Dein Profil auf deinen Geräten</h3><p>Dein Gerät oder „Mein Speicher“ kann dein persönliches Profilbild und Banner über ein Relay bereitstellen. Aktualisierte Community-Server leiten das Bild weiter, ohne es dauerhaft zu speichern.</p><a href="help/#profile-pictures">Was offline sichtbar bleibt</a></div></li>
 <li><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time datetime="2026-12-27">27. Dezember</time><h3>Warum ist eine Datei offline?</h3><p>„Mein Speicher“ hilft dir, Ordner zu prüfen, Laufwerke wieder zu verbinden und die Erreichbarkeit deiner Dateien zu kontrollieren. Für Windows und Linux gibt es dieselbe private Serververwaltung.</p><a href="help/#own-files">Speicher prüfen</a></div></li>
-<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-28">28. Dezember</time><h3>Unterbrochene Exporte fortsetzen</h3><p>Verbinde dieselbe NAS-Freigabe erneut und starte den Export im ursprünglichen Ordner. Veyra zählt wiederverwendete Dateien und listet fehlende Anhänge auf. Unter Windows kannst du auch den Speicherverbrauch nach einem Anruf oder einer Bildschirmfreigabe prüfen.</p><a href="help/#your-data-export">Export fortsetzen</a> · <a href="help/#calls-memory">Speicherverbrauch prüfen</a></div></li>
-<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Was wir gerade testen</h3><ul><li>Speicherverbrauch nach mehreren Anrufen und Bildschirmfreigaben unter Windows</li><li>Große Exporte bei Verbindungsabbruch zum Netzlaufwerk</li><li>Tastaturbedienung und Anzeigeskalierung</li><li>Klingeltöne und Ruhezeiten auf zwei Geräten</li></ul></div></li>
-<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Als Nächstes in Sicht</time><h3>Mit Freunden in Kontakt bleiben</h3><p>Wir möchten, dass Freunde auch dann weiterschreiben können, wenn ihr einziger gemeinsamer Server ausfällt. Wir untersuchen, wie andere Server diese verschlüsselten Nachrichten zustellen könnten.</p></div></li>
+<li><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time datetime="2026-12-28">28. Dezember</time><h3>Unterbrochene Exporte fortsetzen</h3><p>Verbinde dieselbe NAS-Freigabe erneut und starte den Export im ursprünglichen Ordner. Veyra zählt wiederverwendete Dateien und listet fehlende Anhänge auf. Unter Windows kannst du auch den Speicherverbrauch nach einem Anruf oder einer Bildschirmfreigabe prüfen.</p><a href="help/#your-data-retry">Export fortsetzen</a> · <a href="help/#calls-memory">Speicher nach Anrufen prüfen</a></div></li>
+<li class="now" id="now"><svg class="isl" aria-hidden="true"><use href="#isle-harbour"/></svg><div class="card"><time>Jetzt gerade</time><h3>Was wir gerade testen</h3><ul><li>Windows-Speicher nach zehn Bildschirmübertragungen</li><li>Exporte nach dem Aufwachen eines NAS fortsetzen</li><li>Die Serververwaltung aus einem zweiten Tab sperren</li><li>Einladungen und Profilbilder über Netzgrenzen hinweg</li></ul></div></li>
+<li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-owls"/></svg><div class="card"><time>Als Nächstes in Sicht</time><h3>Wenn ein Server ausfällt</h3><p>Freunde können bereits kurze verschlüsselte Nachrichten über zuvor eingerichtete Postfächer austauschen. Wir testen, was passiert, wenn ein Gerät offline geht und zurückkehrt.</p><a href="help/#private-chats-off">Was weiter funktioniert</a></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-light"/></svg><div class="card"><time>Weiter draußen</time><h3>Verschlüsselung für jeden Kanal</h3><p>Textkanäle, die von Anfang an verschlüsselt sind, sobald jemand außerhalb des Projekts die Verschlüsselung geprüft hat, und die App in weiteren Sprachen.</p></div><svg class="extra birds" viewBox="0 0 160 80" aria-hidden="true"><use href="#gull" x="0" y="30" width="60" height="26"/><use href="#gull" x="60" y="4" width="44" height="19"/><use href="#gull" x="104" y="40" width="50" height="22"/></svg></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-club"/></svg><div class="card"><time>Der Hafen</time><h3>Ein erster öffentlicher Download</h3><p>Veyra ist noch in der privaten Testphase. Einen Termin für die öffentliche Version gibt es noch nicht.</p></div></li>
 <li class="next"><svg class="isl" aria-hidden="true"><use href="#isle-wild"/></svg><div class="card"><time>Jenseits der Karte</time><h3>Mac und Handys</h3><p>macOS ist noch nicht getestet. Handy-Apps sind denkbar, aber noch nicht beschlossen.</p></div></li>
@@ -520,6 +521,11 @@
 <a class="btn primary" href="#app">Demo starten</a>
 <a class="btn secondary" href="help/">Anleitungen</a>
 </div>
+<nav class="test-guides" aria-label="Anleitungen zum Testen"><ul>
+<li><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h4l3-8 5 16 3-8h5"/></svg><a href="help/#calls-memory">Speicher nach Anrufen prüfen</a></li>
+<li><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 1 1 0 6M4 3v6h6M12 8v5l3 2"/></svg><a href="help/#your-data-retry">Export fortsetzen</a></li>
+<li><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3M12 15V3m-5 5 5-5 5 5"/></svg><a href="help/#server-panel-uploads">Upload-Limits ändern</a></li>
+</ul></nav>
 </div>
 </section>
 </main>

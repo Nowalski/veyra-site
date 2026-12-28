@@ -18,6 +18,8 @@ class Page(HTMLParser):
         self.articles = []
         self.topics = []
         self.in_topics = False
+        self.in_article = False
+        self.front_links = set()
         self.feed(path.read_text(encoding='utf-8'))
         self.close()
 
@@ -39,6 +41,11 @@ class Page(HTMLParser):
             if not anchor:
                 self.error('help article has no id')
             self.articles.append('#' + anchor)
+            self.in_article = True
+        if self.in_article and tag in ('h2', 'details') and not anchor:
+            self.error(f'untargetable {tag} in {self.articles[-1]}')
+        if tag == 'a' and not self.in_topics and not self.articles:
+            self.front_links.add(fields.get('href'))
         if tag == 'a' and self.in_topics:
             self.topics.append(fields.get('href'))
         for key in ('href', 'src', 'srcset'):
@@ -46,6 +53,8 @@ class Page(HTMLParser):
                 self.links.append(fields[key])
 
     def handle_endtag(self, tag):
+        if tag == 'article':
+            self.in_article = False
         if tag == 'nav':
             self.in_topics = False
 
@@ -56,6 +65,9 @@ class Page(HTMLParser):
             self.error(f'expected a localised link preview using {card}')
         if self.topics != self.articles:
             self.error('check the article order and links in #topics')
+        missing = set(self.articles) - self.front_links
+        if missing:
+            self.error(f'help home is missing links to {sorted(missing)}')
         for link in self.links:
             url = urlsplit(link)
             if url.scheme or url.netloc:

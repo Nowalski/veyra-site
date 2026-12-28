@@ -479,6 +479,17 @@
 #roadmap + .shore p{color:#edeefe;max-width:53ch;text-wrap:balance}
 #roadmap + .shore .primary{color:#18173e}
 #roadmap + .shore .secondary{color:white}
+.test-guides{margin-top:12px;max-width:100%}
+.test-guides ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;padding:0;margin:0}
+.test-guides li{display:flex;align-items:center;gap:9px;position:relative}
+.test-guides svg{flex:none;stroke:var(--peach);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.test-guides a{display:flex;align-items:center;min-height:44px;color:#f1f0ff;font-size:15px;text-decoration-color:#c2c1fe80}
+.test-guides a::before{content:"";position:absolute;inset:0}
+.test-guides a:is(:hover,:focus-visible){color:var(--peach);text-decoration-color:currentColor}
+@media(max-width:810px){
+  .test-guides ul{display:grid;justify-items:start;gap:0;text-align:left}
+  .test-guides{background:#080f2baa;border-radius:20px;padding:10px 20px}
+}
 footer .wrap{gap:28px}
 footer .wrap>p{max-width:unset;color:var(--copy)}
 footer .wrap>p:last-child{font-size:14px}

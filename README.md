@@ -2,6 +2,16 @@
 
 The [English](https://nowalski.github.io/veyra-site/) and [German](https://nowalski.github.io/veyra-site/de/) pages run on GitHub Pages. Publishing to `main` updates the public site and its [help center](https://nowalski.github.io/veyra-site/help/).
 
+## Find a guide
+
+| Task | English | Deutsch |
+|---|---|---|
+| Server settings, uploads and mailboxes | [Manage a server](help/index.html#server-panel) | [Server verwalten](de/help/index.html#server-panel) |
+| Share files from a PC or NAS | [My storage](help/index.html#own-files) | [Mein Speicher](de/help/index.html#own-files) |
+| Continue an interrupted export | [Resume an export](help/index.html#your-data-retry) | [Export fortsetzen](de/help/index.html#your-data-retry) |
+| Understand private chat delivery | [Offline messages](help/index.html#private-chats-off) | [Offline-Nachrichten](de/help/index.html#private-chats-off) |
+| Read Windows call measurements | [After a call](help/index.html#calls-memory) | [Nach dem Anruf](de/help/index.html#calls-memory) |
+
 ## Try it locally
 
 Run `python3 -m http.server 8080 --bind 127.0.0.1` from this directory and visit [localhost:8080](http://127.0.0.1:8080/). The compiled sky ships in `assets/sky.wasm`. No compiler or package install is needed to view it.
@@ -56,7 +66,9 @@ Everything that moves has to stop with the pause button and with reduced motion,
 - To add an article, write an `<article id="...">` and link it in `#topics` (the list at the side, which also sets the order) and in one of the front page's cards.
 - Every `<h2>`, `<details>` and glossary entry needs its own `id`. Search and links use it.
 - `data-keys` holds other words people may search for.
-- The names in bold are the labels in the app, in both languages. Check them when the app changes, and update the version date in the footer.
+- Check labels in both languages against the corresponding desktop and launcher builds. The date in the footer identifies the build the instructions cover. Keep it when only the writing changes.
+- Add search terms to the closest heading with `data-keys`. A setting name like `mailbox.on` should take the reader straight to its control.
+- Check the homepage links in the roadmap and above the footer. Keep public examples free of private hostnames, real invites, account details and login links.
 
 ## Artwork
 
@@ -66,7 +78,19 @@ Gabarito, Inter and Instrument Serif are under the SIL Open Font License (see `a
 
 ## Checking a change
 
-After generating the German pages, run `python3 tools/check.py` to check local links, language-specific social cards, article order, duplicate IDs and matching English and German anchors. Check the scripts with `node --check` on `site.js`, `showcase.js`, `twilight.js`, `atmosphere.js` and `help/help.js`.
+From the repository root, check the generated translations without rewriting them, then verify local links, preview images, article navigation, heading IDs and both languages’ anchors.
+
+```sh
+python3 tools/german.py --check
+python3 tools/check.py
+for file in site.js showcase.js twilight.js atmosphere.js help/help.js
+do
+  node --check "$file" || exit 1
+done
+node sky/smoke.mjs
+```
+
+In Help, search for `8 MiB`, `mailbox.on`, `RAM` and `NAS offline`. Open a result with Enter and switch languages. The translated page should show the same heading. Check that an empty result clears the previous selection and that Escape closes the list.
 
 Try the homepage at phone and desktop widths in both languages. Swipe through all three islands, change the selection with the keyboard, and check that the app rail reflects the choice. Try turning the sound on and off and switching tabs. The sky and audio should pause when the browser tab is hidden. Verify that the feature tabs work with arrow keys and that links to individual controls open their tab.
 

@@ -223,9 +223,6 @@ I'm interested
 The message box in Veyra with a picture, a PDF, an archive, a song and a video ready to send.
 = Das Nachrichtenfeld in Veyra mit einem Bild, einem PDF, einem Archiv, einem Lied und einem Video, bereit zum Senden.
 
-Keep files on your own PC
-= Dateien auf dem eigenen PC speichern
-
 Bots you can write yourself
 = Bots, die du selbst schreibst
 
@@ -1111,17 +1108,11 @@ Press <b>Send request</b>.
 Start a chat or a group
 = Einen Chat oder eine Gruppe starten
 
-Choose <b>Message</b> in someone's profile, or <b>New message</b> under <b>Direct messages</b>. If you pick several people, it becomes a group. A group can have you and up to nine people you share a community with.
-= Wähle im Profil einer Person <b>Nachricht</b> oder unter <b>Direktnachrichten</b> den Punkt <b>Neue Nachricht</b>. Wenn du mehrere Personen auswählst, wird daraus eine Gruppe. Sie besteht aus dir und bis zu neun Personen, mit denen du eine Community teilst.
-
 Someone who isn't your friend lands in <b>Message requests</b>. You can <b>Accept</b>, <b>Ignore</b> or <b>Block</b>, and they aren't told whether you have seen it.
 = Nachrichten von Leuten, mit denen du nicht befreundet bist, landen in den <b>Nachrichtenanfragen</b>. Du kannst sie <b>Annehmen</b>, <b>Ignorieren</b> oder die Person <b>Blockieren</b>. Ob du die Anfrage gesehen hast, erfährt sie nicht.
 
 When a server is off
 = Wenn ein Server offline ist
-
-A private chat is carried by a server you both use. If that server is off, messages and files between two people take another server you share, still encrypted, and appear in the same chat. Without another server, and in groups, they wait up to 7 days. Edits, reactions and calls need the chat's own server.
-= Ein privater Chat läuft über einen Server, den ihr beide nutzt. Ist dieser Server offline, laufen Nachrichten und Dateien zwischen zwei Personen über einen anderen gemeinsamen Server, weiterhin verschlüsselt, und erscheinen im selben Chat. Gibt es keinen anderen Server oder ist es eine Gruppe, warten sie bis zu 7 Tage. Für Bearbeitungen, Reaktionen und Anrufe muss der Server des Chats laufen.
 
 Disappearing messages
 = Verschwindende Nachrichten
@@ -1417,53 +1408,14 @@ Switch off <b>Automatically determine input sensitivity</b> and lower the level 
 storage nas s3 webdav upload share folder revoke relay ip address
 = speicher nas s3 webdav hochladen teilen ordner widerrufen relay ip adresse
 
-With your own storage, the files you send stay on your computer instead of the community's server.
-= Mit eigenem Speicher bleiben die Dateien, die du sendest, auf deinem Computer statt auf dem Server der Community.
-
-Switch it on
-= Einschalten
-
-Open <b>Settings</b>, then <b>My storage</b>, and switch on <b>Store my files on this PC</b>.
-= Öffne die <b>Einstellungen</b>, dann <b>Mein Speicher</b>, und schalte <b>Meine Dateien auf diesem PC speichern</b> ein.
-
-Choose a folder and how much space you want to offer. A second disk, a USB drive or a network folder works too.
-= Wähle einen Ordner und lege fest, wie viel Platz du bereitstellen möchtest. Eine zweite Festplatte, ein USB-Laufwerk oder ein Netzwerkordner funktionieren auch.
-
-Look at the check <b>Can other people open the files on this PC?</b> It tells you if something is missing.
-= Achte auf die Prüfung <b>Können andere die Dateien auf diesem PC öffnen?</b>. Sie sagt dir, ob etwas fehlt.
-
-Leave <b>Use My storage for new uploads</b> on, and what you send from now on is kept there.
-= Lass <b>Meinen Speicher für neue Uploads nutzen</b> eingeschaltet, dann wird alles, was du ab jetzt sendest, dort gespeichert.
-
 Who sees your address
 = Wer deine Adresse sieht
-
-<b>How others reach this PC</b> offers three ways:
-= <b>Wie andere diesen PC erreichen</b> bietet drei Möglichkeiten:
-
-<b>Automatic</b> uses a privacy relay when one of your communities offers one. Without one, people connect to your computer directly.
-= <b>Automatisch</b> nutzt ein Privatsphäre-Relay, wenn eine deiner Communitys eines anbietet. Ohne Relay verbinden sich andere direkt mit deinem Computer.
-
-<b>Privacy relay only</b> never shows anyone your computer's address. If several relays are available, Veyra uses up to three and changes over when one goes offline.
-= Mit <b>Nur Privatsphäre-Relay</b> sieht niemand die Adresse deines Computers. Gibt es mehrere Relays, nutzt Veyra bis zu drei und wechselt automatisch, wenn eines ausfällt.
-
-<b>Direct only</b> lets people connect to your computer. They can see its internet address.
-= Mit <b>Nur direkt</b> verbinden sich andere mit deinem Computer und können seine Internetadresse sehen.
 
 When your computer is off
 = Wenn dein Computer aus ist
 
-Others see <b>Storage node offline</b> instead of the file until your computer is back. For new files, <b>If my storage is off, send through the community instead</b> helps out.
-= Andere sehen dann <b>Speicherknoten offline</b> statt der Datei, bis dein Computer wieder an ist. Für neue Dateien hilft die Option <b>Ist mein Speicher aus, stattdessen über die Community senden</b>.
-
 Stop sharing a file
 = Eine Datei nicht mehr teilen
-
-<b>Revoke</b> ends the access for the places you shared a file with, and <b>Delete everywhere</b> also removes the original. People who already saved a copy keep it.
-= Mit <b>Zugriff entziehen</b> beendest du das Teilen überall, wo du die Datei geteilt hast. <b>Überall löschen</b> entfernt auch das Original. Wer schon eine Kopie gespeichert hat, behält sie.
-
-If you run Veyra Server on another computer, turn on <b>Personal storage node</b> there and copy its pairing link. In <b>My storage</b>, open <b>Advanced</b> and paste it under <b>Use storage on another computer of mine</b>. The server can also keep the files in an S3 bucket or on WebDAV.
-= Wenn Veyra Server auf einem anderen Computer läuft, schalte dort <b>Eigener Speicherknoten</b> ein und kopiere den Kopplungslink. Öffne dann in <b>Mein Speicher</b> den Bereich <b>Erweitert</b> und füge ihn unter <b>Speicher auf einem anderen meiner Computer nutzen</b> ein. Der Server kann die Dateien auch in einem S3-Bucket oder über WebDAV speichern.
 
 thread forum post tag poll vote topic archive
 = thread forum beitrag tag umfrage abstimmung thema archiv
@@ -1620,9 +1572,6 @@ Take a copy of what Veyra knows about you, or remove it.
 
 Everything on this page is under <b>Settings</b>, <b>Your data</b>.
 = Alles auf dieser Seite findest du unter <b>Einstellungen</b>, <b>Deine Daten</b>.
-
-Export
-= Exportieren
 
 Leave communities
 = Communitys verlassen
@@ -2023,9 +1972,6 @@ Enter the <b>Community name</b>, choose how people reach you and press <b>Start 
 Set it up without a browser
 = Ohne Browser einrichten
 
-sudo -u veyra veyra-server setup --data-dir /var/lib/veyra-server --name "Book Club" --domain chat.example.org ⏎ sudo systemctl restart veyra-server ⏎ sudo veyra-server status --data-dir /var/lib/veyra-server
-= sudo -u veyra veyra-server setup --data-dir /var/lib/veyra-server --name "Buchclub" --domain chat.example.org ⏎ sudo systemctl restart veyra-server ⏎ sudo veyra-server status --data-dir /var/lib/veyra-server
-
 <code>--domain</code> turns on HTTPS with a free certificate. The name has to point at your server, and port 443 has to reach it.
 = Mit <code>--domain</code> schaltest du HTTPS mit einem kostenlosen Zertifikat ein. Die Domain muss auf deinen Server zeigen, und er muss über Port 443 erreichbar sein.
 
@@ -2158,23 +2104,11 @@ Under <b>Automatic backups</b>, choose every night or once a week, and how many 
 Choose a folder on another disk, a USB drive or a network share.
 = Wähle einen Ordner auf einer anderen Festplatte, einem USB-Laufwerk oder einer Netzwerkfreigabe.
 
-A backup is one encrypted file with everything: messages, files, members, settings and keys. It is made while the server runs, and checked afterwards.
-= Ein Backup ist eine verschlüsselte Datei, die alles enthält: Nachrichten, Dateien, Mitglieder, Einstellungen und Schlüssel. Es wird im laufenden Betrieb erstellt und danach geprüft.
-
 Without the passphrase a backup can't be opened, and there is no way to reset it.
 = Ohne die Passphrase lässt sich ein Backup nicht öffnen, und sie lässt sich nicht zurücksetzen.
 
 Move to another computer
 = Auf einen anderen Computer umziehen
-
-Copy the newest backup to the new computer and start Veyra Server there.
-= Kopiere das neueste Backup auf den neuen Computer und starte dort Veyra Server.
-
-On the first page, choose <b>I have a backup from another computer</b>.
-= Wähle auf der ersten Seite <b>Ich habe ein Backup von einem anderen Computer</b>.
-
-Turn the old server off. Only one of the two may run.
-= Schalte den alten Server aus. Es darf immer nur einer von beiden laufen.
 
 Members reconnect by themselves if the address they use now leads to the new computer.
 = Mitglieder verbinden sich automatisch wieder, wenn die bisherige Adresse zum neuen Computer führt.
@@ -2307,9 +2241,6 @@ Veyra keeps trying by itself, and <b>Retry now</b> tries at once. What you write
 
 An invite doesn't work
 = Eine Einladung funktioniert nicht
-
-It may have expired, been used up or been paused. Ask for a new one.
-= Vielleicht ist sie abgelaufen, schon zu oft benutzt oder pausiert. Bitte um eine neue.
 
 It says the server list was damaged
 = Veyra meldet, dass die Serverliste beschädigt war
@@ -3555,9 +3486,6 @@ Select View channels to let the bot see the support channel.
 Your avatar ring follows <b>Transmitting</b>, even when you hold the key in silence. For a shorter tail after you let go, lower <b>Push to talk release delay</b>. In <b>Voice activity</b> mode, the ring follows detected speech.
 = Der Ring um deinen Avatar folgt der Anzeige <b>Sendet</b>, auch wenn du die Taste ohne zu sprechen gedrückt hältst. Verkürze bei Bedarf die <b>Nachlaufzeit von Push-to-Talk</b>. Bei <b>Sprachaktivität</b> reagiert der Ring auf erkannte Sprache.
 
-Search your stored files by name and choose a different storage node for a single share. If a node is full, you can still share a file already on it.
-= Durchsuche deine gespeicherten Dateien nach Namen und wähle für eine einzelne Freigabe einen anderen Speicherknoten. Ist ein Knoten voll, kannst du dort vorhandene Dateien weiterhin teilen.
-
 Filter favourites to show only unread conversations. Check the host when two communities have the same name.
 = Filtere deine Favoriten nach ungelesenen Unterhaltungen. Prüfe bei gleichnamigen Communities, auf welchem Server sie liegen.
 
@@ -3771,9 +3699,6 @@ Your device creates your identity, so you can join with an invite without giving
 Try setting up a server
 = Probiere die Einrichtung aus
 
-This demo runs in your browser. To host a real community, open the private server panel on <a href="help/#host-windows">Windows</a> or <a href="help/#host-linux-setup">Linux</a>.
-= Diese Demo läuft in deinem Browser. Für eine echte Community öffnest du die private Serververwaltung unter <a href="help/#host-windows">Windows</a> oder <a href="help/#host-linux-setup">Linux</a>.
-
 Veyra encrypts direct messages, private group chats, their files and calls end to end. Your devices hold the keys. If a server goes offline, a direct message can travel through another server you both use.
 = Veyra verschlüsselt Direktnachrichten, private Gruppenchats, die zugehörigen Dateien und Anrufe von Ende zu Ende. Die Schlüssel liegen auf euren Geräten. Fällt ein Server aus, kann eine Direktnachricht über einen anderen gemeinsamen Server laufen.
 
@@ -3794,12 +3719,6 @@ Try the switch to see how noise suppression reduces keyboard taps and fan noise.
 
 Choose where your files live
 = Du entscheidest, wo deine Dateien liegen
-
-Point My storage at a folder on your PC or NAS. Keep Veyra running so friends can download files, or pair a separate storage node that stays online.
-= Wähle in „Mein Speicher“ einen Ordner auf deinem PC oder NAS. Lass Veyra für Downloads laufen oder kopple einen separaten Speicherknoten, der online bleibt.
-
-You can revoke access later. Anyone who saved a copy keeps it. <a href="help/#own-files-other">Set up My storage</a>
-= Du kannst den Zugriff später entziehen. Wer bereits eine Kopie gespeichert hat, behält sie. <a href="help/#own-files-other">Mein Speicher einrichten</a>
 
 Contracts and proofs for 16 sets of rules
 = Verträge und Beweise für 16 Regelwerke
@@ -3855,29 +3774,8 @@ Pick up where an export stopped
 Reconnect the same NAS share and retry in the original folder. Veyra counts files it can reuse and lists missing attachments. On Windows you can also check memory use after a call or screen share.
 = Verbinde dieselbe NAS-Freigabe erneut und starte den Export im ursprünglichen Ordner. Veyra zählt wiederverwendete Dateien und listet fehlende Anhänge auf. Unter Windows kannst du auch den Speicherverbrauch nach einem Anruf oder einer Bildschirmfreigabe prüfen.
 
-<a href="help/#your-data-export">Resume an export</a> · <a href="help/#calls-memory">Check call memory</a>
-= <a href="help/#your-data-export">Export fortsetzen</a> · <a href="help/#calls-memory">Speicherverbrauch prüfen</a>
-
 What we’re testing
 = Was wir gerade testen
-
-Memory use after repeated calls and screen shares on Windows
-= Speicherverbrauch nach mehreren Anrufen und Bildschirmfreigaben unter Windows
-
-Large exports when a network drive disconnects
-= Große Exporte bei Verbindungsabbruch zum Netzlaufwerk
-
-Keyboard navigation and display scaling
-= Tastaturbedienung und Anzeigeskalierung
-
-Ringtones and quiet hours across two devices
-= Klingeltöne und Ruhezeiten auf zwei Geräten
-
-Keeping friends connected
-= Mit Freunden in Kontakt bleiben
-
-We want friends to keep chatting even when their only shared server goes offline. We’re exploring how other servers could carry those encrypted messages.
-= Wir möchten, dass Freunde auch dann weiterschreiben können, wenn ihr einziger gemeinsamer Server ausfällt. Wir untersuchen, wie andere Server diese verschlüsselten Nachrichten zustellen könnten.
 
 Veyra is still in private testing. We haven’t set a public release date.
 = Veyra ist noch in der privaten Testphase. Einen Termin für die öffentliche Version gibt es noch nicht.
@@ -3917,24 +3815,6 @@ After hanging up, open <b>Settings</b>, then <b>Voice &amp; video</b> and <b>Mem
 
 Use <b>Copy report</b> before starting another call or closing Veyra. <b>Dismiss</b> clears the report and stops the remaining checks.
 = Wähle <b>Bericht kopieren</b>, bevor du erneut anrufst oder Veyra schließt. <b>Ausblenden</b> löscht den Bericht und beendet die laufenden Messungen.
-
-Use a NAS or a separate storage node
-= Ein NAS oder einen separaten Speicherknoten verwenden
-
-Open your NAS folder in your file manager first. Choose that folder in <b>My storage</b> and select <b>Check folder</b> to test permissions and free space. This uses the app on your PC. You do not need to install Veyra on the NAS.
-= Öffne den NAS-Ordner zuerst im Dateimanager. Wähle ihn unter <b>Mein Speicher</b> aus und klicke auf <b>Ordner prüfen</b>, um die Berechtigungen und den freien Platz zu prüfen. Dafür reicht die App auf deinem PC. Du musst Veyra nicht auf dem NAS installieren.
-
-If the drive disconnects, reconnect the original share and check the folder again. Keep Veyra running on the PC that has the folder open.
-= Wird die Verbindung getrennt, verbinde dieselbe Freigabe erneut und prüfe den Ordner noch einmal. Lass Veyra auf dem PC laufen, der auf den Ordner zugreift.
-
-In <b>Settings</b>, open <b>Your data</b> and select <b>Choose folder…</b> under <b>Export my data</b>. Keep the folder private. The files and messages are unencrypted. To restore your identity, you’ll also need an <a href="#backup">account backup</a>.
-= Öffne in den <b>Einstellungen</b> den Bereich <b>Deine Daten</b> und klicke unter <b>Meine Daten exportieren</b> auf <b>Ordner auswählen…</b>. Schütze den Ordner vor fremdem Zugriff. Die Dateien und Nachrichten sind unverschlüsselt. Um deine Identität wiederherzustellen, brauchst du zusätzlich eine <a href="#backup">Kontosicherung</a>.
-
-For <b>Export incomplete</b>, choose <b>Review all</b> to find missing items. If a network drive disconnected, reconnect the original share. Choose the same folder to retry.
-= Bei <b>Export unvollständig</b> zeigt der Link <b>Review all</b> alle fehlenden Elemente. Wurde die Verbindung zum Netzlaufwerk getrennt, verbinde die ursprüngliche Freigabe erneut. Wähle für den nächsten Versuch denselben Ordner.
-
-<b>Already in this folder</b> counts files reused during this attempt. Veyra checks file type and size. It can miss changes that leave the size unchanged.
-= <b>Schon im Ordner</b> zählt die bei diesem Versuch wiederverwendeten Dateien. Veyra prüft Dateityp und Größe. Änderungen, die die Größe nicht verändern, können unbemerkt bleiben.
 
 The standard Windows and Linux launchers use the same private panel. For a Linux system service, start this SSH tunnel on your own computer. Replace <code>you@your-server</code> with your login and host. Keep port 7100 private.
 = Die Standardversionen für Windows und Linux verwenden dieselbe private Serververwaltung. Starte für einen Linux-Systemdienst diesen SSH-Tunnel auf deinem eigenen Computer. Ersetze <code>du@dein-server</code> durch deinen Benutzernamen und Host. Halte Port 7100 privat.
@@ -4077,3 +3957,278 @@ The Windows and Linux builds and source code are still private. Veyra hasn’t h
 
 <a class="btn primary" href="#app">Try the demo</a> ⏎ <a class="btn secondary" href="help/">Help guides</a>
 = <a class="btn primary" href="#app">Demo starten</a> ⏎ <a class="btn secondary" href="help/">Anleitungen</a>
+
+## Help and server settings
+
+The demo stays in your browser. To run a community, start on <a href="help/#host-windows">Windows</a> or <a href="help/#host-linux-setup">Linux</a>. Both use the <a href="help/#server-panel">same private control panel</a>.
+= Die Demo läuft im Browser. Starte deine Community unter <a href="help/#host-windows">Windows</a> oder <a href="help/#host-linux-setup">Linux</a>. Beide nutzen <a href="help/#server-panel">dieselbe private Verwaltung</a>.
+
+Share from a folder on your PC or NAS. Want friends to download files while your PC is off? Pair a separate storage node that stays online.
+= Teile Dateien aus einem Ordner auf deinem PC oder NAS. Deine Freunde sollen auch bei ausgeschaltetem PC Dateien laden können? Kopple einen Speicherknoten, der online bleibt.
+
+Revoking access stops future downloads. Saved copies remain. <a href="help/#own-files-on">Set up My storage</a>
+= Ein Widerruf stoppt künftige Downloads. Gespeicherte Kopien bleiben erhalten. <a href="help/#own-files-on">Mein Speicher einrichten</a>
+
+<a href="help/#your-data-retry">Resume an export</a> · <a href="help/#calls-memory">Check call memory</a>
+= <a href="help/#your-data-retry">Export fortsetzen</a> · <a href="help/#calls-memory">Speicher nach Anrufen prüfen</a>
+
+Windows memory after ten screen shares
+= Windows-Speicher nach zehn Bildschirmübertragungen
+
+Resuming an export when a NAS wakes up
+= Exporte nach dem Aufwachen eines NAS fortsetzen
+
+Locking the server panel from a second tab
+= Die Serververwaltung aus einem zweiten Tab sperren
+
+Invites and profile pictures across networks
+= Einladungen und Profilbilder über Netzgrenzen hinweg
+
+When a server goes quiet
+= Wenn ein Server ausfällt
+
+Friends can already exchange short encrypted messages through mailboxes they set up ahead of time. We’re testing what happens when a device goes offline and comes back.
+= Freunde können bereits kurze verschlüsselte Nachrichten über zuvor eingerichtete Postfächer austauschen. Wir testen, was passiert, wenn ein Gerät offline geht und zurückkehrt.
+
+What still works
+= Was weiter funktioniert
+
+Guides for testers
+= Anleitungen zum Testen
+
+Check call memory
+= Speicher nach Anrufen prüfen
+
+Resume an export
+= Export fortsetzen
+
+Change upload limits
+= Upload-Limits ändern
+
+Share files from a PC or NAS
+= Dateien vom PC oder NAS teilen
+
+Manage a server
+= Server verwalten
+
+A server passing on your friend request can read the optional introduction. Save private details for the encrypted chat. If another link arrives while you’re writing, use <b>View draft</b> to finish your request, then <b>Review link</b>.
+= Der Server, der deine Freundschaftsanfrage weiterleitet, kann die optionale Vorstellung lesen. Besprich Privates erst im verschlüsselten Chat. Kommt beim Schreiben ein weiterer Link an, wähle <b>Entwurf ansehen</b>, schließe deine Anfrage ab und wähle dann <b>Link ansehen</b>.
+
+mailbox unavailable short name friend request everywhere
+= Postfach Postfächer nicht verfügbar Kurzname Freundschaftsanfrage überall
+
+No server can hold my mailbox
+= Kein Server kann mein Postfach aufnehmen
+
+For requests from people with no shared server, open <b>Settings</b>, then <b>Profile</b>. Under <b>Friend requests by short name</b>, choose <b>Everywhere</b>. A working short name alone doesn’t give you mailbox space.
+= Für Anfragen von Personen ohne gemeinsamen Server öffne <b>Einstellungen</b> und dann <b>Profil</b>. Wähle bei <b>Freundschaftsanfragen per Kurzname</b> die Option <b>Überall</b>. Ein funktionierender Kurzname allein gibt dir noch keinen Platz für ein Postfach.
+
+Connect to a server that offers mailboxes and use <b>Check again</b> when available. If a server is full or offline, try later or ask a host to <a href="#server-panel-mailboxes">check mailbox settings</a>. Keep your account and saved servers.
+= Verbinde dich mit einem Server, der Postfächer anbietet, und wähle <b>Neu prüfen</b>, sobald die Option erscheint. Ist der Server voll oder offline, versuche es später erneut oder bitte den Betreiber, die <a href="#server-panel-mailboxes">Postfacheinstellungen zu prüfen</a>. Behalte dein Konto und deine gespeicherten Server.
+
+Choose <b>Message</b> in a profile to start a private chat. For a group, open <b>Direct messages</b> and choose <b>New group</b>. You can invite up to nine people who share a community with you.
+= Wähle in einem Profil <b>Nachricht</b> für einen privaten Chat. Für eine Gruppe öffne <b>Direktnachrichten</b> und wähle <b>Neue Gruppe</b>. Du kannst bis zu neun Personen einladen, die eine Community mit dir teilen.
+
+For a one-to-one chat, Veyra first tries another server you share. That route can carry encrypted messages and files. If there’s no other shared server, accepted friends can use encrypted mailboxes if their devices exchanged mailbox addresses while the chat was online.
+= Bei einem Chat zu zweit versucht Veyra zuerst einen anderen gemeinsamen Server. Er kann verschlüsselte Nachrichten und Dateien übertragen. Ohne weiteren gemeinsamen Server können bestätigte Freunde verschlüsselte Postfächer nutzen, wenn ihre Geräte die Adressen zuvor im laufenden Chat ausgetauscht haben.
+
+Mailboxes can carry short messages, edits, deletions and reactions. They can’t carry files or calls. Groups need their original server. If no route is available, your message waits.
+= Postfächer können kurze Nachrichten, Änderungen, Löschungen und Reaktionen übertragen. Dateien und Anrufe sind darüber nicht möglich. Gruppen brauchen ihren ursprünglichen Server. Ist kein Weg verfügbar, wartet deine Nachricht.
+
+RAM usage post call report Windows screen share
+= RAM Speicherverbrauch Bericht Windows Bildschirmübertragung
+
+If the PC sleeps, a late reading shows the actual wait. Veyra skips missed readings. To compare two calls, use the same screen, capture size and delay, then wait five minutes after each call before copying the report.
+= War der PC im Energiesparmodus, zeigt eine verspätete Messung die tatsächliche Wartezeit. Veyra überspringt verpasste Messungen. Vergleiche zwei Anrufe mit demselben Bildschirm, Ausschnitt und derselben Verzögerung. Warte jeweils fünf Minuten, bevor du den Bericht kopierst.
+
+A mounted NAS gives your PC more space. For friends to download files after you shut down the PC, pair a separate storage node that stays online.
+= Ein eingebundenes NAS gibt deinem PC mehr Platz. Damit Freunde Dateien auch bei ausgeschaltetem PC herunterladen können, kopple einen eigenen Speicherknoten, der online bleibt.
+
+Share from a folder
+= Aus einem Ordner teilen
+
+Open <b>Settings</b>, then <b>My storage</b>. Choose <b>Use a folder or NAS</b>. Pick a dedicated folder you can write to. Veyra won’t share everything already in it.
+= Öffne <b>Einstellungen</b>, dann <b>Mein Speicher</b>. Wähle <b>Ordner oder NAS verwenden</b>. Nimm einen eigenen Ordner mit Schreibzugriff. Vorhandene Dateien werden nicht automatisch freigegeben.
+
+Set a space limit, turn on sharing and choose <b>Check now</b>. <b>Only on this PC</b> means a friend on another network still needs a way to reach you.
+= Lege ein Speicherlimit fest, aktiviere die Freigabe und wähle <b>Jetzt prüfen</b>. Bei <b>Nur auf diesem PC</b> fehlt Freunden in einem anderen Netz noch ein Weg zu deinem Gerät.
+
+Attach a small test file in a channel. Check <b>Send via</b> before sending and ask a friend on another network to open it.
+= Hänge in einem Kanal eine kleine Testdatei an. Prüfe vor dem Senden <b>Senden über</b> und bitte einen Freund in einem anderen Netz, die Datei zu öffnen.
+
+My Files draft share full disk
+= Meine Dateien Entwurf teilen Speicher voll
+
+Reuse a file without uploading it again
+= Eine Datei ohne erneuten Upload teilen
+
+In a channel or thread, choose <b>+</b>, <b>Share from My storage</b>, then <b>My Files</b>. Select the file and choose <b>Add to draft</b>. This also works on a full node. The file stays on its original device.
+= Wähle im Kanal oder Thread <b>+</b>, <b>Aus Mein Speicher teilen</b> und dann <b>Meine Dateien</b>. Wähle die Datei und <b>Zum Entwurf hinzufügen</b>. Das geht auch bei vollem Speicher. Die Datei bleibt auf dem ursprünglichen Gerät.
+
+<b>Automatic</b> uses a privacy relay when available and can fall back to a direct connection. With <b>Direct only</b>, people opening a file can see your internet address. <b>Privacy relay only</b> hides it from viewers, but the relay operator can see it. Sharing needs a working relay in that mode.
+= <b>Automatisch</b> nutzt nach Möglichkeit ein Privatsphäre-Relay und kann auf eine direkte Verbindung ausweichen. Bei <b>Nur direkt</b> sehen Empfänger deine Internetadresse. <b>Nur Privatsphäre-Relay</b> verbirgt sie vor den Empfängern. Der Relay-Betreiber kann sie sehen. In diesem Modus brauchst du ein funktionierendes Relay.
+
+NAS offline disconnected missing SMB storage node
+= NAS offline getrennt fehlt SMB Speicherknoten
+
+When a drive or PC is offline
+= Wenn Laufwerk oder PC offline sind
+
+Reconnect the original drive or network share under the same account. Open it in your file manager first. Then use <b>Check now</b> in <b>My storage</b>. A friend can still see <b>Storage node offline</b> if the folder works but your PC is asleep or unreachable.
+= Verbinde das ursprüngliche Laufwerk oder die Netzwerkfreigabe im selben Benutzerkonto erneut. Öffne es zuerst im Dateimanager. Wähle dann <b>Jetzt prüfen</b> unter <b>Mein Speicher</b>. Bei Freunden kann weiter <b>Speicherknoten offline</b> stehen, wenn der Ordner funktioniert, dein PC aber schläft oder nicht erreichbar ist.
+
+Changing <b>Send via</b> for a new upload leaves earlier shares on their original device. For a stopped archive, see <a href="#your-data-retry">Resume an export</a>.
+= Änderst du <b>Senden über</b> für einen neuen Upload, bleiben frühere Freigaben auf dem ursprünglichen Gerät. Bei einem unterbrochenen Archiv hilft <a href="#your-data-retry">Export fortsetzen</a>.
+
+Open <b>Settings</b>, then <b>My Files</b>. Select the device and the share count beside the file. Revoke the share you want to end. Deleting the file can affect other conversations. Anyone who already saved a copy keeps it.
+= Öffne <b>Einstellungen</b>, dann <b>Meine Dateien</b>. Wähle das Gerät und die Anzahl der Freigaben neben der Datei. Widerrufe die gewünschte Freigabe. Löschen kann auch andere Chats betreffen. Bereits gespeicherte Kopien bleiben erhalten.
+
+pair storage device connect NAS S3 WebDAV
+= koppeln Speicher Gerät verbinden NAS S3 WebDAV
+
+Keep sharing with a separate node
+= Mit einem eigenen Speicherknoten weiter teilen
+
+For a NAS folder mounted on this PC, <a href="#own-files-on">share from the folder</a> and keep Veyra running here. For an always-on computer running Veyra Server, enable <b>Personal storage node</b> there and copy its private pairing link.
+= Ist dein NAS als Ordner auf diesem PC eingebunden, <a href="#own-files-on">teile Dateien aus dem Ordner</a> und lass Veyra hier laufen. Läuft Veyra Server auf einem dauerhaft eingeschalteten Rechner, aktiviere dort <b>Eigener Speicherknoten</b> und kopiere den privaten Kopplungslink.
+
+In <b>My storage</b>, choose <b>Connect another device</b>. Paste the link, verify the destination and choose <b>Pair device</b>. Keep this link out of chat and screenshots. For a device you already own, enter its storage address and choose <b>Connect</b>.
+= Wähle in <b>Mein Speicher</b> die Option <b>Weiteres Gerät verbinden</b>. Füge den Link ein, prüfe das Ziel und wähle <b>Gerät koppeln</b>. Halte den Link aus Chats und Screenshots heraus. Gehört dir das Gerät bereits, gib seine Speicheradresse ein und wähle <b>Verbinden</b>.
+
+Save a readable export
+= Lesbaren Export speichern
+
+Select <b>Choose folder…</b> under <b>Export my data</b>. Use a private folder. Anyone with access can read the messages and files. To sign in again you need an <a href="#backup">account backup</a>. To bring older private chats to a linked computer, use <a href="#new-device">history transfer</a>.
+= Wähle unter <b>Meine Daten exportieren</b> die Option <b>Ordner auswählen…</b>. Nutze einen privaten Ordner. Wer Zugriff hat, kann Nachrichten und Dateien lesen. Für die erneute Anmeldung brauchst du ein <a href="#backup">Konto-Backup</a>. Für ältere private Chats auf einem verknüpften PC nutze die <a href="#new-device">Verlaufsübertragung</a>.
+
+retry NAS SMB interrupted partial archive folder
+= erneut NAS SMB unterbrochen Archiv Ordner fortfahren
+
+Reconnect the original drive or NAS share. Choose <b>Export again…</b> or <b>Choose folder…</b> and select the same folder. <b>Already in this folder</b> counts reused files. Veyra checks type and size, so it can miss edits of the same length. A shorter copy stays beside the complete one.
+= Verbinde das ursprüngliche Laufwerk oder die NAS-Freigabe erneut. Wähle <b>Erneut exportieren…</b> oder <b>Ordner auswählen…</b> und denselben Ordner. <b>Schon im Ordner</b> zählt wiederverwendete Dateien. Veyra prüft Typ und Größe. Änderungen bei gleicher Länge können unbemerkt bleiben. Eine kürzere Kopie bleibt neben der vollständigen erhalten.
+
+export incomplete report missing.json downloads
+= Export unvollständig Bericht missing.json Downloads
+
+Find missing attachments
+= Fehlende Anhänge finden
+
+If you see <b>Export incomplete</b>, choose <b>Open export</b>. The first page previews missing items. For a long list, follow <b>Review all</b> in the archive or open <code>data/missing.json</code>. Streamer mode hides buttons that reveal the folder.
+= Bei <b>Export unvollständig</b> wähle <b>Export öffnen</b>. Die Startseite zeigt fehlende Einträge. Bei einer langen Liste folge im englischen Archiv dem Link <b>Review all</b> oder öffne <code>data/missing.json</code>. Der Streamer-Modus verbirgt Schaltflächen, die den Ordner zeigen.
+
+An export can reuse a cached attachment, but it never contacts another person’s storage. Open the private chat to save a missing personal file while its source is online.
+= Ein Export kann einen Anhang aus dem Zwischenspeicher verwenden, greift aber nie auf den persönlichen Speicher anderer zu. Öffne den privaten Chat und speichere die fehlende Datei, solange die Quelle online ist.
+
+Already set up? <a href="#server-panel">Reopen the panel</a> to change file limits, enable mailboxes or lock access.
+= Schon eingerichtet? <a href="#server-panel">Öffne die Verwaltung</a>, um Dateigrößen zu ändern, Postfächer zu aktivieren oder den Zugang zu sperren.
+
+For a user installation, run <code>~/.local/bin/veyra-server admin-url</code> as the service user. For refresh problems, limits and session controls, see <a href="#server-panel">Manage a server</a>.
+= Bei einer Installation im Benutzerkonto führst du <code>~/.local/bin/veyra-server admin-url</code> als dieser Benutzer aus. Hilfe zum Neuladen, zu Limits und Sitzungen findest du unter <a href="#server-panel">Server verwalten</a>.
+
+Only for first setup of the default system service. The commands stop the service. On an existing server, use the panel instead. Replace the example name and domain.
+= Nur zur Ersteinrichtung des standardmäßigen Systemdienstes. Die Befehle stoppen den Dienst. Nutze bei einem bestehenden Server die Verwaltung. Ersetze den Beispielnamen und die Domain.
+
+sudo systemctl stop veyra-server ⏎ sudo -u veyra /opt/veyra-server/veyra-server setup --data-dir /var/lib/veyra-server --name "Book Club" --domain chat.example.org ⏎ sudo systemctl start veyra-server ⏎ sudo -u veyra /opt/veyra-server/veyra-server status --data-dir /var/lib/veyra-server
+= sudo systemctl stop veyra-server ⏎ sudo -u veyra /opt/veyra-server/veyra-server setup --data-dir /var/lib/veyra-server --name "Buchclub" --domain chat.example.org ⏎ sudo systemctl start veyra-server ⏎ sudo -u veyra /opt/veyra-server/veyra-server status --data-dir /var/lib/veyra-server
+
+admin panel web interface dashboard localhost settings host
+= Admin Oberfläche Webinterface Dashboard localhost Einstellungen Hoster
+
+Veyra Server uses the same private control panel on Windows and Linux. Anyone with a working sign-in link can change your server settings. Keep it private.
+= Veyra Server hat unter Windows und Linux dieselbe private Verwaltung. Wer einen gültigen Anmeldelink hat, kann deine Servereinstellungen ändern. Behalte ihn für dich.
+
+7100 admin-url login link expired tray SSH refresh
+= 7100 admin-url anmelden Link abgelaufen Infobereich SSH aktualisieren
+
+Open or refresh the panel
+= Verwaltung öffnen oder neu laden
+
+On Windows, right-click the tray icon and choose <b>Open Veyra Server</b>. On a remote Linux host, <a href="#host-linux-setup">open an SSH tunnel and request a link</a>. Keep port 7100 private. A standalone community service has no launcher panel.
+= Klicke unter Windows mit der rechten Maustaste auf das Symbol neben der Uhr und wähle <b>Veyra Server öffnen</b>. Für einen entfernten Linux-Server <a href="#host-linux-setup">öffne einen SSH-Tunnel und fordere einen Link an</a>. Gib Port 7100 nicht öffentlich frei. Der eigenständige Community-Dienst hat keine solche Verwaltungsseite.
+
+Open the full link within 60 seconds. It works once. Save changes before refreshing. A quick reload in the same tab can resume your session for up to ten seconds. If you see a sign-in message, request a fresh link. A bookmark can’t sign you in.
+= Öffne den vollständigen Link innerhalb von 60 Sekunden. Er gilt einmal. Speichere vor dem Neuladen. Im selben Tab kann die Sitzung beim Neuladen bis zu zehn Sekunden lang wiederaufgenommen werden. Erscheint die Anmeldung, fordere einen neuen Link an. Ein Lesezeichen reicht dafür nicht.
+
+8 MiB 8MB size attachment 413 too large quota proxy
+= 8 MiB 8MB Größe Anhang 413 zu groß Speicherplatz Proxy
+
+Raise the upload limit
+= Upload-Limit erhöhen
+
+Open <b>Storage</b> and find <b>Files in the community</b>. Compare <b>Server limit</b> with <b>Per file now</b>. The lower limit applies.
+= Öffne <b>Speicher</b> und suche <b>Dateien in der Community</b>. Vergleiche <b>Serverlimit</b> mit <b>Derzeit je Datei</b>. Der kleinere Wert gilt.
+
+If the server limit is too low, choose <b>Edit server limit</b>. Set <b>Largest file somebody can upload (MiB)</b> under <b>Community &amp; invites</b>. Save and allow the server to restart.
+= Ist das Serverlimit zu niedrig, wähle <b>Serverlimit ändern</b>. Ändere unter <b>Community &amp; Einladungen</b> den Wert für <b>Größte Datei, die man hochladen kann (MiB)</b>. Speichere die Änderung und warte auf den Neustart.
+
+Return to the community limit. Choose <b>Use server limit</b> or set a lower value. Check <b>After saving</b>, save and try a harmless file in the channel.
+= Kehre zum Community-Limit zurück. Wähle <b>Serverlimit übernehmen</b> oder gib einen kleineren Wert ein. Prüfe <b>Nach dem Speichern</b>, speichere und teste im Kanal eine Datei ohne vertrauliche Daten.
+
+Still getting an error? Check free space, account quotas, permissions and the reverse proxy’s request size. Leave room for upload overhead. Private chats and <a href="#own-files">My storage</a> have separate limits.
+= Klappt es immer noch nicht? Prüfe freien Platz, Kontingente, Berechtigungen und die erlaubte Anfragegröße am Reverse-Proxy. Plane Platz für die zusätzlichen Formulardaten ein. Für private Chats und <a href="#own-files">Mein Speicher</a> gelten eigene Grenzen.
+
+mailbox.on short name offline storage host
+= mailbox.on Kurzname offline Speicher hosten
+
+Enable mailboxes
+= Postfächer aktivieren
+
+Open <b>Network</b> and search for <code>mailbox.on</code>. Under <b>Help other servers be reachable</b>, find <b>Keep messages for others (mailboxes)</b>. Review storage quotas before turning it on. You’re offering space for encrypted messages, including for people outside your communities.
+= Öffne <b>Netzwerk</b> und suche nach <code>mailbox.on</code>. Unter <b>Anderen Servern helfen, erreichbar zu sein</b> findest du <b>Nachrichten für andere aufbewahren (Postfächer)</b>. Prüfe vor dem Einschalten die Speichergrenzen. Du stellst Platz für verschlüsselte Nachrichten bereit, auch für Personen außerhalb deiner Communitys.
+
+<b>Automatic</b> follows the storage relay and requires it to accept connections for anyone. An explicit choice overrides that rule. Save, then visit <code>/api/v1/mailbox</code> on the public community address. If <code>open</code> is <code>true</code>, try a <a href="#private-chats-mailbox">friend request by short name</a>.
+= <b>Automatisch</b> richtet sich nach dem Speicher-Relay. Es muss Verbindungen für alle zulassen. Eine ausdrückliche Auswahl hat Vorrang. Speichere und öffne dann <code>/api/v1/mailbox</code> an der öffentlichen Community-Adresse. Steht <code>open</code> auf <code>true</code>, teste eine <a href="#private-chats-mailbox">Freundschaftsanfrage per Kurzname</a>.
+
+update installed build healthz version
+= Update installiert Build healthz Version
+
+Check the running version
+= Laufende Version prüfen
+
+Under <b>Updates</b>, check <b>Build comparison</b> after a restart. On the address your friends use, open <code>/api/v1/info</code> to check the version, enabled features and <code>maxUploadBytes</code>. For example, 8 MiB is 8388608 bytes. Two test builds can share a version number.
+= Prüfe nach dem Neustart unter <b>Updates</b> den <b>Build-Vergleich</b>. Öffne unter der Adresse deiner Freunde <code>/api/v1/info</code>. Dort siehst du Version, aktive Funktionen und <code>maxUploadBytes</code>. 8 MiB entsprechen 8388608 Bytes. Zwei Testversionen können dieselbe Versionsnummer haben.
+
+logout sign out session revoke
+= abmelden Sitzung widerrufen
+
+Lock access when you leave
+= Zugang beim Verlassen sperren
+
+Choose <b>Lock</b> to sign out here. <b>Lock all sessions</b> also revokes other admin sessions and unused links. Chat stays online. Close any SSH tunnel. Sessions expire after 15 minutes of inactivity or eight hours in total.
+= Mit <b>Sperren</b> meldest du dich hier ab. <b>Alle Sitzungen sperren</b> beendet auch andere Verwaltungssitzungen und entwertet unbenutzte Links. Der Chat bleibt online. Schließe deinen SSH-Tunnel. Sitzungen enden nach 15 Minuten Inaktivität oder spätestens nach acht Stunden.
+
+The encrypted <code>.vbk</code> includes server settings and secrets, managed databases, community attachments and local storage objects. Run <b>Back up now</b> and check the result. Keep the passphrase separately.
+= Die verschlüsselte <code>.vbk</code>-Datei enthält Einstellungen und Zugangsdaten des Servers, verwaltete Datenbanken, Community-Anhänge und lokale Speicherobjekte. Wähle <b>Jetzt sichern</b> und prüfe das Ergebnis. Bewahre die Passphrase getrennt auf.
+
+Back up S3 and WebDAV files separately. Personal devices, external bot data and proxy settings need their own copies. PostgreSQL backups need <code>pg_dump</code> and restores need <code>pg_restore</code>. Test recovery on an isolated machine before relying on a backup.
+= Sichere Dateien auf S3 und WebDAV separat. Persönliche Geräte, externe Bot-Daten und Proxy-Einstellungen brauchen eigene Sicherungen. PostgreSQL benötigt <code>pg_dump</code> zum Sichern und <code>pg_restore</code> zum Wiederherstellen. Teste die Wiederherstellung auf einem isolierten Rechner.
+
+Copy the verified archive to the destination. Prepare an empty data folder.
+= Kopiere das geprüfte Archiv auf das Zielgerät. Bereite einen leeren Datenordner vor.
+
+Stop the old server before activating the restored copy. They share one identity.
+= Beende den alten Server, bevor du die wiederhergestellte Kopie aktivierst. Beide haben dieselbe Identität.
+
+Start Veyra Server on the new computer. On the first page select <b>I have a backup from another computer</b> and restore the archive. Check the address and test a file from another device.
+= Starte Veyra Server auf dem neuen Rechner. Wähle auf der ersten Seite <b>Backup wiederherstellen</b> und stelle das Archiv wieder her. Prüfe die Adresse und öffne eine Datei von einem anderen Gerät aus.
+
+If a <code>veyra://</code> link doesn’t open the app, paste the full invite into <a href="#join-invite">Join a community</a>. Ask for the HTTPS version if needed. Keep any custom port in the address. For an expired or paused invite, contact a moderator.
+= Wenn ein <code>veyra://</code>-Link die App nicht öffnet, füge die vollständige Einladung unter <a href="#join-invite">Community beitreten</a> ein. Bitte bei Bedarf um die HTTPS-Version. Lass einen eigenen Port in der Adresse stehen. Wende dich bei einer abgelaufenen oder pausierten Einladung an die Moderation.
+
+My short name works but I have no mailbox
+= Mein Kurzname funktioniert, aber ich habe kein Postfach
+
+The server can list names without storing requests. Check <a href="#private-chats-mailbox">your profile</a> or <a href="#server-panel-mailboxes">the host’s mailbox settings</a>.
+= Ein Server kann Namen auflisten, ohne Anfragen zu speichern. Prüfe <a href="#private-chats-mailbox">dein Profil</a> oder <a href="#server-panel-mailboxes">die Postfacheinstellungen des Servers</a>.
+
+The server panel asks for a secret after refresh
+= Nach dem Neuladen verlangt die Verwaltung einen geheimen Link
+
+Open a new link from the tray or use <code>veyra-server admin-url</code> as the service user. See <a href="#server-panel-open">how to reopen the panel</a>.
+= Öffne über das Symbol neben der Uhr einen neuen Link oder nutze <code>veyra-server admin-url</code> als Dienstbenutzer. So <a href="#server-panel-open">öffnest du die Verwaltung erneut</a>.
+
+My PC is on but the file is offline
+= Mein PC läuft, die Datei ist aber offline
+
+Check the <a href="#own-files-off">drive and storage connection</a>. If a new channel upload fails with a size error, check the <a href="#server-panel-uploads">community limit</a>.
+= Prüfe <a href="#own-files-off">Laufwerk und Speicherverbindung</a>. Scheitert ein neuer Upload im Kanal an der Dateigröße, prüfe das <a href="#server-panel-uploads">Community-Limit</a>.

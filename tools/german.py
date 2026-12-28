@@ -7,6 +7,7 @@ Run it after every change to index.html, help/index.html, site.js or help/help.j
 
 It writes nothing while a German text is missing, and lists what is missing instead.
 """
+import argparse
 import json
 import pathlib
 import re
@@ -123,6 +124,9 @@ def move(html, path):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='Check generated files without writing them')
+    args = parser.parse_args()
     translator, files = Translator(read_texts()), {}
     for source, target in PAGES.items():
         html = (ROOT / source).read_text('utf-8')
@@ -141,10 +145,18 @@ def main():
         sys.exit(f'\n{len(translator.missing)} texts have no German version in tools/de.txt. Nothing was written.')
     for unused in translator.texts.keys() - translator.used:
         print('No longer used, please remove from de.txt:', unused)
+    if args.check:
+        stale = [name for name, contents in files.items()
+                 if not (ROOT / name).is_file() or (ROOT / name).read_text('utf-8') != contents]
+        if stale:
+            sys.exit('Run python3 tools/german.py to refresh ' + ', '.join(stale))
+        print('German pages and script translations are current.')
+        return
     for target, content in files.items():
         (ROOT / target).parent.mkdir(parents=True, exist_ok=True)
         (ROOT / target).write_text(content, 'utf-8')
     print('Wrote', ', '.join(files))
 
 
-main()
+if __name__ == "__main__":
+    main()

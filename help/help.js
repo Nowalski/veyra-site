@@ -70,10 +70,12 @@ const index = pages.flatMap(p => {
   const list = []; let now = { id: p.id, page: p, title: p.title, keys: p.node.dataset.keys || '', text: '' }; list.push(now);
   for (const n of p.node.children) {
     if (n.tagName === 'H1' || n.classList.contains('mock')) continue;
-    if (n.tagName === 'H2') list.push(now = { id: n.id, page: p, title: n.firstChild.textContent, keys: '', text: '' });
+    if (n.tagName === 'H2') list.push(now = { id: n.id, page: p, title: n.firstChild.textContent, keys: n.dataset.keys || '', text: '' });
     else if (n.tagName === 'DETAILS') list.push({ id: n.id, page: p, title: $('summary', n).textContent, keys: '', text: $('div', n).textContent });
     else if (n.className === 'words') $$('div', n).forEach(d => list.push({ id: d.id, page: p, title: $('dt', d).textContent, keys: '', text: $('dd', d).textContent }));
-    else now.text += ' ' + [...n.querySelectorAll('li,td,dd,dt')].map(x => x.textContent).join(' ') || n.textContent, now.text += n.matches('p,pre') ? ' ' + n.textContent.replace(new RegExp(`${t('Copy')}$`), '') : '';
+    else if (n.matches('pre')) now.text += ' ' + $('code', n).textContent;
+    else if (n.matches('p')) now.text += ' ' + n.textContent;
+    else now.text += ' ' + $$('li,td,dd,dt', n).map(x => x.textContent).join(' ');
   }
   return list;
 }).map(e => ({ ...e, text: e.text.replace(/\s+/g, ' ').trim() })).map(e => ({ ...e, h: ' ' + plain(e.title), k: ' ' + plain(e.keys), b: ' ' + plain(e.text), top: e.id === e.page.id }));
@@ -89,9 +91,10 @@ const vocabulary = [...new Set(index.flatMap(e => (e.h + e.k + e.b).match(/[\p{L
 const filler = new Set(t('a an the to of in on is are be i my me do does how can what why it and or for with you your someone something get have this that when from').split(' '));
 const endings = root.lang === 'de' ? /(ungen|ung|en|er|es|em|e|n|s|t)$/ : /(ing|ed|es|s)$/;
 function search(text) {
-  let words = plain(text).match(/[\p{L}\p{N}]+/gu) || []; const useful = words.filter(w => !filler.has(w)); if (useful.length) words = useful;
+  const query = plain(text).trim();
+  let words = query.match(/[\p{L}\p{N}]+/gu) || []; const useful = words.filter(w => !filler.has(w)); if (useful.length) words = useful;
   if (!words.length) return [];
-  const forms = words.map(w => {
+  const forms = [...new Set(words)].map(w => {
     const stem = w.length > 4 ? w.replace(endings, '') : w, own = [w, stem.length > 2 ? stem : w];
     if (w.length > 3 && !index.some(e => (e.h + e.k + e.b).includes(own[1]))) own.push(...vocabulary.filter(v => near(w, v)));
     return [...new Set(own)];
@@ -105,7 +108,9 @@ function search(text) {
       if (!best && (forms.length < 3 || missed++)) return null;
       score += best || -4;
     }
-    if (e.h.trim() === words.join(' ')) score += 10;
+    // Preserve punctuation in literal setting names such as mailbox.on.
+    if (e.h.trim() === query) score += 10;
+    if (e.k.split(' ').includes(query)) score += 6;
     return { e, score: score + (e.top ? 2 : 0), forms: forms.flat() };
   }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 8);
 }
@@ -120,20 +125,20 @@ function snippet(e, forms) {
 }
 let pick = 0;
 function hide() { hits.hidden = true; q.setAttribute('aria-expanded', false); q.removeAttribute('aria-activedescendant'); }
-function choose(i) { const all = $$('a', hits); if (!all.length) return; pick = (i + all.length) % all.length; all.forEach((a, k) => a.setAttribute('aria-selected', k === pick)); q.setAttribute('aria-activedescendant', all[pick].id); all[pick].scrollIntoView({ block: 'nearest' }); }
+function choose(i) { const all = $$('[role=option]', hits); if (!all.length) return; pick = (i + all.length) % all.length; all.forEach((a, k) => a.setAttribute('aria-selected', k === pick)); q.setAttribute('aria-activedescendant', all[pick].id); all[pick].scrollIntoView({ block: 'nearest' }); }
 function look() {
   if (!q.value.trim()) return hide();
   const found = search(q.value);
   hits.replaceChildren(...(found.length ? found.map(({ e, forms }, i) => { const a = el('a', { href: '#' + e.id, id: 'hit' + i, tabIndex: -1 }, el('small', { textContent: e.top ? e.page.group : e.page.title }), el('b', {}, ...lit(e.title, forms)), ...(e.text ? [el('span', {}, ...lit(snippet(e, forms), forms))] : [])); a.setAttribute('role', 'option'); return a; })
     : [el('p', {}, `${t('Nothing found for that. Try a shorter word, or look at')} `, el('a', { href: '#fix', textContent: t('Solve a problem'), style: 'display:inline;padding:0;color:var(--link)' }), '.')]));
-  hits.hidden = false; q.setAttribute('aria-expanded', true); if (found.length) choose(0);
+  hits.hidden = false; q.setAttribute('aria-expanded', true); q.removeAttribute('aria-activedescendant'); if (found.length) choose(0);
 }
 q.addEventListener('input', look); q.addEventListener('focus', look);
 q.addEventListener('keydown', e => {
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (hits.hidden) look(); else choose(pick + (e.key === 'ArrowDown' ? 1 : -1)); }
   if (e.key === 'Escape') { if (hits.hidden) q.blur(); else hide(); }
 });
-find.addEventListener('submit', e => { e.preventDefault(); if (hits.hidden) look(); $$('a', hits)[pick]?.click(); });
+find.addEventListener('submit', e => { e.preventDefault(); if (hits.hidden) look(); $$('[role=option]', hits)[pick]?.click(); });
 hits.addEventListener('click', e => { if (e.target.closest('a')) { hide(); const a = e.target.closest('a'); if (a.hash === location.hash) { e.preventDefault(); show(); } q.value = ''; } });
 document.addEventListener('pointerdown', e => { if (!find.contains(e.target)) hide(); });
 addEventListener('keydown', e => { if (e.key === '/' && !e.ctrlKey && !e.metaKey && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); q.select(); } });
